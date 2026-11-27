@@ -76,7 +76,6 @@ EMPLOYMENT = [
      "<a href='https://chaos.if.uj.edu.pl/~kuba/'>Jakub Zakrzewski</a>"),
 ]
 EDUCATION = [
-    ("2021", "Postgraduate Degree in Deep Neural Networks, Warsaw University of Technology"),
     ("2014", "PhD in Physics, Jagiellonian University in Kraków, supervisor "
      "<a href='https://chaos.if.uj.edu.pl/~sacha/'>Krzysztof Sacha</a>"),
     ("2010", "MSc in Theoretical Physics (with distinction), Jagiellonian University in Kraków"),
