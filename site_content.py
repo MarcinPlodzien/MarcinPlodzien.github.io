@@ -61,7 +61,7 @@ and from 2021 to 2026 I worked in the
 fellow. Earlier postdoctoral positions took me to the Institute of Physics of the Polish Academy of
 Sciences in Warsaw, to the group of
 <a href="https://www.tue.nl/en/research/researchers/servaas-kokkelmans">Servaas Kokkelmans</a> at
-Eindhoven University of Technology (TU/e), and to the Jagiellonian University, where I also
+Eindhoven University of Technology (TU/e), and to the Jagiellonian University in Kraków, Poland, where I also
 received my PhD with <a href="https://chaos.if.uj.edu.pl/~sacha/">Krzysztof Sacha</a>.</p>
 """
 
