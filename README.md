@@ -28,8 +28,9 @@ python3 -m http.server -d docs 8000   # open http://localhost:8000
 ## Publish
 
 ```bash
-python3 build.py
-git add -A && git commit -m "Update site" && git push
+./deploy.sh                    # build, commit, push
+./deploy.sh "Add new paper"    # with your own commit message
+./deploy.sh --offline          # build without fetching abstracts/BibTeX
 ```
 
 GitHub Pages is set to serve the `main` branch, folder `/docs`. The site appears at
