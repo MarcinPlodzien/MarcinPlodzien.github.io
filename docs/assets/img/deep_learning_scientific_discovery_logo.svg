@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<rect width="240" height="240" rx="18" fill="#f4f8fc"/>
+<rect x="0.75" y="0.75" width="238.5" height="238.5" rx="17.5" fill="none" stroke="#005ca7" stroke-width="1.5"/>
+<rect x="34.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="34.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="34.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="52.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="52.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="52.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="70.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="70.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="70.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="88.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="88.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="88.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="106.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="106.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="106.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="124.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="124.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<rect x="124.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="142.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<rect x="142.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="142.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="160.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="160.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="160.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<rect x="178.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<rect x="178.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<rect x="178.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="196.2" y="30.0" width="13.5" height="13.5" rx="3" fill="#005ca7" fill-opacity="0.85" stroke="#005ca7" stroke-width="1"/>
+<rect x="196.2" y="46.5" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<rect x="196.2" y="63.0" width="13.5" height="13.5" rx="3" fill="#ffffff" stroke="#9fb6cc" stroke-width="1"/>
+<line x1="32" y1="168" x2="218" y2="168" stroke="#9fb6cc" stroke-width="1.2"/>
+<polygon points="223,168 216,164.5 216,171.5" fill="#9fb6cc"/>
+<line x1="32" y1="168" x2="32" y2="92" stroke="#9fb6cc" stroke-width="1.2"/>
+<line x1="122.0" y1="90" x2="122.0" y2="168" stroke="#d9534f" stroke-width="1.4" stroke-dasharray="3 2.5" opacity="0.85"/>
+<polyline points="32.0,100.0 35.0,100.0 38.0,100.0 41.0,100.0 44.0,100.1 47.0,100.1 50.0,100.1 53.0,100.1 56.0,100.2 59.0,100.2 62.0,100.3 65.0,100.4 68.0,100.5 71.0,100.7 74.0,100.9 77.0,101.1 80.0,101.4 83.0,101.9 86.0,102.4 89.0,103.1 92.0,104.0 95.0,105.2 98.0,106.6 101.0,108.3 104.0,110.4 107.0,112.9 110.0,115.9 113.0,119.2 116.0,122.9 119.0,126.9 122.0,131.0 125.0,135.1 128.0,139.1 131.0,142.8 134.0,146.1 137.0,149.1 140.0,151.6 143.0,153.7 146.0,155.4 149.0,156.8 152.0,158.0 155.0,158.9 158.0,159.6 161.0,160.1 164.0,160.6 167.0,160.9 170.0,161.1 173.0,161.3 176.0,161.5 179.0,161.6 182.0,161.7 185.0,161.8 188.0,161.8 191.0,161.9 194.0,161.9 197.0,161.9 200.0,161.9 203.0,162.0 206.0,162.0 209.0,162.0 212.0,162.0" fill="none" stroke="#d35a05" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="41.0" cy="103.8" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="59.0" cy="100.0" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="77.0" cy="100.0" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="95.0" cy="106.7" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="113.0" cy="123.3" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="131.0" cy="143.0" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="149.0" cy="155.4" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="167.0" cy="157.5" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="185.0" cy="162.0" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="203.0" cy="162.0" r="3" fill="#ffffff" stroke="#005ca7" stroke-width="1.5"/>
+<circle cx="122.0" cy="131.0" r="4.5" fill="#d9534f"/>
+<text x="128.0" y="163" font-family="Helvetica, Arial, sans-serif" font-size="11" font-style="italic" fill="#d9534f">T<tspan font-size="8" dy="2.5">c</tspan></text>
+<text x="120.0" y="201" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#005ca7">Deep Learning</text>
+<text x="120.0" y="221" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#333">for Scientific Discovery</text>
+</svg>
