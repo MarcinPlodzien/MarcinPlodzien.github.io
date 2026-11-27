@@ -45,25 +45,42 @@ LINKS = [
 ]
 
 BIO = f"""
-<p>I am a theoretical physicist working on many-body quantum systems, quantum information theory,
-and machine learning. My research follows quantum correlations through their whole life: how
-entanglement and Bell correlations are generated in interacting systems, how they are certified
-from accessible measurements, and how they are used in quantum metrology, quantum simulation and
-quantum computation. In parallel I develop deep-learning methods for quantum many-body physics
-and study what quantum systems can learn.</p>
+<p>I am a theoretical physicist working on many-body quantum systems, quantum information theory
+and machine learning. Since October 2026 I am an Assistant Professor at the Jagiellonian University
+in Kraków, Poland, where I lead the <a href="{GROUP_URL}">Quantum Systems and Machine Learning group
+(QuSML)</a>. My research interests include:</p>
+<ul class="interests">
+<li>generation, certification and dynamics of entanglement and many-body Bell correlations</li>
+<li>quantum metrology and quantum-enhanced sensing</li>
+<li>quantum simulators: ultracold atoms in optical lattices, Rydberg atom arrays, superconducting circuits</li>
+<li>open quantum systems and non-equilibrium many-body dynamics</li>
+<li>deep learning for quantum many-body physics</li>
+<li>quantum machine learning and quantum reservoir computing</li>
+</ul>
 
-<p>Since October 2026 I am an Assistant Professor at the Jagiellonian University in Kraków, where I lead
-the <a href="{GROUP_URL}">Quantum Systems and Machine Learning group (QuSML)</a>. Before that I led the
-quantum machine learning theory team at <a href="https://qilimanjaro.tech/">Qilimanjaro Quantum Tech</a>,
-and from 2021 to 2026 I worked in the
-<a href="https://www.icfo.eu/research-group/11/qot/home/">Quantum Optics Theory group of Maciej Lewenstein</a> at
-<a href="https://www.icfo.eu/">ICFO</a> in Barcelona, first as a NAWA Bekker fellow and then as a research
-fellow. Earlier postdoctoral positions took me to the Institute of Physics of the Polish Academy of
-Sciences in Warsaw, to the group of
-<a href="https://www.tue.nl/en/research/researchers/servaas-kokkelmans">Servaas Kokkelmans</a> at
-Eindhoven University of Technology (TU/e), and to the Jagiellonian University in Kraków, Poland, where I also
-received my PhD with <a href="https://chaos.if.uj.edu.pl/~sacha/">Krzysztof Sacha</a>.</p>
 """
+
+QOT = "<a href='https://www.icfo.eu/research-group/11/qot/home/'>Quantum Optics Theory group</a>"
+# (years, html); shown in two columns under the bio
+EMPLOYMENT = [
+    ("2026 –", "Assistant Professor, Institute of Theoretical Physics, Jagiellonian University in Kraków, Poland; "
+     f"leader of the <a href='{GROUP_URL}'>QuSML group</a>"),
+    ("2026 –", f"Visiting Researcher, <a href='https://www.icfo.eu/'>ICFO</a>, Barcelona, {QOT}"),
+    ("2025 – 2026", "Senior Quantum Machine Learning Researcher, "
+     "<a href='https://qilimanjaro.tech/'>Qilimanjaro Quantum Tech</a>, Barcelona"),
+    ("2021 – 2026", f"Research Fellow and NAWA Bekker Fellow, ICFO, Barcelona, {QOT} of Maciej Lewenstein"),
+    ("2017 – 2022", "Postdoctoral Researcher, Institute of Physics, Polish Academy of Sciences, Warsaw"),
+    ("2015 – 2017", "Postdoctoral Researcher, Eindhoven University of Technology (TU/e), group of "
+     "<a href='https://www.tue.nl/en/research/researchers/servaas-kokkelmans'>Servaas Kokkelmans</a>"),
+    ("2014 – 2015", "Postdoctoral Researcher, Jagiellonian University in Kraków, group of "
+     "<a href='https://chaos.if.uj.edu.pl/~kuba/'>Jakub Zakrzewski</a>"),
+]
+EDUCATION = [
+    ("2021", "Postgraduate Degree in Deep Neural Networks, Warsaw University of Technology"),
+    ("2014", "PhD in Physics, Jagiellonian University in Kraków, supervisor "
+     "<a href='https://chaos.if.uj.edu.pl/~sacha/'>Krzysztof Sacha</a>"),
+    ("2010", "MSc in Theoretical Physics (with distinction), Jagiellonian University in Kraków"),
+]
 
 # Outside physics (shown at the bottom of the home page)
 HOBBIES = """

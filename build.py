@@ -358,6 +358,10 @@ def area_id(t):
 
 
 # ---------------------------------------------------------------- pages
+def cvlist(items):
+    return "".join(f'<li><span class="yr">{y}</span><span>{x}</span></li>' for y, x in items)
+
+
 def build_index(pubs, meta):
     links = "".join(f'<a class="pill" href="{u}">{icon(i)}<span>{n}</span></a>' for n, u, i in C.LINKS)
     cards = "".join(
@@ -378,6 +382,11 @@ def build_index(pubs, meta):
     <div class="pills">{links}</div>
   </div>
   <figure class="portrait"><img src="{C.PHOTO}" alt="Portrait of {C.NAME}" width="360" height="414"></figure>
+</section>
+
+<section class="career">
+  <div><h3>Employment</h3><ul class="cv">{cvlist(C.EMPLOYMENT)}</ul></div>
+  <div><h3>Education</h3><ul class="cv">{cvlist(C.EDUCATION)}</ul></div>
 </section>
 
 <section><h2>Research</h2><div class="cards">{cards}</div>
