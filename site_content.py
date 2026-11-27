@@ -55,11 +55,14 @@ and study what quantum systems can learn.</p>
 <p>Since October 2026 I am an Assistant Professor at the Jagiellonian University in Kraków, where I lead
 the <a href="{GROUP_URL}">Quantum Systems and Machine Learning group (QuSML)</a>. Before that I led the
 quantum machine learning theory team at <a href="https://qilimanjaro.tech/">Qilimanjaro Quantum Tech</a>,
-and from 2021 to 2026 I worked in the Quantum Optics Theory group of Maciej Lewenstein at
+and from 2021 to 2026 I worked in the
+<a href="https://www.icfo.eu/research-group/11/qot/home/">Quantum Optics Theory group of Maciej Lewenstein</a> at
 <a href="https://www.icfo.eu/">ICFO</a> in Barcelona, first as a NAWA Bekker fellow and then as a research
 fellow. Earlier postdoctoral positions took me to the Institute of Physics of the Polish Academy of
-Sciences in Warsaw, Eindhoven University of Technology and the Jagiellonian University, where I also
-received my PhD with Krzysztof Sacha.</p>
+Sciences in Warsaw, to the group of
+<a href="https://www.tue.nl/en/research/researchers/servaas-kokkelmans">Servaas Kokkelmans</a> at
+Eindhoven University of Technology (TU/e), and to the Jagiellonian University, where I also
+received my PhD with <a href="https://chaos.if.uj.edu.pl/~sacha/">Krzysztof Sacha</a>.</p>
 """
 
 # Outside physics (shown at the bottom of the home page)
