@@ -331,8 +331,7 @@ def page(fn, title, body, math=False):
 <meta property="og:image" content="{C.SITE_URL}{C.PHOTO}">
 <link rel="icon" href="assets/img/favicon.svg">
 <link rel="stylesheet" href="assets/style.css">
-<script>document.documentElement.dataset.theme = localStorage.getItem("theme") ||
-  (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");</script>
+<script>document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";</script>
 {mj}
 </head>
 <body>
