@@ -1,0 +1,70 @@
+id,from,to,kind,label,status,source_ids
+R001,zakrzewski,sacha,phd,PhD 1998,confirmed,S002;S001
+R002,rzazewski,zakrzewski,phd,PhD 1985,corroborated,S077;S078;S003
+R003,bialynicki,rzazewski,phd,PhD 1972,corroborated,S079;S080
+R004,rzazewski,lewenstein,phd,"PhD 1983, co-supervisor",confirmed,S007;S081;S082
+R005,haake,lewenstein,phd,"PhD 1983, co-supervisor",confirmed,S007;S081
+R006,weidlich,haake,phd,PhD 1968,confirmed,S008
+R007,ludwig,weidlich,phd,PhD 1957,confirmed,S083
+R008,glauber,haake,postdoc,postdoc 1970–1971,confirmed,S008
+R009,glauber,lewenstein,postdoc,postdoc 1986–1989,confirmed,S084;S007;S081
+R010,schwinger,glauber,phd,PhD 1949,confirmed,S085;S086
+R011,rabi,schwinger,phd,PhD 1939,confirmed,S087
+R012,wills,rabi,phd,PhD,confirmed,S088
+R013,webster,wills,phd,PhD 1897,confirmed,S089;S090
+R014,helmholtz,webster,phd,PhD 1890,confirmed,S091;S026
+R015,infeld,bialynicki,phd,PhD 1959,confirmed,S092;S093;S094
+R016,natanson,infeld,phd,PhD 1921,corroborated,S095
+R017,oettingen,natanson,phd,PhD 1888,corroborated,S096;S097;S033
+R018,thomson,natanson,mentor,research stay · c. 1886–1887,corroborated,S098;S099;S100
+R019,rayleigh,thomson,mentor,supervised research · from 1880,confirmed,S101;S102
+R020,routh,rayleigh,mentor,mathematics tutor · 1861–1865,confirmed,S041
+R021,hopkins,routh,mentor,mathematics tutor · c. 1850–1854,confirmed,S044
+R022,de_morgan,routh,mentor,"studied mathematics · UCL, 1847–1849",confirmed,S044;S043
+R023,magnus,oettingen,mentor,laboratory work · 1860–1862,corroborated,S036;S103
+R024,berzelius,magnus,mentor,postdoctoral study · 1827–1829,corroborated,S049;S104
+R025,pehr_afzelius,berzelius,praeses,praeses of medical dissertation · 1802,confirmed,S050
+R026,bergman,pehr_afzelius,praeses,praeses of philosophical dissertation · 1782,corroborated,S053;S054
+R027,ferrner,bergman,praeses,praeses of astronomical dissertation · 1758,confirmed,S105
+R028,stromer,ferrner,mentor,study and astronomical observations · c. 1749,corroborated,S062;S106
+R029,duhre,stromer,mentor,mathematics teacher · 18th c.,corroborated,S063
+R030,elvius,duhre,mentor,studies at Uppsala · from 1695,corroborated,S063
+R031,verhaar,kokkelmans,phd,PhD 2000,confirmed,S107;S067
+R032,de_boer,verhaar,phd,PhD 1962,corroborated,S068;S108
+R033,michels,de_boer,phd,PhD 1940,confirmed,S109;S110
+R034,kohnstamm,michels,phd,PhD 1924,confirmed,S070
+R035,van_der_waals,kohnstamm,phd,PhD 1901,confirmed,S071
+R036,rijke,van_der_waals,phd,PhD 1873,confirmed,S110
+R037,uylenbroek,rijke,phd,PhD 1836,confirmed,S110
+R038,sacha,plodzien,master,MSc 2010,confirmed,S064;S065
+R039,sacha,plodzien,phd,PhD 2014,confirmed,S064;S065
+R040,kokkelmans,plodzien,postdoc,postdoc 2015–2017,confirmed,S064;S065
+R041,lewenstein,plodzien,postdoc,postdoc 2021–2026,confirmed,S064;S065
+R042,verhaar,kokkelmans,master,MSc 1996,confirmed,S066
+R043,zakrzewski,damski,phd,PhD 2003,confirmed,S002;S075
+R044,mostowski,zyczkowski,phd,PhD 1987,confirmed,S075;S076
+R045,bialynicki,mostowski,phd,PhD 1975,user,S075
+R046,zakrzewski,sacha,master,MSc 1995,confirmed,S002
+R047,rzazewski,lewenstein,master,MSc 1978,confirmed,S082;S081;S065
+R048,infeld,bialynicki,master,MSc 1956 — attribution per FNP; sources disagree,uncertain,S093;S178;S177;S092;S179
+R049,oettingen,natanson,master,magister in physics 1887,corroborated,S097
+R050,kaemtz,oettingen,phd,PhD 1865 · MGP,catalogued,S115;S116;S117
+R051,pauli,glauber,postdoc,"postdoc, spring 1950",confirmed,S120;S121
+R052,born,pauli,postdoc,"postdoctoral assistantship, 1921–1922",confirmed,S122;S123
+R053,lenz,pauli,postdoc,"postdoctoral assistantship, summer 1922",confirmed,S122;S124
+R054,bohr,pauli,postdoc,"postdoctoral research stay, 1922–1923",confirmed,S122;S123
+R055,thomson,bohr,postdoc,"postdoctoral research fellowship, 1911–1912",confirmed,S125;S126;S127
+R056,rutherford,bohr,postdoc,"postdoctoral research fellowship, 1912",confirmed,S125;S127
+R057,sommerfeld,lenz,postdoc,"postdoctoral assistantship, 1911–1920",confirmed,S128;S129;S130
+R058,klein,sommerfeld,postdoc,"postdoctoral assistantship, 1894–1896",confirmed,S131;S132;S133
+R059,oppenheimer,glauber,postdoc,"postdoc / study with Oppenheimer, 1949–1951",corroborated,S134;S135
+R060,ehrenfest,oppenheimer,postdoc,"postdoctoral fellowship, autumn 1928",confirmed,S136;S137;S138
+R061,pauli,oppenheimer,postdoc,"postdoctoral fellowship, 1929",confirmed,S137;S136;S139
+R062,holland,kokkelmans,postdoc,"Candidate postdoc supervisor, c. 2000–2002",uncertain,S154;S155;S067
+R063,salomon,kokkelmans,postdoc,"Candidate postdoc supervisor, c. 2002–2004",uncertain,S067;S156;S157
+R064,hall,salomon,postdoc,"Postdoc in Hall's group, 1984 or 1985",confirmed,S158;S159
+R065,bender,hall,postdoc,NRC postdoc from 1961,confirmed,S160
+R066,burnett,holland,phd,D.Phil. 1994,confirmed,S161
+R067,plebanski,bialynicki,master,MSc supervision 1956,confirmed,S178;S177;S092;S179
+R068,walls,holland,master,"research supervision for M.Sc., 1990",corroborated,S164
+R069,christiansen,bohr,master,"master's thesis supervision, 1909",corroborated,S183;S182;S189

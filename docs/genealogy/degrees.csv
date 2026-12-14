@@ -1,0 +1,82 @@
+person_id,degree_type,degree_label,year,institution,title_original,title_language,advisor,status,source_ids
+sacha,master,"MSc in physics, with distinction",1995,Jagiellonian University,Jonizacja atomu wodoru fala spolaryzowana kolowo,Polish,Jakub Zakrzewski,confirmed,S001;S002
+sacha,phd,"PhD in physics, with distinction",1998,Jagiellonian University,Hydrogen Atom in Microwave Field,English — version given by the supervisor,Jakub Zakrzewski,corroborated,S001;S002
+zakrzewski,master,"MSc in physics, with distinction",1981,Jagiellonian University,,,,corroborated,S003;S004
+zakrzewski,phd,PhD in physics,1985,"Institute of Physics and Department of Theoretical Physics, Polish Academy of Sciences, Warsaw",,,Kazimierz Rzążewski,confirmed,S003;S004;S005
+rzazewski,master,MSc in physics,1966,University of Warsaw,,,,confirmed,S006
+rzazewski,phd,PhD in physics,1972,University of Warsaw,,,Iwo Białynicki-Birula,confirmed,S006
+lewenstein,master,MSc in theoretical physics,1978,University of Warsaw,Collective radiation of system of few excited atoms,English — version given in the CV,Kazimierz Rzążewski,corroborated,S007
+lewenstein,phd,PhD in physics,1983,"Universität Essen, Fachbereich Physik",Applications of Path Integrals in Quantum Optics,English — as written in the author's CV,"Kazimierz Rzążewski, Fritz Haake",confirmed,S007
+haake,historical,Diplom in physics,1965,Stuttgart (then Technische Hochschule Stuttgart),,,,confirmed,S008;S009
+haake,phd,Dr. rer. nat.,1968,Universität Stuttgart,,,Wolfgang Weidlich,confirmed,S008;S009;S010
+weidlich,phd,PhD in theoretical physics,1957,Freie Universität Berlin,Nichtlokaler Lagrange- und Hamilton-Formalismus für Felder mit inneren Koordination,German,Günther Ludwig,corroborated,S011;S012
+ludwig,phd,Dr. rer. nat.,1943,Friedrich-Wilhelms-Universität zu Berlin,"Günstigste Wahl der Koeffizienten eines charakteristischen Polynoms, das die Stabilität eines schwingungsfähigen, physikalischen Systems beschreibt",German,,corroborated,S013;S014
+glauber,master,Master of Arts (A.M.),1947,Harvard University,,,,confirmed,S015
+glauber,phd,Doctor of Philosophy (PhD),1949,Harvard University,The Relativistic Theory of Meson Fields,English,Julian Schwinger,confirmed,S015;S016
+schwinger,phd,Doctor of Philosophy (PhD),1939,Columbia University,On the Magnetic Scattering of Neutrons,English,Isidor Isaac Rabi,corroborated,S017;S018;S019
+rabi,phd,Doctor of Philosophy (PhD),1927,Columbia University,On the Principal Magnetic Susceptibilities of Crystals,English,Albert Potter Wills,corroborated,S020;S021;S022;S194
+wills,phd,Doctor of Philosophy (PhD),1897,Clark University,On the susceptibility of diamagnetic and weakly magnetic substances,English,Arthur Gordon Webster,confirmed,S023
+webster,phd,PhD in physics,1890,Friedrich-Wilhelms-Universität zu Berlin,Versuche über eine Methode zur Bestimmung des Verhältnisses der elektromagnetischen zur elektrostatischen Einheit der Electricität,German,Hermann von Helmholtz,corroborated,S024;S025;S026
+helmholtz,historical,Doctor of medicine and surgery,1842,Friedrich-Wilhelms-Universität zu Berlin,De fabrica systematis nervosi evertebratorum,Latin,,confirmed,S027;S028;S029
+bialynicki,master,MSc (physics),1956,University of Warsaw,,,Jerzy Plebański,confirmed,S030;S178;S177;S092;S179
+bialynicki,phd,PhD (theoretical physics),1959,University of Warsaw,,,Leopold Infeld,confirmed,S030
+infeld,phd,PhD (physics),1921,Jagiellonian University in Kraków,Fale świetlne w teorji względności,pl,Władysław Natanson,corroborated,S031;S032
+natanson,historical,Magister in physics (historical degree),1887,Imperial University of Dorpat (now University of Tartu),Über die kinetische Theorie unvollkommener Gase,de,,corroborated,S033
+natanson,phd,PhD in physics,1888,Imperial University of Dorpat (now University of Tartu),Über die kinetische Theorie der Joule’schen Erscheinung,de,Arthur von Oettingen,corroborated,S034;S033
+oettingen,historical,Magister in physics (historical degree),1862,Imperial University of Dorpat (now University of Tartu),Der Rückstand der Leidener Batterie als Prüfungsmittel für die Art der Entladung,de,,confirmed,S035;S036;S037
+oettingen,phd,PhD in physics (dr. phil.),1865,Imperial University of Dorpat (now University of Tartu),"Ueber die Correction der Thermometer, insbesondere über Bessel’s Kalibrir-Methode",de,Ludwig Friedrich Kämtz,corroborated,S038;S035;S036
+thomson,historical,"Bachelor of Arts (BA), Mathematical Tripos; Second Wrangler",1880,"University of Cambridge, Trinity College",,,,confirmed,S039;S040
+rayleigh,historical,"Bachelor of Arts (BA), Mathematical Tripos; Senior Wrangler",1865,"University of Cambridge, Trinity College",,,,confirmed,S041
+routh,historical,Bachelor of Arts (BA),1849,University of London; studied at University College London,,,,corroborated,S042;S043
+routh,historical,"Master of Arts (MA), examination in mathematics and physics",1853,University of London,,,,corroborated,S042;S043
+routh,historical,"Bachelor of Arts (BA), Mathematical Tripos; Senior Wrangler",1854,"University of Cambridge, Peterhouse",,,,corroborated,S042;S044
+hopkins,historical,"Bachelor of Arts (BA), Mathematical Tripos; Seventh Wrangler",1827,"University of Cambridge, Peterhouse",,,,corroborated,S045;S046
+hopkins,historical,"Master of Arts (MA), Cambridge",1830,University of Cambridge,,,,corroborated,S045
+de_morgan,historical,"Bachelor of Arts (BA), Mathematical Tripos; Fourth Wrangler",1827,"University of Cambridge, Trinity College",,,,confirmed,S047
+magnus,phd,Doctorate of the Faculty of Philosophy — dissertation in chemistry,1827,Universität zu Berlin (now Humboldt-Universität zu Berlin),De tellurio,Latin,,corroborated,S048;S049
+berzelius,historical,Doctor of medicine — dissertation pro gradu medico,1802,Uppsala universitet,De electricitatis galvanicæ apparatu cel. Volta excitæ in corpora organica effectu,Latin,,corroborated,S050;S051
+pehr_afzelius,historical,Filosofie magister — historical degree of the Faculty of Philosophy,1782,Uppsala universitet,"Dissertatio gradualis sistens chemiæ progressus a medio sæc. VII ad medium sæc. XVII, pars prior",Latin,,corroborated,S052;S053;S054;S055
+pehr_afzelius,historical,Medicine doktor — historical medical doctorate,1785,Uppsala universitet,"Historiae morborum observationibus practicis illustratae, fasciculus I",Latin,,corroborated,S054;S052
+bergman,historical,Astronomical dissertation (filosofie magister),1758,Uppsala universitet,De interpolatione astronomica,Latin,,confirmed,S056;S057
+stromer,historical,Filosofie magister,,Uppsala universitet,,Latin,,unknown,S058;S059;S060
+elvius,historical,M.A. / magister artium — historical degree,1688,Uppsala universitet,,,,corroborated,S061
+ferrner,historical,Degree and dissertation not established,,Uppsala universitet,,,,unknown,S062;S061
+duhre,historical,Degree and dissertation not established,,Uppsala universitet,,,,unknown,S063;S061
+plodzien,master,MSc in theoretical physics (with distinction),2010,Jagiellonian University,Anderson localization of solitons in a Bose-Einstein condensate,en,Krzysztof Sacha,confirmed,S064;S065
+plodzien,phd,PhD in physics,2014,Jagiellonian University,Effects of disorder in ultracold atomic gases,en,Krzysztof Sacha,confirmed,S064;S065
+kokkelmans,master,MSc,1996,Technische Universiteit Eindhoven,Enkele onbegrepen effecten in experimenten met atoomklokken,nl,Boudewijn J. Verhaar,confirmed,S066;S067
+kokkelmans,phd,PhD,2000,Technische Universiteit Eindhoven,Interacting atoms in clocks and condensates,en,Boudewijn J. Verhaar,confirmed,S067
+verhaar,phd,PhD,1962,Universiteit van Amsterdam,Collective motions in the nuclear shell model,en,Jan de Boer,corroborated,S068
+de_boer,phd,Doctoraat wis- en natuurkunde,1940,Universiteit van Amsterdam,Contribution to the theory of compressed gases,en,Antonius M. J. F. Michels,confirmed,S069
+de_boer,historical,Doctoraalexamen (studies before the doctorate),1936,Universiteit van Amsterdam,,,,confirmed,S069
+michels,phd,Doctoraat wis- en natuurkunde,1924,Universiteit van Amsterdam,Het nauwkeurig meten van Isothermen,nl,Philipp A. Kohnstamm,confirmed,S070
+michels,historical,Doctoraalexamen (studies before the doctorate),1919,Universiteit van Amsterdam,,,,confirmed,S070
+kohnstamm,phd,Doctoraat wis- en natuurkunde,1901,Universiteit van Amsterdam,Experimenteele onderzoekingen naar aanleiding van de theorie van Van der Waals: het P.T.X.-vlak: voorstudies en methoden,nl,Johannes D. van der Waals,confirmed,S071
+kohnstamm,historical,Doctoraalexamen (studies before the doctorate),1899,Universiteit van Amsterdam,,,,confirmed,S071
+van_der_waals,phd,PhD,1873,Universiteit Leiden,Over de continuiteit van den gas- en vloeistoftoestand,nl,Pieter Leonard Rijke,confirmed,S072
+rijke,phd,PhD,1836,Universiteit Leiden,De origine electricitatis Voltaicae,la,Pieter Johannes Uylenbroek,confirmed,S072
+uylenbroek,historical,Dissertation in oriental geography,1822,Universiteit Leiden,"Specimen geographico-historicum exhibens dissertationem de Ibn Haukalo geographo, nec non descriptionem Iracae Persicae cum ex eo scriptore tum ex aliis mss. arabicis bibl. L. B. petitam",la,,corroborated,S073;S074
+damski,phd,PhD,2003,Jagiellonian University,Collective excitations in degenerate quantum gases,en,Jakub Zakrzewski,confirmed,S002;S075
+zyczkowski,phd,PhD,1987,Jagiellonian University,,,Jan Mostowski,confirmed,S075;S076
+mostowski,phd,PhD,1975,,,,Iwo Białynicki-Birula,user,S075
+kaemtz,phd,PhD (year according to NDB),1822,Universität Halle,,,,unknown,S111;S112
+kaemtz,historical,Dr. phil. habil. (according to MGP),1823,Martin-Luther-Universität Halle-Wittenberg,De Legibus repulsionum electricarum mathematicis,la,,catalogued,S113;S114
+pauli,phd,Dr. phil.,1921,Ludwig Maximilian University of Munich,Über das Modell des Wasserstoff-Molekülions,de,,corroborated,S122;S140;S141
+born,phd,Dr. phil.,1906,University of Göttingen,"Untersuchungen über die Stabilität der elastischen Linie in Ebene und Raum, unter verschiedenen Grenzbedingungen",de,,corroborated,S142;S143
+bohr,phd,Dr. phil.,1911,University of Copenhagen,Studier over Metallernes Elektrontheori,da,,confirmed,S144;S145
+lenz,phd,Dr. phil.,1911,Ludwig Maximilian University of Munich,"Über das elektromagnetische Wechselfeld der Spulen und deren Wechselstrom-Widerstand, Selbstinduktion und Kapazität",de,,corroborated,S129;S130
+sommerfeld,phd,Dr. phil.,1891,University of Königsberg,Die willkürlichen Functionen in der mathematischen Physik,de,,confirmed,S131
+oppenheimer,phd,Dr. phil.,1927,University of Göttingen,Zur Quantentheorie kontinuierlicher Spektren,de,,confirmed,S146
+ehrenfest,phd,Dr. phil.,1904,University of Vienna,Die Bewegung starrer Körper in Flüssigkeiten und die Mechanik von Hertz,de,,confirmed,S147;S148
+holland,phd,D.Phil. (Physics),1994,University of Oxford,A measurement approach to the quantum dynamics of open systems,en,Keith Burnett,confirmed,S162;S163
+holland,master,M.Sc. (Physics),1990,University of Auckland,,,Daniel Frank Walls,confirmed,S162;S164
+salomon,phd,Doctorat d’État ès sciences physiques,1984,Université Paris XIII (Université Paris-Nord),Franges de Ramsey et spectroscopie laser à ultra-haute résolution dans l'infrarouge,fr,,confirmed,S165;S166;S167
+salomon,phd,Doctorat de troisième cycle,1979,Université Paris XIII (Université Paris-Nord),Spectroscopie de saturation à très haute résolution au moyen de lasers guidés d'ondes à CO2 : Etude théorique de la forme de raie en champ fort et application aux franges de Ramsey,fr,,confirmed,S168;S167;S158
+salomon,historical,DEA d’Optique Quantique,1977,Orsay (name as in the CV),,,,confirmed,S167
+hall,phd,Ph.D. (Physics),1961,Carnegie Institute of Technology,Electron spin resonance of interstitial hydrogen atoms in CaF2,en,,confirmed,S169;S170;S171
+hall,master,M.S. (Physics),1958,Carnegie Institute of Technology,,,,confirmed,S169;S172;S187;S188
+plebanski,master,MSc in physics,1951,University of Warsaw,,,,confirmed,S177
+plebanski,phd,Doctorate,1954,University of Warsaw,O funkcji stanu w kwantowej teorii pola,Polish,Wojciech Rubinowicz,confirmed,S177
+bohr,master,Magister / magisterkonferens in physics,1909,University of Copenhagen,En Fremstilling af Elektrontheoriens Anvendelse til Forklaring af Metallernes fysiske Egenskaber,da,Christian Christiansen,confirmed,S181;S127;S182;S183;S184
+rutherford,master,M.A. with distinction in mathematics and experimental sciences,1893,"University of New Zealand, studied at Canterbury College",,,,confirmed,S185;S186
+sommerfeld,historical,Staatliche Prüfung für das Lehramt — state teaching examination,1892,University of Königsberg,,,,confirmed,S131

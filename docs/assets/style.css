@@ -207,3 +207,16 @@ details summary { cursor: pointer; color: var(--accent); font-size: .92rem; }
   .group { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* academic genealogy page */
+figure.gen { margin: 1.5rem 0; text-align: center; }
+figure.gen img.gen-phd { width: 100%; max-width: 520px; border: 1px solid var(--line); border-radius: var(--radius); }
+figure.gen figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
+.gen-scroll { overflow: auto; max-height: 80vh; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.gen-scroll img { max-width: none; display: block; }
+.gen-table { overflow-x: auto; margin: .6rem 0 1.4rem; }
+.gen-table table { border-collapse: collapse; font-size: .85rem; line-height: 1.45; width: 100%; }
+.gen-table th { text-align: left; color: var(--muted); font-weight: 600; border-bottom: 2px solid var(--line); padding: 6px 8px; }
+.gen-table td { border-bottom: 1px solid var(--line); padding: 6px 8px; vertical-align: top; }
+.gen-table td.refs { font-size: .78rem; white-space: nowrap; }
+.gen-data { font-size: .85rem; color: var(--muted); }

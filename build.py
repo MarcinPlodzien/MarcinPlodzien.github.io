@@ -467,6 +467,73 @@ def build_code():
             f"<div class='resources'>{sw}</div>" + "".join(rest))
 
 
+# ---------------------------------------------------------------- genealogy
+GEN = HERE / "genealogy"   # genealogy.json and the figures drawn from it by genealogy/render.py
+
+
+def build_genealogy():
+    g = json.loads((GEN / "genealogy.json").read_text(encoding="utf-8"))
+    who = {p["id"]: p["name"] for p in g["people"]}
+    src = {s["id"]: s for s in g["sources"]}
+    drawn = [r for r in g["relationships"] if r["status"] not in ("uncertain", "unknown")]
+
+    def refs(ids):
+        out = []
+        for i in ids:
+            s = src.get(i)
+            if s and s["url"].startswith("http"):
+                out.append(f'<a href="{html.escape(s["url"])}" title="{html.escape(s["title"])}">{i}</a>')
+            elif s:
+                out.append(f'<span title="{html.escape(s["title"])}">{i}</span>')
+        return " ".join(out)
+
+    order = {p["id"]: n for n, p in enumerate(g["people"])}
+    degs = sorted(g["degrees"], key=lambda d: (order[d["person_id"]], d["year"] or "9999"))
+    deg_rows = "".join(
+        f'<tr><td>{who[d["person_id"]]}</td><td>{html.escape(d["degree_label"])}</td><td>{d["year"] or "–"}</td>'
+        f'<td>{html.escape(d["institution"])}</td><td><i>{html.escape(d["title_original"])}</i></td>'
+        f'<td>{html.escape(d["advisor"])}</td><td class="refs">{refs(d["source_ids"])}</td></tr>' for d in degs)
+    rel_rows = "".join(
+        f'<tr><td>{who[r["from"]]}</td><td>{who[r["to"]]}</td><td>{html.escape(r["label"])}</td>'
+        f'<td class="refs">{refs(r["source_ids"])}</td></tr>'
+        for r in drawn if r["kind"] in ("postdoc", "mentor", "praeses"))
+    files = ["genealogy.json", "people.csv", "degrees.csv", "relationships.csv", "sources.csv",
+             "genealogy_phd.svg", "genealogy_phd.png", "genealogy_full.svg", "genealogy_full.png"]
+    data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
+    return f"""<h1>Academic genealogy</h1>
+<p class="lead">Doctoral supervision and postdoctoral mentoring, traced back from my own PhD.</p>
+<p>Following doctoral supervision back from my advisor Krzysztof Sacha leads through Jakub Zakrzewski,
+Kazimierz Rzążewski and Iwo Białynicki-Birula to Leopold Infeld, who obtained his doctorate in Kraków under
+Władysław Natanson. Natanson graduated from the University of Dorpat under Arthur von Oettingen, whose own
+doctorate the Mathematics Genealogy Project attributes to the meteorologist Ludwig Friedrich Kämtz.</p>
+<p>My two postdoctoral mentors add two more lines. Servaas Kokkelmans, my host in Eindhoven, descends through
+Boudewijn Verhaar, Jan de Boer, Antonius Michels and Philipp Kohnstamm from Johannes Diderik van der Waals.
+Maciej Lewenstein, in whose group at ICFO I worked from 2021 to 2026, obtained his doctorate under Fritz Haake
+and Kazimierz Rzążewski and was a postdoc of Roy Glauber. Glauber's doctoral line runs through Julian Schwinger,
+I. I. Rabi, Albert Wills and Arthur Webster to Hermann von Helmholtz, and his postdoctoral years with Wolfgang
+Pauli and Robert Oppenheimer connect the tree to Niels Bohr, Max Born, Arnold Sommerfeld, J. J. Thomson and
+Ernest Rutherford. Nobel laureates carry a gold label in the figures.</p>
+<figure class="gen"><a href="genealogy/genealogy_phd.svg"><img class="gen-phd" src="genealogy/genealogy_phd.svg"
+ alt="PhD line from Marcin Płodzień back to Ludwig Friedrich Kämtz"></a>
+<figcaption>Doctoral line. Each box gives the degree, the thesis title and the university; arrows point from advisor to student.</figcaption></figure>
+<h2>Full tree</h2>
+<p>The full tree adds master's supervision, postdoctoral mentoring and, for earlier centuries, teachers and the
+<i>praeses</i> who presided over a disputation. Drag or scroll inside the frame, or
+<a href="genealogy/genealogy_full.svg">open the figure on its own</a> and zoom in the browser.</p>
+<div class="gen-scroll"><img src="genealogy/genealogy_full.svg" alt="Full academic genealogy of Marcin Płodzień"></div>
+<h2>Sources</h2>
+<p>The tree was compiled in December 2026 from CVs, university and dissertation records, biographies,
+obituaries and the Mathematics Genealogy Project. Relations that could not be confirmed are left out of the
+figures. Each entry below links to its sources; hover over a source code to see its title.</p>
+<details><summary>Degrees and theses</summary><div class="gen-table"><table>
+<thead><tr><th>Person</th><th>Degree</th><th>Year</th><th>Institution</th><th>Thesis</th><th>Advisor</th><th>Sources</th></tr></thead>
+<tbody>{deg_rows}</tbody></table></div></details>
+<details><summary>Postdoctoral mentoring and other teachers</summary><div class="gen-table"><table>
+<thead><tr><th>Mentor</th><th>Student</th><th>Relation</th><th>Sources</th></tr></thead>
+<tbody>{rel_rows}</tbody></table></div></details>
+<p class="gen-data">Data and figures: {data}</p>"""
+
+
 def main():
     offline, refresh = "--offline" in sys.argv, "--refresh" in sys.argv
     pubs = parse_publications()
@@ -480,10 +547,12 @@ def main():
         "publications.html": ("publications", build_publications(), False),
         "teaching.html": ("teaching", build_teaching(), False),
         "code.html": ("code", build_code(), False),
+        "genealogy.html": ("genealogy", build_genealogy(), False),
     }
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(HERE / "assets", OUT / "assets")
+    shutil.copytree(GEN, OUT / "genealogy", ignore=shutil.ignore_patterns("*.py", "__pycache__"))
     cv = C.GROUP_DIR / G.CV_PDF
     if cv.exists():
         (OUT / C.CV_PDF).parent.mkdir(parents=True, exist_ok=True)

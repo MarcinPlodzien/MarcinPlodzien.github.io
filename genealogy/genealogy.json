@@ -1,0 +1,3688 @@
+{
+ "title": "Academic genealogy of Marcin Płodzień",
+ "compiled": "2026-12-12",
+ "statuses": {
+  "confirmed": "primary source (CV, record, thesis, interview)",
+  "corroborated": "secondary account (biography, obituary, history)",
+  "catalogued": "genealogy database entry only",
+  "user": "information from Marcin Płodzień",
+  "uncertain": "unconfirmed, not drawn",
+  "unknown": "not established, not drawn"
+ },
+ "people": [
+  {
+   "id": "sacha",
+   "name": "Krzysztof Sacha",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "zakrzewski",
+   "name": "Jakub Zakrzewski",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "rzazewski",
+   "name": "Kazimierz Rzążewski",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "bialynicki",
+   "name": "Iwo Białynicki-Birula",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "lewenstein",
+   "name": "Maciej Lewenstein",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "haake",
+   "name": "Fritz Haake",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "weidlich",
+   "name": "Wolfgang Weidlich",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "ludwig",
+   "name": "Günther Ludwig",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "glauber",
+   "name": "Roy Jay Glauber",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "schwinger",
+   "name": "Julian Schwinger",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "rabi",
+   "name": "Isidor Isaac Rabi",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "wills",
+   "name": "Albert Potter Wills",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "webster",
+   "name": "Arthur Gordon Webster",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "helmholtz",
+   "name": "Hermann von Helmholtz",
+   "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "infeld",
+   "name": "Leopold Infeld",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "natanson",
+   "name": "Władysław Natanson",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "oettingen",
+   "name": "Arthur von Oettingen",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "thomson",
+   "name": "Joseph John Thomson",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "rayleigh",
+   "name": "John William Strutt (Lord Rayleigh)",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "routh",
+   "name": "Edward John Routh",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "hopkins",
+   "name": "William Hopkins",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "de_morgan",
+   "name": "Augustus De Morgan",
+   "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "magnus",
+   "name": "Heinrich Gustav Magnus",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "berzelius",
+   "name": "Jöns Jacob Berzelius",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "pehr_afzelius",
+   "name": "Pehr (Petrus) Afzelius",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "bergman",
+   "name": "Torbern Olof Bergman",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "ferrner",
+   "name": "Bengt Ferrner",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "stromer",
+   "name": "Mårten Strömer",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "duhre",
+   "name": "Anders Gabriel Duhre",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "elvius",
+   "name": "Pehr (Petrus) Elvius the Elder",
+   "branch": "Historical extension"
+  },
+  {
+   "id": "kokkelmans",
+   "name": "Servaas Kokkelmans",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "verhaar",
+   "name": "Boudewijn J. Verhaar",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "de_boer",
+   "name": "Jan de Boer",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "michels",
+   "name": "Antonius M. J. F. Michels",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "kohnstamm",
+   "name": "Philipp A. Kohnstamm",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "van_der_waals",
+   "name": "Johannes D. van der Waals",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "rijke",
+   "name": "Pieter Leonard Rijke",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "uylenbroek",
+   "name": "Pieter Johannes Uylenbroek",
+   "branch": "Kokkelmans"
+  },
+  {
+   "id": "plodzien",
+   "name": "Marcin Płodzień",
+   "branch": "Central person",
+   "orcid": "0000-0002-0835-1644"
+  },
+  {
+   "id": "damski",
+   "name": "Bogdan Damski",
+   "branch": "Side branches from the provided chart"
+  },
+  {
+   "id": "zyczkowski",
+   "name": "Karol Życzkowski",
+   "branch": "Side branches from the provided chart"
+  },
+  {
+   "id": "mostowski",
+   "name": "Jan Mostowski",
+   "branch": "Side branches from the provided chart"
+  },
+  {
+   "id": "kaemtz",
+   "name": "Ludwig Friedrich Kämtz",
+   "branch": "Main line",
+   "note": "PhD 1822 according to NDB; Dr. phil. habil. 1823 according to MGP"
+  },
+  {
+   "id": "pauli",
+   "name": "Wolfgang Pauli",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "born",
+   "name": "Max Born",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "lenz",
+   "name": "Wilhelm Lenz",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "bohr",
+   "name": "Niels Bohr",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "rutherford",
+   "name": "Ernest Rutherford",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "sommerfeld",
+   "name": "Arnold Sommerfeld",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "klein",
+   "name": "Felix Klein",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "oppenheimer",
+   "name": "J. Robert Oppenheimer",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "ehrenfest",
+   "name": "Paul Ehrenfest",
+   "branch": "Postdocs: Glauber branch"
+  },
+  {
+   "id": "holland",
+   "name": "Murray Holland",
+   "branch": "Kokkelmans: branch to be confirmed"
+  },
+  {
+   "id": "salomon",
+   "name": "Christophe Salomon",
+   "branch": "Kokkelmans: branch to be confirmed"
+  },
+  {
+   "id": "hall",
+   "name": "John Lewis Hall",
+   "branch": "Kokkelmans: branch to be confirmed"
+  },
+  {
+   "id": "bender",
+   "name": "Peter L. Bender",
+   "branch": "Kokkelmans: branch to be confirmed"
+  },
+  {
+   "id": "burnett",
+   "name": "Keith Burnett",
+   "branch": "Kokkelmans: branch to be confirmed"
+  },
+  {
+   "id": "plebanski",
+   "name": "Jerzy Plebański",
+   "branch": "MSc supervision: Polish line"
+  },
+  {
+   "id": "walls",
+   "name": "Daniel Frank Walls",
+   "branch": "Kokkelmans: branch to be confirmed"
+  },
+  {
+   "id": "christiansen",
+   "name": "Christian Christiansen",
+   "branch": "MSc supervision: Bohr"
+  }
+ ],
+ "degrees": [
+  {
+   "id": "D001",
+   "person_id": "sacha",
+   "degree_type": "master",
+   "degree_label": "MSc in physics, with distinction",
+   "year": "1995",
+   "institution": "Jagiellonian University",
+   "title_original": "Jonizacja atomu wodoru fala spolaryzowana kolowo",
+   "title_language": "Polish",
+   "advisor": "Jakub Zakrzewski",
+   "status": "confirmed",
+   "source_ids": [
+    "S001",
+    "S002"
+   ]
+  },
+  {
+   "id": "D002",
+   "person_id": "sacha",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics, with distinction",
+   "year": "1998",
+   "institution": "Jagiellonian University",
+   "title_original": "Hydrogen Atom in Microwave Field",
+   "title_language": "English — version given by the supervisor",
+   "advisor": "Jakub Zakrzewski",
+   "status": "corroborated",
+   "source_ids": [
+    "S001",
+    "S002"
+   ]
+  },
+  {
+   "id": "D003",
+   "person_id": "zakrzewski",
+   "degree_type": "master",
+   "degree_label": "MSc in physics, with distinction",
+   "year": "1981",
+   "institution": "Jagiellonian University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S003",
+    "S004"
+   ]
+  },
+  {
+   "id": "D004",
+   "person_id": "zakrzewski",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "1985",
+   "institution": "Institute of Physics and Department of Theoretical Physics, Polish Academy of Sciences, Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Kazimierz Rzążewski",
+   "status": "confirmed",
+   "source_ids": [
+    "S003",
+    "S004",
+    "S005"
+   ]
+  },
+  {
+   "id": "D005",
+   "person_id": "rzazewski",
+   "degree_type": "master",
+   "degree_label": "MSc in physics",
+   "year": "1966",
+   "institution": "University of Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S006"
+   ]
+  },
+  {
+   "id": "D006",
+   "person_id": "rzazewski",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "1972",
+   "institution": "University of Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Iwo Białynicki-Birula",
+   "status": "confirmed",
+   "source_ids": [
+    "S006"
+   ]
+  },
+  {
+   "id": "D007",
+   "person_id": "lewenstein",
+   "degree_type": "master",
+   "degree_label": "MSc in theoretical physics",
+   "year": "1978",
+   "institution": "University of Warsaw",
+   "title_original": "Collective radiation of system of few excited atoms",
+   "title_language": "English — version given in the CV",
+   "advisor": "Kazimierz Rzążewski",
+   "status": "corroborated",
+   "source_ids": [
+    "S007"
+   ]
+  },
+  {
+   "id": "D008",
+   "person_id": "lewenstein",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "1983",
+   "institution": "Universität Essen, Fachbereich Physik",
+   "title_original": "Applications of Path Integrals in Quantum Optics",
+   "title_language": "English — as written in the author's CV",
+   "advisor": "Kazimierz Rzążewski, Fritz Haake",
+   "status": "confirmed",
+   "source_ids": [
+    "S007"
+   ]
+  },
+  {
+   "id": "D009",
+   "person_id": "haake",
+   "degree_type": "historical",
+   "degree_label": "Diplom in physics",
+   "year": "1965",
+   "institution": "Stuttgart (then Technische Hochschule Stuttgart)",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S008",
+    "S009"
+   ]
+  },
+  {
+   "id": "D010",
+   "person_id": "haake",
+   "degree_type": "phd",
+   "degree_label": "Dr. rer. nat.",
+   "year": "1968",
+   "institution": "Universität Stuttgart",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Wolfgang Weidlich",
+   "status": "confirmed",
+   "source_ids": [
+    "S008",
+    "S009",
+    "S010"
+   ]
+  },
+  {
+   "id": "D011",
+   "person_id": "weidlich",
+   "degree_type": "phd",
+   "degree_label": "PhD in theoretical physics",
+   "year": "1957",
+   "institution": "Freie Universität Berlin",
+   "title_original": "Nichtlokaler Lagrange- und Hamilton-Formalismus für Felder mit inneren Koordination",
+   "title_language": "German",
+   "advisor": "Günther Ludwig",
+   "status": "corroborated",
+   "source_ids": [
+    "S011",
+    "S012"
+   ]
+  },
+  {
+   "id": "D012",
+   "person_id": "ludwig",
+   "degree_type": "phd",
+   "degree_label": "Dr. rer. nat.",
+   "year": "1943",
+   "institution": "Friedrich-Wilhelms-Universität zu Berlin",
+   "title_original": "Günstigste Wahl der Koeffizienten eines charakteristischen Polynoms, das die Stabilität eines schwingungsfähigen, physikalischen Systems beschreibt",
+   "title_language": "German",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S013",
+    "S014"
+   ]
+  },
+  {
+   "id": "D013",
+   "person_id": "glauber",
+   "degree_type": "master",
+   "degree_label": "Master of Arts (A.M.)",
+   "year": "1947",
+   "institution": "Harvard University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S015"
+   ]
+  },
+  {
+   "id": "D014",
+   "person_id": "glauber",
+   "degree_type": "phd",
+   "degree_label": "Doctor of Philosophy (PhD)",
+   "year": "1949",
+   "institution": "Harvard University",
+   "title_original": "The Relativistic Theory of Meson Fields",
+   "title_language": "English",
+   "advisor": "Julian Schwinger",
+   "status": "confirmed",
+   "source_ids": [
+    "S015",
+    "S016"
+   ]
+  },
+  {
+   "id": "D015",
+   "person_id": "schwinger",
+   "degree_type": "phd",
+   "degree_label": "Doctor of Philosophy (PhD)",
+   "year": "1939",
+   "institution": "Columbia University",
+   "title_original": "On the Magnetic Scattering of Neutrons",
+   "title_language": "English",
+   "advisor": "Isidor Isaac Rabi",
+   "status": "corroborated",
+   "source_ids": [
+    "S017",
+    "S018",
+    "S019"
+   ]
+  },
+  {
+   "id": "D016",
+   "person_id": "rabi",
+   "degree_type": "phd",
+   "degree_label": "Doctor of Philosophy (PhD)",
+   "year": "1927",
+   "institution": "Columbia University",
+   "title_original": "On the Principal Magnetic Susceptibilities of Crystals",
+   "title_language": "English",
+   "advisor": "Albert Potter Wills",
+   "status": "corroborated",
+   "source_ids": [
+    "S020",
+    "S021",
+    "S022",
+    "S194"
+   ]
+  },
+  {
+   "id": "D017",
+   "person_id": "wills",
+   "degree_type": "phd",
+   "degree_label": "Doctor of Philosophy (PhD)",
+   "year": "1897",
+   "institution": "Clark University",
+   "title_original": "On the susceptibility of diamagnetic and weakly magnetic substances",
+   "title_language": "English",
+   "advisor": "Arthur Gordon Webster",
+   "status": "confirmed",
+   "source_ids": [
+    "S023"
+   ]
+  },
+  {
+   "id": "D018",
+   "person_id": "webster",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "1890",
+   "institution": "Friedrich-Wilhelms-Universität zu Berlin",
+   "title_original": "Versuche über eine Methode zur Bestimmung des Verhältnisses der elektromagnetischen zur elektrostatischen Einheit der Electricität",
+   "title_language": "German",
+   "advisor": "Hermann von Helmholtz",
+   "status": "corroborated",
+   "source_ids": [
+    "S024",
+    "S025",
+    "S026"
+   ]
+  },
+  {
+   "id": "D019",
+   "person_id": "helmholtz",
+   "degree_type": "historical",
+   "degree_label": "Doctor of medicine and surgery",
+   "year": "1842",
+   "institution": "Friedrich-Wilhelms-Universität zu Berlin",
+   "title_original": "De fabrica systematis nervosi evertebratorum",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S027",
+    "S028",
+    "S029"
+   ]
+  },
+  {
+   "id": "D020",
+   "person_id": "bialynicki",
+   "degree_type": "master",
+   "degree_label": "MSc (physics)",
+   "year": "1956",
+   "institution": "University of Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Jerzy Plebański",
+   "status": "confirmed",
+   "source_ids": [
+    "S030",
+    "S178",
+    "S177",
+    "S092",
+    "S179"
+   ]
+  },
+  {
+   "id": "D021",
+   "person_id": "bialynicki",
+   "degree_type": "phd",
+   "degree_label": "PhD (theoretical physics)",
+   "year": "1959",
+   "institution": "University of Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Leopold Infeld",
+   "status": "confirmed",
+   "source_ids": [
+    "S030"
+   ]
+  },
+  {
+   "id": "D022",
+   "person_id": "infeld",
+   "degree_type": "phd",
+   "degree_label": "PhD (physics)",
+   "year": "1921",
+   "institution": "Jagiellonian University in Kraków",
+   "title_original": "Fale świetlne w teorji względności",
+   "title_language": "pl",
+   "advisor": "Władysław Natanson",
+   "status": "corroborated",
+   "source_ids": [
+    "S031",
+    "S032"
+   ]
+  },
+  {
+   "id": "D023",
+   "person_id": "natanson",
+   "degree_type": "historical",
+   "degree_label": "Magister in physics (historical degree)",
+   "year": "1887",
+   "institution": "Imperial University of Dorpat (now University of Tartu)",
+   "title_original": "Über die kinetische Theorie unvollkommener Gase",
+   "title_language": "de",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S033"
+   ]
+  },
+  {
+   "id": "D024",
+   "person_id": "natanson",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "1888",
+   "institution": "Imperial University of Dorpat (now University of Tartu)",
+   "title_original": "Über die kinetische Theorie der Joule’schen Erscheinung",
+   "title_language": "de",
+   "advisor": "Arthur von Oettingen",
+   "status": "corroborated",
+   "source_ids": [
+    "S034",
+    "S033"
+   ]
+  },
+  {
+   "id": "D025",
+   "person_id": "oettingen",
+   "degree_type": "historical",
+   "degree_label": "Magister in physics (historical degree)",
+   "year": "1862",
+   "institution": "Imperial University of Dorpat (now University of Tartu)",
+   "title_original": "Der Rückstand der Leidener Batterie als Prüfungsmittel für die Art der Entladung",
+   "title_language": "de",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S035",
+    "S036",
+    "S037"
+   ]
+  },
+  {
+   "id": "D026",
+   "person_id": "oettingen",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics (dr. phil.)",
+   "year": "1865",
+   "institution": "Imperial University of Dorpat (now University of Tartu)",
+   "title_original": "Ueber die Correction der Thermometer, insbesondere über Bessel’s Kalibrir-Methode",
+   "title_language": "de",
+   "advisor": "Ludwig Friedrich Kämtz",
+   "status": "corroborated",
+   "source_ids": [
+    "S038",
+    "S035",
+    "S036"
+   ]
+  },
+  {
+   "id": "D027",
+   "person_id": "thomson",
+   "degree_type": "historical",
+   "degree_label": "Bachelor of Arts (BA), Mathematical Tripos; Second Wrangler",
+   "year": "1880",
+   "institution": "University of Cambridge, Trinity College",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S039",
+    "S040"
+   ]
+  },
+  {
+   "id": "D028",
+   "person_id": "rayleigh",
+   "degree_type": "historical",
+   "degree_label": "Bachelor of Arts (BA), Mathematical Tripos; Senior Wrangler",
+   "year": "1865",
+   "institution": "University of Cambridge, Trinity College",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S041"
+   ]
+  },
+  {
+   "id": "D029",
+   "person_id": "routh",
+   "degree_type": "historical",
+   "degree_label": "Bachelor of Arts (BA)",
+   "year": "1849",
+   "institution": "University of London; studied at University College London",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S042",
+    "S043"
+   ]
+  },
+  {
+   "id": "D030",
+   "person_id": "routh",
+   "degree_type": "historical",
+   "degree_label": "Master of Arts (MA), examination in mathematics and physics",
+   "year": "1853",
+   "institution": "University of London",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S042",
+    "S043"
+   ]
+  },
+  {
+   "id": "D031",
+   "person_id": "routh",
+   "degree_type": "historical",
+   "degree_label": "Bachelor of Arts (BA), Mathematical Tripos; Senior Wrangler",
+   "year": "1854",
+   "institution": "University of Cambridge, Peterhouse",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S042",
+    "S044"
+   ]
+  },
+  {
+   "id": "D032",
+   "person_id": "hopkins",
+   "degree_type": "historical",
+   "degree_label": "Bachelor of Arts (BA), Mathematical Tripos; Seventh Wrangler",
+   "year": "1827",
+   "institution": "University of Cambridge, Peterhouse",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S045",
+    "S046"
+   ]
+  },
+  {
+   "id": "D033",
+   "person_id": "hopkins",
+   "degree_type": "historical",
+   "degree_label": "Master of Arts (MA), Cambridge",
+   "year": "1830",
+   "institution": "University of Cambridge",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S045"
+   ]
+  },
+  {
+   "id": "D034",
+   "person_id": "de_morgan",
+   "degree_type": "historical",
+   "degree_label": "Bachelor of Arts (BA), Mathematical Tripos; Fourth Wrangler",
+   "year": "1827",
+   "institution": "University of Cambridge, Trinity College",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S047"
+   ]
+  },
+  {
+   "id": "D035",
+   "person_id": "magnus",
+   "degree_type": "phd",
+   "degree_label": "Doctorate of the Faculty of Philosophy — dissertation in chemistry",
+   "year": "1827",
+   "institution": "Universität zu Berlin (now Humboldt-Universität zu Berlin)",
+   "title_original": "De tellurio",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S048",
+    "S049"
+   ]
+  },
+  {
+   "id": "D036",
+   "person_id": "berzelius",
+   "degree_type": "historical",
+   "degree_label": "Doctor of medicine — dissertation pro gradu medico",
+   "year": "1802",
+   "institution": "Uppsala universitet",
+   "title_original": "De electricitatis galvanicæ apparatu cel. Volta excitæ in corpora organica effectu",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S050",
+    "S051"
+   ]
+  },
+  {
+   "id": "D037",
+   "person_id": "pehr_afzelius",
+   "degree_type": "historical",
+   "degree_label": "Filosofie magister — historical degree of the Faculty of Philosophy",
+   "year": "1782",
+   "institution": "Uppsala universitet",
+   "title_original": "Dissertatio gradualis sistens chemiæ progressus a medio sæc. VII ad medium sæc. XVII, pars prior",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S052",
+    "S053",
+    "S054",
+    "S055"
+   ]
+  },
+  {
+   "id": "D038",
+   "person_id": "pehr_afzelius",
+   "degree_type": "historical",
+   "degree_label": "Medicine doktor — historical medical doctorate",
+   "year": "1785",
+   "institution": "Uppsala universitet",
+   "title_original": "Historiae morborum observationibus practicis illustratae, fasciculus I",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S054",
+    "S052"
+   ]
+  },
+  {
+   "id": "D039",
+   "person_id": "bergman",
+   "degree_type": "historical",
+   "degree_label": "Astronomical dissertation (filosofie magister)",
+   "year": "1758",
+   "institution": "Uppsala universitet",
+   "title_original": "De interpolatione astronomica",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S056",
+    "S057"
+   ]
+  },
+  {
+   "id": "D040",
+   "person_id": "stromer",
+   "degree_type": "historical",
+   "degree_label": "Filosofie magister",
+   "year": "",
+   "institution": "Uppsala universitet",
+   "title_original": "",
+   "title_language": "Latin",
+   "advisor": "",
+   "status": "unknown",
+   "source_ids": [
+    "S058",
+    "S059",
+    "S060"
+   ]
+  },
+  {
+   "id": "D041",
+   "person_id": "elvius",
+   "degree_type": "historical",
+   "degree_label": "M.A. / magister artium — historical degree",
+   "year": "1688",
+   "institution": "Uppsala universitet",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S061"
+   ]
+  },
+  {
+   "id": "D042",
+   "person_id": "ferrner",
+   "degree_type": "historical",
+   "degree_label": "Degree and dissertation not established",
+   "year": "",
+   "institution": "Uppsala universitet",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "unknown",
+   "source_ids": [
+    "S062",
+    "S061"
+   ]
+  },
+  {
+   "id": "D043",
+   "person_id": "duhre",
+   "degree_type": "historical",
+   "degree_label": "Degree and dissertation not established",
+   "year": "",
+   "institution": "Uppsala universitet",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "unknown",
+   "source_ids": [
+    "S063",
+    "S061"
+   ]
+  },
+  {
+   "id": "D044",
+   "person_id": "plodzien",
+   "degree_type": "master",
+   "degree_label": "MSc in theoretical physics (with distinction)",
+   "year": "2010",
+   "institution": "Jagiellonian University",
+   "title_original": "Anderson localization of solitons in a Bose-Einstein condensate",
+   "title_language": "en",
+   "advisor": "Krzysztof Sacha",
+   "status": "confirmed",
+   "source_ids": [
+    "S064",
+    "S065"
+   ]
+  },
+  {
+   "id": "D045",
+   "person_id": "plodzien",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "2014",
+   "institution": "Jagiellonian University",
+   "title_original": "Effects of disorder in ultracold atomic gases",
+   "title_language": "en",
+   "advisor": "Krzysztof Sacha",
+   "status": "confirmed",
+   "source_ids": [
+    "S064",
+    "S065"
+   ]
+  },
+  {
+   "id": "D046",
+   "person_id": "kokkelmans",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "1996",
+   "institution": "Technische Universiteit Eindhoven",
+   "title_original": "Enkele onbegrepen effecten in experimenten met atoomklokken",
+   "title_language": "nl",
+   "advisor": "Boudewijn J. Verhaar",
+   "status": "confirmed",
+   "source_ids": [
+    "S066",
+    "S067"
+   ]
+  },
+  {
+   "id": "D047",
+   "person_id": "kokkelmans",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2000",
+   "institution": "Technische Universiteit Eindhoven",
+   "title_original": "Interacting atoms in clocks and condensates",
+   "title_language": "en",
+   "advisor": "Boudewijn J. Verhaar",
+   "status": "confirmed",
+   "source_ids": [
+    "S067"
+   ]
+  },
+  {
+   "id": "D048",
+   "person_id": "verhaar",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1962",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "Collective motions in the nuclear shell model",
+   "title_language": "en",
+   "advisor": "Jan de Boer",
+   "status": "corroborated",
+   "source_ids": [
+    "S068"
+   ]
+  },
+  {
+   "id": "D049",
+   "person_id": "de_boer",
+   "degree_type": "phd",
+   "degree_label": "Doctoraat wis- en natuurkunde",
+   "year": "1940",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "Contribution to the theory of compressed gases",
+   "title_language": "en",
+   "advisor": "Antonius M. J. F. Michels",
+   "status": "confirmed",
+   "source_ids": [
+    "S069"
+   ]
+  },
+  {
+   "id": "D050",
+   "person_id": "de_boer",
+   "degree_type": "historical",
+   "degree_label": "Doctoraalexamen (studies before the doctorate)",
+   "year": "1936",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S069"
+   ]
+  },
+  {
+   "id": "D051",
+   "person_id": "michels",
+   "degree_type": "phd",
+   "degree_label": "Doctoraat wis- en natuurkunde",
+   "year": "1924",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "Het nauwkeurig meten van Isothermen",
+   "title_language": "nl",
+   "advisor": "Philipp A. Kohnstamm",
+   "status": "confirmed",
+   "source_ids": [
+    "S070"
+   ]
+  },
+  {
+   "id": "D052",
+   "person_id": "michels",
+   "degree_type": "historical",
+   "degree_label": "Doctoraalexamen (studies before the doctorate)",
+   "year": "1919",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S070"
+   ]
+  },
+  {
+   "id": "D053",
+   "person_id": "kohnstamm",
+   "degree_type": "phd",
+   "degree_label": "Doctoraat wis- en natuurkunde",
+   "year": "1901",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "Experimenteele onderzoekingen naar aanleiding van de theorie van Van der Waals: het P.T.X.-vlak: voorstudies en methoden",
+   "title_language": "nl",
+   "advisor": "Johannes D. van der Waals",
+   "status": "confirmed",
+   "source_ids": [
+    "S071"
+   ]
+  },
+  {
+   "id": "D054",
+   "person_id": "kohnstamm",
+   "degree_type": "historical",
+   "degree_label": "Doctoraalexamen (studies before the doctorate)",
+   "year": "1899",
+   "institution": "Universiteit van Amsterdam",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S071"
+   ]
+  },
+  {
+   "id": "D055",
+   "person_id": "van_der_waals",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1873",
+   "institution": "Universiteit Leiden",
+   "title_original": "Over de continuiteit van den gas- en vloeistoftoestand",
+   "title_language": "nl",
+   "advisor": "Pieter Leonard Rijke",
+   "status": "confirmed",
+   "source_ids": [
+    "S072"
+   ]
+  },
+  {
+   "id": "D056",
+   "person_id": "rijke",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1836",
+   "institution": "Universiteit Leiden",
+   "title_original": "De origine electricitatis Voltaicae",
+   "title_language": "la",
+   "advisor": "Pieter Johannes Uylenbroek",
+   "status": "confirmed",
+   "source_ids": [
+    "S072"
+   ]
+  },
+  {
+   "id": "D057",
+   "person_id": "uylenbroek",
+   "degree_type": "historical",
+   "degree_label": "Dissertation in oriental geography",
+   "year": "1822",
+   "institution": "Universiteit Leiden",
+   "title_original": "Specimen geographico-historicum exhibens dissertationem de Ibn Haukalo geographo, nec non descriptionem Iracae Persicae cum ex eo scriptore tum ex aliis mss. arabicis bibl. L. B. petitam",
+   "title_language": "la",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S073",
+    "S074"
+   ]
+  },
+  {
+   "id": "D058",
+   "person_id": "damski",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2003",
+   "institution": "Jagiellonian University",
+   "title_original": "Collective excitations in degenerate quantum gases",
+   "title_language": "en",
+   "advisor": "Jakub Zakrzewski",
+   "status": "confirmed",
+   "source_ids": [
+    "S002",
+    "S075"
+   ]
+  },
+  {
+   "id": "D059",
+   "person_id": "zyczkowski",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1987",
+   "institution": "Jagiellonian University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Jan Mostowski",
+   "status": "confirmed",
+   "source_ids": [
+    "S075",
+    "S076"
+   ]
+  },
+  {
+   "id": "D060",
+   "person_id": "mostowski",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1975",
+   "institution": "",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Iwo Białynicki-Birula",
+   "status": "user",
+   "source_ids": [
+    "S075"
+   ]
+  },
+  {
+   "id": "D061",
+   "person_id": "kaemtz",
+   "degree_type": "phd",
+   "degree_label": "PhD (year according to NDB)",
+   "year": "1822",
+   "institution": "Universität Halle",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "unknown",
+   "source_ids": [
+    "S111",
+    "S112"
+   ]
+  },
+  {
+   "id": "D062",
+   "person_id": "kaemtz",
+   "degree_type": "historical",
+   "degree_label": "Dr. phil. habil. (according to MGP)",
+   "year": "1823",
+   "institution": "Martin-Luther-Universität Halle-Wittenberg",
+   "title_original": "De Legibus repulsionum electricarum mathematicis",
+   "title_language": "la",
+   "advisor": "",
+   "status": "catalogued",
+   "source_ids": [
+    "S113",
+    "S114"
+   ]
+  },
+  {
+   "id": "D063",
+   "person_id": "pauli",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1921",
+   "institution": "Ludwig Maximilian University of Munich",
+   "title_original": "Über das Modell des Wasserstoff-Molekülions",
+   "title_language": "de",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S122",
+    "S140",
+    "S141"
+   ]
+  },
+  {
+   "id": "D064",
+   "person_id": "born",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1906",
+   "institution": "University of Göttingen",
+   "title_original": "Untersuchungen über die Stabilität der elastischen Linie in Ebene und Raum, unter verschiedenen Grenzbedingungen",
+   "title_language": "de",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S142",
+    "S143"
+   ]
+  },
+  {
+   "id": "D065",
+   "person_id": "bohr",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1911",
+   "institution": "University of Copenhagen",
+   "title_original": "Studier over Metallernes Elektrontheori",
+   "title_language": "da",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S144",
+    "S145"
+   ]
+  },
+  {
+   "id": "D066",
+   "person_id": "lenz",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1911",
+   "institution": "Ludwig Maximilian University of Munich",
+   "title_original": "Über das elektromagnetische Wechselfeld der Spulen und deren Wechselstrom-Widerstand, Selbstinduktion und Kapazität",
+   "title_language": "de",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S129",
+    "S130"
+   ]
+  },
+  {
+   "id": "D067",
+   "person_id": "sommerfeld",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1891",
+   "institution": "University of Königsberg",
+   "title_original": "Die willkürlichen Functionen in der mathematischen Physik",
+   "title_language": "de",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S131"
+   ]
+  },
+  {
+   "id": "D068",
+   "person_id": "oppenheimer",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1927",
+   "institution": "University of Göttingen",
+   "title_original": "Zur Quantentheorie kontinuierlicher Spektren",
+   "title_language": "de",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S146"
+   ]
+  },
+  {
+   "id": "D069",
+   "person_id": "ehrenfest",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1904",
+   "institution": "University of Vienna",
+   "title_original": "Die Bewegung starrer Körper in Flüssigkeiten und die Mechanik von Hertz",
+   "title_language": "de",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S147",
+    "S148"
+   ]
+  },
+  {
+   "id": "D070",
+   "person_id": "holland",
+   "degree_type": "phd",
+   "degree_label": "D.Phil. (Physics)",
+   "year": "1994",
+   "institution": "University of Oxford",
+   "title_original": "A measurement approach to the quantum dynamics of open systems",
+   "title_language": "en",
+   "advisor": "Keith Burnett",
+   "status": "confirmed",
+   "source_ids": [
+    "S162",
+    "S163"
+   ]
+  },
+  {
+   "id": "D071",
+   "person_id": "holland",
+   "degree_type": "master",
+   "degree_label": "M.Sc. (Physics)",
+   "year": "1990",
+   "institution": "University of Auckland",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Daniel Frank Walls",
+   "status": "confirmed",
+   "source_ids": [
+    "S162",
+    "S164"
+   ]
+  },
+  {
+   "id": "D072",
+   "person_id": "salomon",
+   "degree_type": "phd",
+   "degree_label": "Doctorat d’État ès sciences physiques",
+   "year": "1984",
+   "institution": "Université Paris XIII (Université Paris-Nord)",
+   "title_original": "Franges de Ramsey et spectroscopie laser à ultra-haute résolution dans l'infrarouge",
+   "title_language": "fr",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S165",
+    "S166",
+    "S167"
+   ]
+  },
+  {
+   "id": "D073",
+   "person_id": "salomon",
+   "degree_type": "phd",
+   "degree_label": "Doctorat de troisième cycle",
+   "year": "1979",
+   "institution": "Université Paris XIII (Université Paris-Nord)",
+   "title_original": "Spectroscopie de saturation à très haute résolution au moyen de lasers guidés d'ondes à CO2 : Etude théorique de la forme de raie en champ fort et application aux franges de Ramsey",
+   "title_language": "fr",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S168",
+    "S167",
+    "S158"
+   ]
+  },
+  {
+   "id": "D074",
+   "person_id": "salomon",
+   "degree_type": "historical",
+   "degree_label": "DEA d’Optique Quantique",
+   "year": "1977",
+   "institution": "Orsay (name as in the CV)",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S167"
+   ]
+  },
+  {
+   "id": "D075",
+   "person_id": "hall",
+   "degree_type": "phd",
+   "degree_label": "Ph.D. (Physics)",
+   "year": "1961",
+   "institution": "Carnegie Institute of Technology",
+   "title_original": "Electron spin resonance of interstitial hydrogen atoms in CaF2",
+   "title_language": "en",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S169",
+    "S170",
+    "S171"
+   ]
+  },
+  {
+   "id": "D076",
+   "person_id": "hall",
+   "degree_type": "master",
+   "degree_label": "M.S. (Physics)",
+   "year": "1958",
+   "institution": "Carnegie Institute of Technology",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S169",
+    "S172",
+    "S187",
+    "S188"
+   ]
+  },
+  {
+   "id": "D077",
+   "person_id": "plebanski",
+   "degree_type": "master",
+   "degree_label": "MSc in physics",
+   "year": "1951",
+   "institution": "University of Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S177"
+   ]
+  },
+  {
+   "id": "D078",
+   "person_id": "plebanski",
+   "degree_type": "phd",
+   "degree_label": "Doctorate",
+   "year": "1954",
+   "institution": "University of Warsaw",
+   "title_original": "O funkcji stanu w kwantowej teorii pola",
+   "title_language": "Polish",
+   "advisor": "Wojciech Rubinowicz",
+   "status": "confirmed",
+   "source_ids": [
+    "S177"
+   ]
+  },
+  {
+   "id": "D079",
+   "person_id": "bohr",
+   "degree_type": "master",
+   "degree_label": "Magister / magisterkonferens in physics",
+   "year": "1909",
+   "institution": "University of Copenhagen",
+   "title_original": "En Fremstilling af Elektrontheoriens Anvendelse til Forklaring af Metallernes fysiske Egenskaber",
+   "title_language": "da",
+   "advisor": "Christian Christiansen",
+   "status": "confirmed",
+   "source_ids": [
+    "S181",
+    "S127",
+    "S182",
+    "S183",
+    "S184"
+   ]
+  },
+  {
+   "id": "D080",
+   "person_id": "rutherford",
+   "degree_type": "master",
+   "degree_label": "M.A. with distinction in mathematics and experimental sciences",
+   "year": "1893",
+   "institution": "University of New Zealand, studied at Canterbury College",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S185",
+    "S186"
+   ]
+  },
+  {
+   "id": "D081",
+   "person_id": "sommerfeld",
+   "degree_type": "historical",
+   "degree_label": "Staatliche Prüfung für das Lehramt — state teaching examination",
+   "year": "1892",
+   "institution": "University of Königsberg",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "confirmed",
+   "source_ids": [
+    "S131"
+   ]
+  }
+ ],
+ "relationships": [
+  {
+   "id": "R001",
+   "from": "zakrzewski",
+   "to": "sacha",
+   "kind": "phd",
+   "label": "PhD 1998",
+   "status": "confirmed",
+   "source_ids": [
+    "S002",
+    "S001"
+   ]
+  },
+  {
+   "id": "R002",
+   "from": "rzazewski",
+   "to": "zakrzewski",
+   "kind": "phd",
+   "label": "PhD 1985",
+   "status": "corroborated",
+   "source_ids": [
+    "S077",
+    "S078",
+    "S003"
+   ]
+  },
+  {
+   "id": "R003",
+   "from": "bialynicki",
+   "to": "rzazewski",
+   "kind": "phd",
+   "label": "PhD 1972",
+   "status": "corroborated",
+   "source_ids": [
+    "S079",
+    "S080"
+   ]
+  },
+  {
+   "id": "R004",
+   "from": "rzazewski",
+   "to": "lewenstein",
+   "kind": "phd",
+   "label": "PhD 1983, co-supervisor",
+   "status": "confirmed",
+   "source_ids": [
+    "S007",
+    "S081",
+    "S082"
+   ]
+  },
+  {
+   "id": "R005",
+   "from": "haake",
+   "to": "lewenstein",
+   "kind": "phd",
+   "label": "PhD 1983, co-supervisor",
+   "status": "confirmed",
+   "source_ids": [
+    "S007",
+    "S081"
+   ]
+  },
+  {
+   "id": "R006",
+   "from": "weidlich",
+   "to": "haake",
+   "kind": "phd",
+   "label": "PhD 1968",
+   "status": "confirmed",
+   "source_ids": [
+    "S008"
+   ]
+  },
+  {
+   "id": "R007",
+   "from": "ludwig",
+   "to": "weidlich",
+   "kind": "phd",
+   "label": "PhD 1957",
+   "status": "confirmed",
+   "source_ids": [
+    "S083"
+   ]
+  },
+  {
+   "id": "R008",
+   "from": "glauber",
+   "to": "haake",
+   "kind": "postdoc",
+   "label": "postdoc 1970–1971",
+   "status": "confirmed",
+   "source_ids": [
+    "S008"
+   ]
+  },
+  {
+   "id": "R009",
+   "from": "glauber",
+   "to": "lewenstein",
+   "kind": "postdoc",
+   "label": "postdoc 1986–1989",
+   "status": "confirmed",
+   "source_ids": [
+    "S084",
+    "S007",
+    "S081"
+   ]
+  },
+  {
+   "id": "R010",
+   "from": "schwinger",
+   "to": "glauber",
+   "kind": "phd",
+   "label": "PhD 1949",
+   "status": "confirmed",
+   "source_ids": [
+    "S085",
+    "S086"
+   ]
+  },
+  {
+   "id": "R011",
+   "from": "rabi",
+   "to": "schwinger",
+   "kind": "phd",
+   "label": "PhD 1939",
+   "status": "confirmed",
+   "source_ids": [
+    "S087"
+   ]
+  },
+  {
+   "id": "R012",
+   "from": "wills",
+   "to": "rabi",
+   "kind": "phd",
+   "label": "PhD",
+   "status": "confirmed",
+   "source_ids": [
+    "S088"
+   ]
+  },
+  {
+   "id": "R013",
+   "from": "webster",
+   "to": "wills",
+   "kind": "phd",
+   "label": "PhD 1897",
+   "status": "confirmed",
+   "source_ids": [
+    "S089",
+    "S090"
+   ]
+  },
+  {
+   "id": "R014",
+   "from": "helmholtz",
+   "to": "webster",
+   "kind": "phd",
+   "label": "PhD 1890",
+   "status": "confirmed",
+   "source_ids": [
+    "S091",
+    "S026"
+   ]
+  },
+  {
+   "id": "R015",
+   "from": "infeld",
+   "to": "bialynicki",
+   "kind": "phd",
+   "label": "PhD 1959",
+   "status": "confirmed",
+   "source_ids": [
+    "S092",
+    "S093",
+    "S094"
+   ]
+  },
+  {
+   "id": "R016",
+   "from": "natanson",
+   "to": "infeld",
+   "kind": "phd",
+   "label": "PhD 1921",
+   "status": "corroborated",
+   "source_ids": [
+    "S095"
+   ]
+  },
+  {
+   "id": "R017",
+   "from": "oettingen",
+   "to": "natanson",
+   "kind": "phd",
+   "label": "PhD 1888",
+   "status": "corroborated",
+   "source_ids": [
+    "S096",
+    "S097",
+    "S033"
+   ]
+  },
+  {
+   "id": "R018",
+   "from": "thomson",
+   "to": "natanson",
+   "kind": "mentor",
+   "label": "research stay · c. 1886–1887",
+   "status": "corroborated",
+   "source_ids": [
+    "S098",
+    "S099",
+    "S100"
+   ]
+  },
+  {
+   "id": "R019",
+   "from": "rayleigh",
+   "to": "thomson",
+   "kind": "mentor",
+   "label": "supervised research · from 1880",
+   "status": "confirmed",
+   "source_ids": [
+    "S101",
+    "S102"
+   ]
+  },
+  {
+   "id": "R020",
+   "from": "routh",
+   "to": "rayleigh",
+   "kind": "mentor",
+   "label": "mathematics tutor · 1861–1865",
+   "status": "confirmed",
+   "source_ids": [
+    "S041"
+   ]
+  },
+  {
+   "id": "R021",
+   "from": "hopkins",
+   "to": "routh",
+   "kind": "mentor",
+   "label": "mathematics tutor · c. 1850–1854",
+   "status": "confirmed",
+   "source_ids": [
+    "S044"
+   ]
+  },
+  {
+   "id": "R022",
+   "from": "de_morgan",
+   "to": "routh",
+   "kind": "mentor",
+   "label": "studied mathematics · UCL, 1847–1849",
+   "status": "confirmed",
+   "source_ids": [
+    "S044",
+    "S043"
+   ]
+  },
+  {
+   "id": "R023",
+   "from": "magnus",
+   "to": "oettingen",
+   "kind": "mentor",
+   "label": "laboratory work · 1860–1862",
+   "status": "corroborated",
+   "source_ids": [
+    "S036",
+    "S103"
+   ]
+  },
+  {
+   "id": "R024",
+   "from": "berzelius",
+   "to": "magnus",
+   "kind": "mentor",
+   "label": "postdoctoral study · 1827–1829",
+   "status": "corroborated",
+   "source_ids": [
+    "S049",
+    "S104"
+   ]
+  },
+  {
+   "id": "R025",
+   "from": "pehr_afzelius",
+   "to": "berzelius",
+   "kind": "praeses",
+   "label": "praeses of medical dissertation · 1802",
+   "status": "confirmed",
+   "source_ids": [
+    "S050"
+   ]
+  },
+  {
+   "id": "R026",
+   "from": "bergman",
+   "to": "pehr_afzelius",
+   "kind": "praeses",
+   "label": "praeses of philosophical dissertation · 1782",
+   "status": "corroborated",
+   "source_ids": [
+    "S053",
+    "S054"
+   ]
+  },
+  {
+   "id": "R027",
+   "from": "ferrner",
+   "to": "bergman",
+   "kind": "praeses",
+   "label": "praeses of astronomical dissertation · 1758",
+   "status": "confirmed",
+   "source_ids": [
+    "S105"
+   ]
+  },
+  {
+   "id": "R028",
+   "from": "stromer",
+   "to": "ferrner",
+   "kind": "mentor",
+   "label": "study and astronomical observations · c. 1749",
+   "status": "corroborated",
+   "source_ids": [
+    "S062",
+    "S106"
+   ]
+  },
+  {
+   "id": "R029",
+   "from": "duhre",
+   "to": "stromer",
+   "kind": "mentor",
+   "label": "mathematics teacher · 18th c.",
+   "status": "corroborated",
+   "source_ids": [
+    "S063"
+   ]
+  },
+  {
+   "id": "R030",
+   "from": "elvius",
+   "to": "duhre",
+   "kind": "mentor",
+   "label": "studies at Uppsala · from 1695",
+   "status": "corroborated",
+   "source_ids": [
+    "S063"
+   ]
+  },
+  {
+   "id": "R031",
+   "from": "verhaar",
+   "to": "kokkelmans",
+   "kind": "phd",
+   "label": "PhD 2000",
+   "status": "confirmed",
+   "source_ids": [
+    "S107",
+    "S067"
+   ]
+  },
+  {
+   "id": "R032",
+   "from": "de_boer",
+   "to": "verhaar",
+   "kind": "phd",
+   "label": "PhD 1962",
+   "status": "corroborated",
+   "source_ids": [
+    "S068",
+    "S108"
+   ]
+  },
+  {
+   "id": "R033",
+   "from": "michels",
+   "to": "de_boer",
+   "kind": "phd",
+   "label": "PhD 1940",
+   "status": "confirmed",
+   "source_ids": [
+    "S109",
+    "S110"
+   ]
+  },
+  {
+   "id": "R034",
+   "from": "kohnstamm",
+   "to": "michels",
+   "kind": "phd",
+   "label": "PhD 1924",
+   "status": "confirmed",
+   "source_ids": [
+    "S070"
+   ]
+  },
+  {
+   "id": "R035",
+   "from": "van_der_waals",
+   "to": "kohnstamm",
+   "kind": "phd",
+   "label": "PhD 1901",
+   "status": "confirmed",
+   "source_ids": [
+    "S071"
+   ]
+  },
+  {
+   "id": "R036",
+   "from": "rijke",
+   "to": "van_der_waals",
+   "kind": "phd",
+   "label": "PhD 1873",
+   "status": "confirmed",
+   "source_ids": [
+    "S110"
+   ]
+  },
+  {
+   "id": "R037",
+   "from": "uylenbroek",
+   "to": "rijke",
+   "kind": "phd",
+   "label": "PhD 1836",
+   "status": "confirmed",
+   "source_ids": [
+    "S110"
+   ]
+  },
+  {
+   "id": "R038",
+   "from": "sacha",
+   "to": "plodzien",
+   "kind": "master",
+   "label": "MSc 2010",
+   "status": "confirmed",
+   "source_ids": [
+    "S064",
+    "S065"
+   ]
+  },
+  {
+   "id": "R039",
+   "from": "sacha",
+   "to": "plodzien",
+   "kind": "phd",
+   "label": "PhD 2014",
+   "status": "confirmed",
+   "source_ids": [
+    "S064",
+    "S065"
+   ]
+  },
+  {
+   "id": "R040",
+   "from": "kokkelmans",
+   "to": "plodzien",
+   "kind": "postdoc",
+   "label": "postdoc 2015–2017",
+   "status": "confirmed",
+   "source_ids": [
+    "S064",
+    "S065"
+   ]
+  },
+  {
+   "id": "R041",
+   "from": "lewenstein",
+   "to": "plodzien",
+   "kind": "postdoc",
+   "label": "postdoc 2021–2026",
+   "status": "confirmed",
+   "source_ids": [
+    "S064",
+    "S065"
+   ]
+  },
+  {
+   "id": "R042",
+   "from": "verhaar",
+   "to": "kokkelmans",
+   "kind": "master",
+   "label": "MSc 1996",
+   "status": "confirmed",
+   "source_ids": [
+    "S066"
+   ]
+  },
+  {
+   "id": "R043",
+   "from": "zakrzewski",
+   "to": "damski",
+   "kind": "phd",
+   "label": "PhD 2003",
+   "status": "confirmed",
+   "source_ids": [
+    "S002",
+    "S075"
+   ]
+  },
+  {
+   "id": "R044",
+   "from": "mostowski",
+   "to": "zyczkowski",
+   "kind": "phd",
+   "label": "PhD 1987",
+   "status": "confirmed",
+   "source_ids": [
+    "S075",
+    "S076"
+   ]
+  },
+  {
+   "id": "R045",
+   "from": "bialynicki",
+   "to": "mostowski",
+   "kind": "phd",
+   "label": "PhD 1975",
+   "status": "user",
+   "source_ids": [
+    "S075"
+   ]
+  },
+  {
+   "id": "R046",
+   "from": "zakrzewski",
+   "to": "sacha",
+   "kind": "master",
+   "label": "MSc 1995",
+   "status": "confirmed",
+   "source_ids": [
+    "S002"
+   ]
+  },
+  {
+   "id": "R047",
+   "from": "rzazewski",
+   "to": "lewenstein",
+   "kind": "master",
+   "label": "MSc 1978",
+   "status": "confirmed",
+   "source_ids": [
+    "S082",
+    "S081",
+    "S065"
+   ]
+  },
+  {
+   "id": "R048",
+   "from": "infeld",
+   "to": "bialynicki",
+   "kind": "master",
+   "label": "MSc 1956 — attribution per FNP; sources disagree",
+   "status": "uncertain",
+   "source_ids": [
+    "S093",
+    "S178",
+    "S177",
+    "S092",
+    "S179"
+   ]
+  },
+  {
+   "id": "R049",
+   "from": "oettingen",
+   "to": "natanson",
+   "kind": "master",
+   "label": "magister in physics 1887",
+   "status": "corroborated",
+   "source_ids": [
+    "S097"
+   ]
+  },
+  {
+   "id": "R050",
+   "from": "kaemtz",
+   "to": "oettingen",
+   "kind": "phd",
+   "label": "PhD 1865 · MGP",
+   "status": "catalogued",
+   "source_ids": [
+    "S115",
+    "S116",
+    "S117"
+   ]
+  },
+  {
+   "id": "R051",
+   "from": "pauli",
+   "to": "glauber",
+   "kind": "postdoc",
+   "label": "postdoc, spring 1950",
+   "status": "confirmed",
+   "source_ids": [
+    "S120",
+    "S121"
+   ]
+  },
+  {
+   "id": "R052",
+   "from": "born",
+   "to": "pauli",
+   "kind": "postdoc",
+   "label": "postdoctoral assistantship, 1921–1922",
+   "status": "confirmed",
+   "source_ids": [
+    "S122",
+    "S123"
+   ]
+  },
+  {
+   "id": "R053",
+   "from": "lenz",
+   "to": "pauli",
+   "kind": "postdoc",
+   "label": "postdoctoral assistantship, summer 1922",
+   "status": "confirmed",
+   "source_ids": [
+    "S122",
+    "S124"
+   ]
+  },
+  {
+   "id": "R054",
+   "from": "bohr",
+   "to": "pauli",
+   "kind": "postdoc",
+   "label": "postdoctoral research stay, 1922–1923",
+   "status": "confirmed",
+   "source_ids": [
+    "S122",
+    "S123"
+   ]
+  },
+  {
+   "id": "R055",
+   "from": "thomson",
+   "to": "bohr",
+   "kind": "postdoc",
+   "label": "postdoctoral research fellowship, 1911–1912",
+   "status": "confirmed",
+   "source_ids": [
+    "S125",
+    "S126",
+    "S127"
+   ]
+  },
+  {
+   "id": "R056",
+   "from": "rutherford",
+   "to": "bohr",
+   "kind": "postdoc",
+   "label": "postdoctoral research fellowship, 1912",
+   "status": "confirmed",
+   "source_ids": [
+    "S125",
+    "S127"
+   ]
+  },
+  {
+   "id": "R057",
+   "from": "sommerfeld",
+   "to": "lenz",
+   "kind": "postdoc",
+   "label": "postdoctoral assistantship, 1911–1920",
+   "status": "confirmed",
+   "source_ids": [
+    "S128",
+    "S129",
+    "S130"
+   ]
+  },
+  {
+   "id": "R058",
+   "from": "klein",
+   "to": "sommerfeld",
+   "kind": "postdoc",
+   "label": "postdoctoral assistantship, 1894–1896",
+   "status": "confirmed",
+   "source_ids": [
+    "S131",
+    "S132",
+    "S133"
+   ]
+  },
+  {
+   "id": "R059",
+   "from": "oppenheimer",
+   "to": "glauber",
+   "kind": "postdoc",
+   "label": "postdoc / study with Oppenheimer, 1949–1951",
+   "status": "corroborated",
+   "source_ids": [
+    "S134",
+    "S135"
+   ]
+  },
+  {
+   "id": "R060",
+   "from": "ehrenfest",
+   "to": "oppenheimer",
+   "kind": "postdoc",
+   "label": "postdoctoral fellowship, autumn 1928",
+   "status": "confirmed",
+   "source_ids": [
+    "S136",
+    "S137",
+    "S138"
+   ]
+  },
+  {
+   "id": "R061",
+   "from": "pauli",
+   "to": "oppenheimer",
+   "kind": "postdoc",
+   "label": "postdoctoral fellowship, 1929",
+   "status": "confirmed",
+   "source_ids": [
+    "S137",
+    "S136",
+    "S139"
+   ]
+  },
+  {
+   "id": "R062",
+   "from": "holland",
+   "to": "kokkelmans",
+   "kind": "postdoc",
+   "label": "Candidate postdoc supervisor, c. 2000–2002",
+   "status": "uncertain",
+   "source_ids": [
+    "S154",
+    "S155",
+    "S067"
+   ]
+  },
+  {
+   "id": "R063",
+   "from": "salomon",
+   "to": "kokkelmans",
+   "kind": "postdoc",
+   "label": "Candidate postdoc supervisor, c. 2002–2004",
+   "status": "uncertain",
+   "source_ids": [
+    "S067",
+    "S156",
+    "S157"
+   ]
+  },
+  {
+   "id": "R064",
+   "from": "hall",
+   "to": "salomon",
+   "kind": "postdoc",
+   "label": "Postdoc in Hall's group, 1984 or 1985",
+   "status": "confirmed",
+   "source_ids": [
+    "S158",
+    "S159"
+   ]
+  },
+  {
+   "id": "R065",
+   "from": "bender",
+   "to": "hall",
+   "kind": "postdoc",
+   "label": "NRC postdoc from 1961",
+   "status": "confirmed",
+   "source_ids": [
+    "S160"
+   ]
+  },
+  {
+   "id": "R066",
+   "from": "burnett",
+   "to": "holland",
+   "kind": "phd",
+   "label": "D.Phil. 1994",
+   "status": "confirmed",
+   "source_ids": [
+    "S161"
+   ]
+  },
+  {
+   "id": "R067",
+   "from": "plebanski",
+   "to": "bialynicki",
+   "kind": "master",
+   "label": "MSc supervision 1956",
+   "status": "confirmed",
+   "source_ids": [
+    "S178",
+    "S177",
+    "S092",
+    "S179"
+   ]
+  },
+  {
+   "id": "R068",
+   "from": "walls",
+   "to": "holland",
+   "kind": "master",
+   "label": "research supervision for M.Sc., 1990",
+   "status": "corroborated",
+   "source_ids": [
+    "S164"
+   ]
+  },
+  {
+   "id": "R069",
+   "from": "christiansen",
+   "to": "bohr",
+   "kind": "master",
+   "label": "master's thesis supervision, 1909",
+   "status": "corroborated",
+   "source_ids": [
+    "S183",
+    "S182",
+    "S189"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "S001",
+   "title": "Krzysztof Sacha — CV",
+   "url": "https://chaos.if.uj.edu.pl/~sacha/encv.html"
+  },
+  {
+   "id": "S002",
+   "title": "Jakub Zakrzewski — list of supervised theses",
+   "url": "https://chaos.if.uj.edu.pl/~kuba/uczniowie.html"
+  },
+  {
+   "id": "S003",
+   "title": "Jakub Zakrzewski — CV, December 2025",
+   "url": "https://chaos.if.uj.edu.pl/~kuba/jzcv25.pdf"
+  },
+  {
+   "id": "S004",
+   "title": "Magdalena Bajer, Zakrzewscy — interview with Jakub Zakrzewski, Forum Akademickie 5/2012",
+   "url": "https://prenumeruj.forumakademickie.pl/fa/2012/05/zakrzewscy/"
+  },
+  {
+   "id": "S005",
+   "title": "J. Zakrzewski, 1986 article — bibliography citing Thesis Warsaw 1984",
+   "url": "https://chaos.if.uj.edu.pl/~kuba/Articles/puls86.pdf"
+  },
+  {
+   "id": "S006",
+   "title": "International Commission for Optics, Towards ICO-23: Galileo Galilei Award 2013 laureate, PDF p. 187",
+   "url": "https://e-ico.org/blog/wp-content/uploads/2022/02/GreenBook2014.pdf"
+  },
+  {
+   "id": "S007",
+   "title": "Maciej Lewenstein — CV, ICREA, p. 1",
+   "url": "https://www.icrea.cat/cvs/17467/maciej-andrzej-lewenstein/"
+  },
+  {
+   "id": "S008",
+   "title": "Obituary of Fritz Haake by colleagues, Physik Journal 19 (2020), no. 2",
+   "url": "https://pro-physik.de/zeitschriften/download/19693"
+  },
+  {
+   "id": "S009",
+   "title": "S. Gnutzmann et al., Special Issue in Honour of the Life and Work of Fritz Haake, J. Phys. A 54 (2021) 130301",
+   "url": "https://eprints.lancs.ac.uk/id/eprint/154830/1/Fritz_jpa_final_amendments.pdf"
+  },
+  {
+   "id": "S010",
+   "title": "UDE, news of Fritz Haake's death — source of the conflicting year 1965",
+   "url": "https://www.uni-due.de/2019-11-20-physiker-fritz-haake-verstorben"
+  },
+  {
+   "id": "S011",
+   "title": "H. Grabert, G. Haag, F. Haake and U. Weiss, Nachruf auf Wolfgang Weidlich, Physik Journal 14 (2015), no. 12, p. 50",
+   "url": "https://pro-physik.de/zeitschriften/download/12184"
+  },
+  {
+   "id": "S012",
+   "title": "LEO-BW / Südwestdeutscher Bibliotheksverbund — record of Wolfgang Weidlich's dissertation, PPN 1109544596",
+   "url": "https://www.leo-bw.de/en/detail/-/Detail/details/DOKUMENT/bsz_swb/1109544596/Nichtlokaler%20Lagrange-%20und%20Hamilton-Formalismus%20f%C3%BCr%20Felder%20mit%20inneren%20Koordination%20vorgelegt%20von%20Wolfgang%20Weidlich"
+  },
+  {
+   "id": "S013",
+   "title": "TU Berlin, Catalogus Professorum — Günther Ludwig",
+   "url": "https://www.cp.tu-berlin.de/person/3527"
+  },
+  {
+   "id": "S014",
+   "title": "Smithsonian, inventory of Peenemünde Technical Reports, item 86/105, Box 3 Folder 1",
+   "url": "https://sirismm.si.edu/EADpdfs/NASM.XXXX.0192.pdf"
+  },
+  {
+   "id": "S015",
+   "title": "Harvard Physics PhD Theses, 1873–1953, year 1949",
+   "url": "https://www.physics.harvard.edu/sites/g/files/omnuum6476/files/PhD1873-1953.pdf"
+  },
+  {
+   "id": "S016",
+   "title": "R. J. Glauber, On the Gauge Invariance of the Neutral Vector Meson Theory, 1953 — footnote on the PhD submission in June 1949",
+   "url": "https://academic.oup.com/ptp/article/9/3/295/1919819"
+  },
+  {
+   "id": "S017",
+   "title": "American National Biography — Julian Seymour Schwinger",
+   "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570576495"
+  },
+  {
+   "id": "S018",
+   "title": "Biography of Schwinger provided by Columbia University — dissertation as a collection of papers",
+   "url": "https://www.physics.columbia.edu/sites/www.physics.columbia.edu/files/content/Schwinger%20Article.pdf"
+  },
+  {
+   "id": "S019",
+   "title": "Open Library catalogue — On the magnetic scattering of neutrons, note on the 1939 Columbia doctorate",
+   "url": "https://openlibrary.org/works/OL38935291W/On_the_magnetic_scattering_of_neutrons"
+  },
+  {
+   "id": "S020",
+   "title": "ProQuest Dissertations & Theses — I. I. Rabi's dissertation, record 301734731",
+   "url": "https://www.proquest.com/docview/301734731/"
+  },
+  {
+   "id": "S021",
+   "title": "APS News, Isidor Rabi: Scientist and Citizen, July 1998",
+   "url": "https://www.aps.org/apsnews/1998/07/isidor-rabi-scientist-and-citizen"
+  },
+  {
+   "id": "S022",
+   "title": "I. I. Rabi, On the Principal Magnetic Susceptibilities of Crystals, Physical Review 29, 174 (1927)",
+   "url": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.29.174"
+  },
+  {
+   "id": "S023",
+   "title": "L. N. Wilson, List of degrees granted at Clark University and Clark College, 1889–1914, pp. 3 and 7",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/List_of_degrees_granted_at_Clark_university_and_Clark_college,_1889-1914_.._(IA_listofdegreesgra00wilsrich).pdf"
+  },
+  {
+   "id": "S024",
+   "title": "American National Biography — Arthur Gordon Webster",
+   "url": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570604175"
+  },
+  {
+   "id": "S025",
+   "title": "Digital copy of Webster's dissertation, Google Books / Google Play",
+   "url": "https://play.google.com/store/books/details/Arthur_Gordon_Webster_Versuche_%C3%BCber_eine_Methode_z?id=cFljPkXrqhQC"
+  },
+  {
+   "id": "S026",
+   "title": "Clark University — biography of Arthur Gordon Webster",
+   "url": "https://www.clarku.edu/news/2023/06/22/wherever-science-is-discussed-his-name-was-known/"
+  },
+  {
+   "id": "S027",
+   "title": "Humboldt-Universität zu Berlin — annotated edition of Helmholtz's dissertation with a reproduction of the original title page",
+   "url": "https://edoc.hu-berlin.de/server/api/core/bitstreams/0a26c9b4-d0a6-476a-af97-30df4bbddc81/content"
+  },
+  {
+   "id": "S028",
+   "title": "Humboldt-Universität zu Berlin — description of the edition of Helmholtz's dissertation",
+   "url": "https://edoc.hu-berlin.de/items/68b915e5-4352-435a-8a2e-fd4f8e376922"
+  },
+  {
+   "id": "S029",
+   "title": "Leo Koenigsberger, Hermann von Helmholtz, vol. 1, p. 48",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Hermann_von_Helmholtz_%28IA_gri_33125007822345%29.pdf"
+  },
+  {
+   "id": "S030",
+   "title": "Foundation for Polish Science: Iwo Białynicki-Birula, FNP Prize laureate 2014",
+   "url": "https://archiwalna.fnp.org.pl/prof-iwo-bialynicki-birula-laureat-nagrody-fnp-2014/"
+  },
+  {
+   "id": "S031",
+   "title": "Bronisław Średniawa, Recepcja teorii względności w Polsce, Kwartalnik Historii Nauki i Techniki 30 (1985), p. 563",
+   "url": "https://bazhum.muzhp.pl/media/texts/kwartalnik-historii-nauki-i-techniki/1985-tom-30-numer-3-4/kwartalnik_historii_nauki_i_techniki-r1985-t30-n3_4-s555-584.pdf"
+  },
+  {
+   "id": "S032",
+   "title": "National Library of Poland, Bibliografia polska 1901–1939, vol. 12, item 89327",
+   "url": "https://www.bn.org.pl/download/document/1301389312.pdf"
+  },
+  {
+   "id": "S033",
+   "title": "Papers published by late Lad. Natanson, Acta Physica Polonica 6 (1937), p. 300, items 15a and 19",
+   "url": "https://sbc.org.pl/Content/305635/PDF/ii29501_6-1937-04-0001.pdf"
+  },
+  {
+   "id": "S034",
+   "title": "Krzysztof Czapla, Władysław Natanson — fizyk i filozof, Zagadnienia Filozoficzne w Nauce 36 (2005)",
+   "url": "https://www.zfn.edu.pl/index.php/zfn/article/download/346/351"
+  },
+  {
+   "id": "S035",
+   "title": "University of Tartu, Album Academicum: Arthur von Oettingen, matriculation number 6145",
+   "url": "https://albumacademicum.ut.ee/index_en.html"
+  },
+  {
+   "id": "S036",
+   "title": "Toomas Pung, Baltisaksa teadlasperekond von Oettingenid, pp. 62–63 and German summary p. 76",
+   "url": "https://oes.ut.ee/wp-content/uploads/Pung.pdf"
+  },
+  {
+   "id": "S037",
+   "title": "Arthur von Oettingen, Der Rückstand der Leidener Batterie als Prüfungsmittel für die Art der Entladung, original in the Tartu repository",
+   "url": "https://dspace.ut.ee/bitstreams/d063da96-4b93-476d-ba01-b2d1a5f9fa3e/download"
+  },
+  {
+   "id": "S038",
+   "title": "Arthur von Oettingen, Ueber die Correction der Thermometer, insbesondere über Bessel’s Kalibrir-Methode, Dorpat 1865, original dissertation",
+   "url": "https://dspace.ut.ee/bitstreams/86ef2afc-2632-4646-8d02-d7d8c7c959e1/download"
+  },
+  {
+   "id": "S039",
+   "title": "Royal Society, biographical catalogue: Sir Joseph John Thomson",
+   "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=NA8288&src=CalmView.Persons"
+  },
+  {
+   "id": "S040",
+   "title": "Trinity College Archives, Papers of Sir Joseph Thomson, Part II",
+   "url": "https://archives.trin.cam.ac.uk/index.php/catalogue-of-supplementary-papers-and-correspondence-of-sir-joseph-john-thomson-frs-1856-1940-physicist"
+  },
+  {
+   "id": "S041",
+   "title": "Horace Lamb, Lord Rayleigh, Obituary Notices, London Mathematical Society (1922)",
+   "url": "https://mathshistory.st-andrews.ac.uk/LMS/rayleigh_lms_obit.pdf"
+  },
+  {
+   "id": "S042",
+   "title": "Dictionary of National Biography, supplement 1912: Routh, Edward John",
+   "url": "https://en.wikisource.org/wiki/Routh%2C_Edward_John_%28DNB12%29"
+  },
+  {
+   "id": "S043",
+   "title": "J. J. O’Connor and E. F. Robertson, Edward John Routh, MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Routh/"
+  },
+  {
+   "id": "S044",
+   "title": "A. R. Forsyth, Edward John Routh, Obituary Notices, London Mathematical Society",
+   "url": "https://mathshistory.st-andrews.ac.uk/LMS/routh_lms_obit.pdf"
+  },
+  {
+   "id": "S045",
+   "title": "R. E. Anderson, William Hopkins, Dictionary of National Biography 27 (1891)",
+   "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Hopkins,_William_(1793-1866)"
+  },
+  {
+   "id": "S046",
+   "title": "J. J. O’Connor and E. F. Robertson, William Hopkins, MacTutor, University of St Andrews",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hopkins/"
+  },
+  {
+   "id": "S047",
+   "title": "B. H. Neumann, Augustus De Morgan, Bulletin of the London Mathematical Society 16 (1984), pp. 575–589",
+   "url": "https://mathshistory.st-andrews.ac.uk/LMS/de_morgan_lms_obit.pdf"
+  },
+  {
+   "id": "S048",
+   "title": "August Wilhelm Hofmann, Zur Erinnerung an Gustav Magnus (1871), p. 7",
+   "url": "https://www.e-rara.ch/zut/content/pagetext/16164636?query=Magnus"
+  },
+  {
+   "id": "S049",
+   "title": "Humboldt-Universität: Biografie, Gustav Magnus",
+   "url": "https://www.sammlungen.hu-berlin.de/objekte/-/219/"
+  },
+  {
+   "id": "S050",
+   "title": "Jacobus Berzelius, original medical dissertation (1802), Project Runeberg",
+   "url": "https://runeberg.org/berzgalv/"
+  },
+  {
+   "id": "S051",
+   "title": "The Roy G. Neville Historical Chemical Library, bio-bibliographical entry on Berzelius, PDF p. 158",
+   "url": "https://d3dkjx001zrum8.cloudfront.net/4e110a68-ba30-49fa-93d6-3f011fa850bd/scaled_down_pdf/5750605ea94384758b4e40db495f533f.pdf?response-content-disposition=attachment%3B+filename%3D%22the_roy_g_jvpvngs_1_91clgy2_scaled_down_pdf.pdf%22%3B+filename%2A%3DUTF-8%27%27the_roy_g_jvpvngs_1_91clgy2_scaled_down_pdf.pdf&response-content-type=application%2Fpdf#page=158"
+  },
+  {
+   "id": "S052",
+   "title": "Gustaf Elgenstierna, Den introducerade svenska adelns ättartavlor, vol. 1, p. 62 — Per Afzelius",
+   "url": "https://runeberg.org/elgenst/1/0084.html"
+  },
+  {
+   "id": "S053",
+   "title": "The Huntington: Dissertatio gradualis sistens chemiæ progressus (1782)",
+   "url": "https://www.huntington.org/collections/lib-479712"
+  },
+  {
+   "id": "S054",
+   "title": "History of medicine in Uppsala, biographical note on Per af Afzelius, p. 35",
+   "url": "https://uu.diva-portal.org/smash/get/diva2%3A1915773/FULLTEXT01.pdf"
+  },
+  {
+   "id": "S055",
+   "title": "The Roy G. Neville Historical Chemical Library, entry AFZELIUS, Peter, printed p. 15",
+   "url": "https://d3dkjx001zrum8.cloudfront.net/4e110a68-ba30-49fa-93d6-3f011fa850bd/scaled_down_pdf/5750605ea94384758b4e40db495f533f.pdf?response-content-disposition=attachment%3B+filename%3D%22the_roy_g_jvpvngs_1_91clgy2_scaled_down_pdf.pdf%22%3B+filename%2A%3DUTF-8%27%27the_roy_g_jvpvngs_1_91clgy2_scaled_down_pdf.pdf&response-content-type=application%2Fpdf#page=31"
+  },
+  {
+   "id": "S056",
+   "title": "Torbern Bergman, De interpolatione astronomica, Opuscula physica et chemica, vol. VI, p. 17 — footnote with the defence date",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Opuscula_physica_et_chemica_%28IA_b33281105_0006%29.pdf#page=29"
+  },
+  {
+   "id": "S057",
+   "title": "Svenskt biografiskt handlexikon: Bergman, Torbern Olof — filosofie magister 1758",
+   "url": "https://runeberg.org/sbh/bergmato.html"
+  },
+  {
+   "id": "S058",
+   "title": "Benjamin Hodges, The Academic Genealogy of Robert L. Street — Strömer and references to the original",
+   "url": "https://caee.webhost.utexas.edu/prof/hodges/genealogy/rl-street.html"
+  },
+  {
+   "id": "S059",
+   "title": "Scan of the title page of Strömer's dissertation, University of Texas website",
+   "url": "https://caee.webhost.utexas.edu/prof/hodges/genealogy/stromer_specimen_historiae.png"
+  },
+  {
+   "id": "S060",
+   "title": "Bayerische Staatsbibliothek, copy BSB10656189",
+   "url": "https://reader.digitale-sammlungen.de/resolve/display/bsb10656189.html"
+  },
+  {
+   "id": "S061",
+   "title": "Vera V. Mainz and Gregory S. Girolami, St. Elmo Brady Chemical Genealogy, entry Elvius, Petrus (the elder)",
+   "url": "https://acshist.scs.illinois.edu/awards/OPA%20Papers/2021-Supplemental%202%20-%20StElmoBrady%20Bio%20for%20Genealogy.pdf"
+  },
+  {
+   "id": "S062",
+   "title": "G.W. Kernkamp, Bengt Ferrner's dagboek van zijne reis door Nederland in 1759, biographical introduction, p. 315",
+   "url": "https://www.dbnl.org/tekst/_bij005191001_01/_bij005191001_01_0010.php"
+  },
+  {
+   "id": "S063",
+   "title": "Johanna Pejlare, On the relationships between the geometric and the algebraic ideas in Duhre’s textbooks of mathematics (2017)",
+   "url": "https://gup.ub.gu.se/file/207048"
+  },
+  {
+   "id": "S064",
+   "title": "Marcin Płodzień — CV, pp. 1–2",
+   "url": "https://marcinplodzien.github.io/assets/pdf/Marcin_Plodzien_CV.pdf"
+  },
+  {
+   "id": "S065",
+   "title": "Marcin Płodzień, personal communication, 2026",
+   "url": ""
+  },
+  {
+   "id": "S066",
+   "title": "TU/e — scan of Kokkelmans's master's thesis, repository cover and title page",
+   "url": "https://pure.tue.nl/ws/portalfiles/portal/46837414/469983-1.pdf"
+  },
+  {
+   "id": "S067",
+   "title": "TU/e — profile of Servaas Kokkelmans",
+   "url": "https://research.tue.nl/p/en/persons/servaas-jjmf-kokkelmans"
+  },
+  {
+   "id": "S068",
+   "title": "H.J.M. Wijers — academic genealogy, footnote to Verhaar's dissertation",
+   "url": "https://www.hjmwijers.nl/alba/GeneaMathCSNL.pdf#page=217"
+  },
+  {
+   "id": "S069",
+   "title": "UvA Album Academicum — Jan de Boer (1911–2010)",
+   "url": "https://albumacademicum.uva.nl/en/id/id001865"
+  },
+  {
+   "id": "S070",
+   "title": "UvA Album Academicum — A.M.J.F. Michels",
+   "url": "https://albumacademicum.uva.nl/en/id/id001140"
+  },
+  {
+   "id": "S071",
+   "title": "UvA Album Academicum — P.A. Kohnstamm",
+   "url": "https://albumacademicum.uva.nl/en/id/id002759"
+  },
+  {
+   "id": "S072",
+   "title": "Instituut-Lorentz, Leiden — PhD Family Tree",
+   "url": "https://www.lorentz.leidenuniv.nl/history/explosion/HAL_tree.html"
+  },
+  {
+   "id": "S073",
+   "title": "CiNii — catalogue record of a copy of Uylenbroek's dissertation",
+   "url": "https://ci.nii.ac.jp/ncid/BD1931060X"
+  },
+  {
+   "id": "S074",
+   "title": "A.J. van der Aa — biographical note on Uylenbroek (1874)",
+   "url": "https://www.dbnl.org/tekst/aa__001biog22_01/aa__001biog22_01_0675.php?q=uylenbroek+1844"
+  },
+  {
+   "id": "S075",
+   "title": "Genealogy chart provided by Marcin Płodzień",
+   "url": ""
+  },
+  {
+   "id": "S076",
+   "title": "Karol Życzkowski interviewed by Magdalena Bajer, Życzkowscy",
+   "url": "https://prenumeruj.forumakademickie.pl/fa/2010/09/zyczkowscy/"
+  },
+  {
+   "id": "S077",
+   "title": "Karol Życzkowski: history of quantum information in Poland, slide 21, 2022",
+   "url": "https://chaos.if.uj.edu.pl/~karol/pdf2/KZ_quant_info22.pdf"
+  },
+  {
+   "id": "S078",
+   "title": "Jakub Zakrzewski: personal account of being a scientific grandson of IBB, 2023",
+   "url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/143_s179/143_s179/437"
+  },
+  {
+   "id": "S079",
+   "title": "Van Cao Long: recollections of the IBB school in the final part of the article, 2023",
+   "url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/143_s191/143_191/439"
+  },
+  {
+   "id": "S080",
+   "title": "Jesteśmy z UW – wspomnienia wietnamskich absolwentów, chapter Mój Mistrz",
+   "url": "https://bibliotekanauki.pl/books/63513986.pdf"
+  },
+  {
+   "id": "S081",
+   "title": "Autobiographical interview with Maciej Lewenstein, Politecnico di Milano, 2025",
+   "url": "https://www.frontiere.polimi.it/en/detail/how-much-randomness-is-there-in-jazz-improvisation-maciej-lewenstein-a-theoretical-physicist-explains"
+  },
+  {
+   "id": "S082",
+   "title": "University of Warsaw: honorary doctorate of Maciej Lewenstein",
+   "url": "https://www.uw.edu.pl/dhc-dla-fizyka/"
+  },
+  {
+   "id": "S083",
+   "title": "Obituary of Wolfgang Weidlich, Physik Journal 14, no. 12, 2015, p. 50",
+   "url": "https://pro-physik.de/restricted-files/86461"
+  },
+  {
+   "id": "S084",
+   "title": "Maciej Lewenstein: profile in the ICREA yearbook 2023",
+   "url": "https://memoir.icrea.cat/2023/researchers/lewenstein-maciej-andrzej/"
+  },
+  {
+   "id": "S085",
+   "title": "Harvard: official memorial of Roy Glauber, 2023",
+   "url": "https://news.harvard.edu/gazette/story/2023/05/roy-jay-glauber-93/"
+  },
+  {
+   "id": "S086",
+   "title": "Royal Swedish Academy of Sciences: Nobel Prize in Physics laureates 2005",
+   "url": "https://www.nobelprize.org/uploads/2018/06/popular-physicsprize2005.pdf"
+  },
+  {
+   "id": "S087",
+   "title": "Columbia: Julian Schwinger's student years and the lecture series in his memory",
+   "url": "https://quantum.columbia.edu/news/new-lecture-series-celebrates-nobel-prize-winning-alum-julian-schwinger"
+  },
+  {
+   "id": "S088",
+   "title": "Norman F. Ramsey: biographical memoir of I. I. Rabi, National Academy of Sciences, 1993",
+   "url": "https://www.nationalacademies.org/read/2201/chapter/65"
+  },
+  {
+   "id": "S089",
+   "title": "University of Illinois: Albert Potter Wills, academic genealogy record",
+   "url": "https://web-genealogy.scs.illinois.edu/Info/willsap.pdf"
+  },
+  {
+   "id": "S090",
+   "title": "Albert P. Wills: paper from his doctoral research, Physical Review 6, 223, 1898",
+   "url": "https://journals.aps.org/pri/abstract/10.1103/PhysRevSeriesI.6.223"
+  },
+  {
+   "id": "S091",
+   "title": "University of Illinois: Arthur Gordon Webster, academic genealogy record",
+   "url": "https://web-genealogy.scs.illinois.edu/Info/websterag.pdf"
+  },
+  {
+   "id": "S092",
+   "title": "Interview with Iwo Białynicki-Birula and Zofia Białynicka-Birula: Co robisz fotonie?, Forum Akademickie 12/2014",
+   "url": "https://prenumeruj.forumakademickie.pl/fa/2014/12/co-robisz-fotonie/"
+  },
+  {
+   "id": "S093",
+   "title": "Foundation for Polish Science annual report 2014 — biographical note on Iwo Białynicki-Birula",
+   "url": "https://archiwalna.fnp.org.pl/assets/Raport_roczny_FNP_20141.pdf"
+  },
+  {
+   "id": "S094",
+   "title": "FNP: Iwo Białynicki-Birula, FNP Prize laureate 2014 — dates of degrees",
+   "url": "https://archiwalna.fnp.org.pl/en/prof-iwo-bialynicki-birula-laureat-nagrody-fnp-2014/"
+  },
+  {
+   "id": "S095",
+   "title": "John Stachel, Einstein and Infeld, Seen Through Their Correspondence, Acta Physica Polonica B 30 (1999), 2879–2908, especially p. 2882",
+   "url": "https://www.actaphys.uj.edu.pl/fulltext?page=2879&series=Reg&vol=30"
+  },
+  {
+   "id": "S096",
+   "title": "J. Badur, P. Ziółkowski, D. Sławiński, Natanson’s nonlinear extended thermodynamics, SOLMECH 2018, pp. 232–233",
+   "url": "https://rcin.org.pl/Content/162840/PDF/WA727_170009_41-SolMech-2018_Badur-118.pdf"
+  },
+  {
+   "id": "S097",
+   "title": "J. Badur, P. Ziółkowski, D. Sławiński, Duhem i Natanson — dwie mechaniki, Biuletyn PTMTS 2015, especially pp. 133–134",
+   "url": "https://www.ptmts.org.pl/pliki/biuletyn/biul-2015-z%20okl.pdf"
+  },
+  {
+   "id": "S098",
+   "title": "Bronisław Średniawa, Władysław Natanson (1864–1937), UJ repository — on the year-long stay with Thomson",
+   "url": "https://ruj.uj.edu.pl/bitstreams/ec1b30a1-ecd0-4c37-92f0-ea365a404fce/download"
+  },
+  {
+   "id": "S099",
+   "title": "Krakowski Rocznik Archiwalny 11 (2005) — description of an exhibition of documents and letters of Władysław Natanson",
+   "url": "https://kra.ank.gov.pl/wp-content/uploads/2021/06/Krakowski-Rocznik-Archiwalny-11_2005.pdf"
+  },
+  {
+   "id": "S100",
+   "title": "Władysław Natanson — pre-war biographical booklet, p. 8, account of the stay at the Cavendish Laboratory",
+   "url": "https://pbc.biaman.pl/Content/38745/Wladyslaw%20Natanson.pdf"
+  },
+  {
+   "id": "S101",
+   "title": "Trinity College Archives, Papers of Sir Joseph Thomson, THMJ II/C — biography and work under Rayleigh",
+   "url": "https://archives.trin.cam.ac.uk/index.php/section-c-trinity-college-cambridge"
+  },
+  {
+   "id": "S102",
+   "title": "Trinity College Archives — summary page with the full description of the THMJ II/C collection",
+   "url": "https://archives.trin.cam.ac.uk/index.php/informationobject/browse?collection=187131&page=16&sf_culture=fr&sort=startDate&sortDir=desc&topLod=0&view=table"
+  },
+  {
+   "id": "S103",
+   "title": "Deutsche Biographie: Arthur von Oettingen",
+   "url": "https://www.deutsche-biographie.de/gnd117108235.html#ndbcontent"
+  },
+  {
+   "id": "S104",
+   "title": "Archive of the Berlin-Brandenburgische Akademie der Wissenschaften: Heinrich Gustav Magnus",
+   "url": "https://archiv.bbaw.de/nachlaesse/nachlaesse/magnus-heinrich-gustav"
+  },
+  {
+   "id": "S105",
+   "title": "Torbern Bergman, De interpolatione astronomica, reprinted in Opuscula physica et chemica, vol. VI, p. 17",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Opuscula_physica_et_chemica._Pleraque_seorsim_antea_edita_%28IA_b28037455_0006%29.pdf#page=35"
+  },
+  {
+   "id": "S106",
+   "title": "H.H. Hildebrandsson, Samuel Klingenstiernas levnad och verk (1919), chapter 6, footnote 1",
+   "url": "https://sv.wikisource.org/wiki/Samuel_Klingenstiernas_levnad_och_verk/6"
+  },
+  {
+   "id": "S107",
+   "title": "S. Kokkelmans, inaugural lecture 2024, p. 8 (PDF p. 11)",
+   "url": "https://pure.tue.nl/ws/portalfiles/portal/342192396/Lecture_booklet_Kokkelmans_17-10-2024.pdf"
+  },
+  {
+   "id": "S108",
+   "title": "H.J.M. Wijers, TU/e academic genealogy, p. 27, footnote 351",
+   "url": "https://www.hjmwijers.nl/AAE/Stambomen-TUe.pdf#page=31"
+  },
+  {
+   "id": "S109",
+   "title": "J.M.J. van Leeuwen, obituary of Jan de Boer, KNAW 2011, p. 25",
+   "url": "https://www.lorentz.leidenuniv.nl/history/explosion/JandeBoer.pdf"
+  },
+  {
+   "id": "S110",
+   "title": "PhD family tree, Instituut-Lorentz, Leiden",
+   "url": "https://ilorentz.org/history/explosion/HAL_tree.html"
+  },
+  {
+   "id": "S111",
+   "title": "Neue Deutsche Biographie — Ludwig Friedrich Kämtz, biography and degree dates",
+   "url": "https://www.deutsche-biographie.de/sfz38239.html"
+  },
+  {
+   "id": "S112",
+   "title": "GND/Kalliope — Kämtz: Promotion Halle 1823",
+   "url": "https://www.nachlassdatenbank.de/eac?eac.id=116013885"
+  },
+  {
+   "id": "S113",
+   "title": "Mathematics Genealogy Project — Friedrich Ludwig Kämtz, ID 128112; record read directly",
+   "url": "https://mathgenealogy.org/id.php?id=128112"
+  },
+  {
+   "id": "S114",
+   "title": "TextGrid: Kämtz, Dissertatio pro facultate legendi, 1823",
+   "url": "https://www.textgridrep.org/browse/40hpz.1"
+  },
+  {
+   "id": "S115",
+   "title": "Mathematics Genealogy Project — Arthur Joachim von Oettingen, ID 61695; pole Advisor: Friedrich Ludwig Kämtz",
+   "url": "https://mathgenealogy.org/id.php?id=61695"
+  },
+  {
+   "id": "S116",
+   "title": "Brockhaus–Efron, Россия / Русская наука / Физика — Oettingen as Kämtz's student",
+   "url": "https://ru.wikisource.org/wiki/ЭСБЕ/Россия/Русская_наука/Физика"
+  },
+  {
+   "id": "S117",
+   "title": "Oettingen, original 1865 dissertation — Schmidt signed as dean",
+   "url": "https://dspace.ut.ee/bitstreams/86ef2afc-2632-4646-8d02-d7d8c7c959e1/download#page=1"
+  },
+  {
+   "id": "S118",
+   "title": "Roß, Carl Schmidt and the beginnings of clinical chemistry in Dorpat (2001)",
+   "url": "https://doi.org/10.3176/tr.2001.2.03"
+  },
+  {
+   "id": "S119",
+   "title": "Kirschke, Liebigs Hochschullehrer Karl Wilhelm Gottlob Kastner — archival study",
+   "url": "https://jlupub.ub.uni-giessen.de/server/api/core/bitstreams/0f0d6fd4-9a68-403d-93e7-277c881fc81a/content#page=31"
+  },
+  {
+   "id": "S120",
+   "title": "Roy Glauber, A Remembrance of Pauli in 1950, Physics Today, 2001",
+   "url": "https://physicstoday.aip.org/features/a-remembrance-of-pauli-in-1950"
+  },
+  {
+   "id": "S121",
+   "title": "ETH Quantum Center, Quantum Mechanics in Zurich",
+   "url": "https://qc.ethz.ch/the-center/quantum-mechanics-in-zurich.html"
+  },
+  {
+   "id": "S122",
+   "title": "CERN Archives, Wolfgang Pauli’s biography",
+   "url": "https://archives.web.cern.ch/pauli_archive/biography/"
+  },
+  {
+   "id": "S123",
+   "title": "ETH Library, Assistant in Göttingen",
+   "url": "https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/wolfgang-pauli-and-modern-physics/assistant-in-goettingen.html"
+  },
+  {
+   "id": "S124",
+   "title": "ETH Library, Wolfgang Pauli (1900–1958)",
+   "url": "https://library.ethz.ch/en/collections-and-archives/short-portraits/pauli-wolfgang.html"
+  },
+  {
+   "id": "S125",
+   "title": "Niels Bohr Institute, Bohr’s atomic model",
+   "url": "https://nbi.ku.dk/english/www/niels/bohr/bohratomet/"
+  },
+  {
+   "id": "S126",
+   "title": "Niels Bohr Arkivet, introduction to the correspondence of Niels and Harald Bohr",
+   "url": "https://tekstnet.dk/books/bohr_letters/introduction/"
+  },
+  {
+   "id": "S127",
+   "title": "American Philosophical Society, Archives for History of Quantum Physics, Bohr chronology",
+   "url": "https://www.amphilsoc.org/guides/ahqp/a-b.htm"
+  },
+  {
+   "id": "S128",
+   "title": "American Philosophical Society, Archives for History of Quantum Physics, Lenz chronology",
+   "url": "https://www.amphilsoc.org/guides/ahqp/l-m.htm"
+  },
+  {
+   "id": "S129",
+   "title": "Freddy Litten, Wilhelm Lenz — Kurzbiographie, based on university records",
+   "url": "https://litten.de/fulltext/lenz.htm"
+  },
+  {
+   "id": "S130",
+   "title": "Helmut Rechenberg, Lenz, Wilhelm, Neue Deutsche Biographie",
+   "url": "https://www.deutsche-biographie.de/gnd136636411.html"
+  },
+  {
+   "id": "S131",
+   "title": "Sommerfeld-Projekt, Kurzbiographie",
+   "url": "https://sommerfeld.userweb.mwn.de/WWW/AS_Biogr.html"
+  },
+  {
+   "id": "S132",
+   "title": "American Philosophical Society, Archives for History of Quantum Physics, Sommerfeld chronology",
+   "url": "https://www.amphilsoc.org/guides/ahqp/s-t.htm"
+  },
+  {
+   "id": "S133",
+   "title": "Wissenschaft und Digitale Bibliothek, GeWiF Jahrbuch 1998, discussion of Klein's influence on Sommerfeld, p. 137",
+   "url": "https://edoc.hu-berlin.de/bitstream/handle/18452/25468/GeWiF_Jahrbuch_1998.pdf?sequence=1"
+  },
+  {
+   "id": "S134",
+   "title": "Christine Sutton, Roy Glauber casts a light on particles, CERN Courier, 2009",
+   "url": "https://cerncourier.com/a/roy-glauber-casts-a-light-on-particles/"
+  },
+  {
+   "id": "S135",
+   "title": "IAS, Roy Jay Glauber — Scholars",
+   "url": "https://www.ias.edu/scholars/roy-jay-glauber"
+  },
+  {
+   "id": "S136",
+   "title": "Instituut-Lorentz, Dirac & Oppenheimer in Leiden",
+   "url": "https://lorentz.leidenuniv.nl/history/Dirac/Dirac.html"
+  },
+  {
+   "id": "S137",
+   "title": "H. A. Bethe, J. Robert Oppenheimer, Biographical Memoirs",
+   "url": "https://www.nationalacademies.org/read/5737/chapter/12"
+  },
+  {
+   "id": "S138",
+   "title": "Frans van Lunteren, biography of Ehrenfest, p. 30",
+   "url": "https://www.lorentz.leidenuniv.nl/history/einstein/Ehrenfest_Lunteren.pdf"
+  },
+  {
+   "id": "S139",
+   "title": "CERN Archives, Ehrenfest's letters to Pauli; item Letter-0211 of 26 November 1928",
+   "url": "https://archives.cern.ch/index.php/leiden-netherlands"
+  },
+  {
+   "id": "S140",
+   "title": "University of Utah, A Selected Bibliography of Publications by, and about, Wolfgang Pauli, entry Pauli:1921:BMW",
+   "url": "https://ftp.math.utah.edu/pub/bibnet/authors/p/pauli-wolfgang.pdf"
+  },
+  {
+   "id": "S141",
+   "title": "Wolfgang Pauli, revised version of the dissertation in Annalen der Physik, 1922",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1002/andp.19223731102/full"
+  },
+  {
+   "id": "S142",
+   "title": "Max Born, Neue Deutsche Biographie online",
+   "url": "https://www.deutsche-biographie.de/gnd118513621.html?language=de"
+  },
+  {
+   "id": "S143",
+   "title": "University of Göttingen Library, Nobel 2002 — Max Born Lebenslauf",
+   "url": "https://webdoc.sub.gwdg.de/ebook/a/2002/nobelcd/html/born4.htm"
+  },
+  {
+   "id": "S144",
+   "title": "DTU, Danmarks Tekniske Kulturarv — Niels Bohr's original dissertation",
+   "url": "https://tekniskkulturarv.dk/book/2f75c7fb-b3e1-461d-8850-374748a08fc9"
+  },
+  {
+   "id": "S145",
+   "title": "Smithsonian Libraries and Archives — Studier over metallernes elektrontheori",
+   "url": "https://www.si.edu/object/siris_sil_271781"
+  },
+  {
+   "id": "S146",
+   "title": "University of Göttingen / university archive, Die Akte „Oppie“, 2023",
+   "url": "https://www.uni-goettingen.de/de/3240.html?id=7164"
+  },
+  {
+   "id": "S147",
+   "title": "University of Vienna, 650 plus — Paul Ehrenfest",
+   "url": "https://geschichte.univie.ac.at/de/personen/paul-ehrenfest"
+  },
+  {
+   "id": "S148",
+   "title": "Instituut-Lorentz, Scientific publications of P. Ehrenfest",
+   "url": "https://www.lorentz.leidenuniv.nl/IL-publications/Ehrenfest.html"
+  },
+  {
+   "id": "S149",
+   "title": "Scott Walter, Hermann Minkowski’s approach to physics",
+   "url": "https://citeseerx.ist.psu.edu/document?doi=40fd15127d2ce41cf77019299f21262cbbb1786a&repid=rep1&type=pdf"
+  },
+  {
+   "id": "S150",
+   "title": "AIP, catalogue entry for the interviews with Max Born, 1960 and 1962",
+   "url": "https://history.aip.org/catalog/icos/4522.html"
+  },
+  {
+   "id": "S151",
+   "title": "MacTutor, Max Born",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Born/"
+  },
+  {
+   "id": "S152",
+   "title": "Felix Klein, biographical material — lead requiring further source checking",
+   "url": "https://de.wikipedia.org/wiki/Felix_Klein_%28Mathematiker%29"
+  },
+  {
+   "id": "S153",
+   "title": "Curtis P. Schuh, Liebisch, Theodor, Annotated Bio-Bibliography, Mineralogical Record",
+   "url": "https://mineralogicalrecord.com/new_biobibliography/liebisch-theodor/"
+  },
+  {
+   "id": "S154",
+   "title": "Rajiv Bhat, Bosons in Rotating Optical Lattices — acknowledgements",
+   "url": "https://jila.colorado.edu/sites/default/files/2019-05/rajivbhatthesis.pdf"
+  },
+  {
+   "id": "S155",
+   "title": "Neil Claussen — PhD thesis, acknowledgements, p. vii",
+   "url": "https://jila.colorado.edu/sites/default/files/2019-05/claussen_thesis.pdf"
+  },
+  {
+   "id": "S156",
+   "title": "C. Salomon, Gaz de Fermi ultra-froids, Collège de France, 9.06.2004",
+   "url": "https://www.college-de-france.fr/media/serge-haroche/UPL50852_CSalomon_09062004.pdf"
+  },
+  {
+   "id": "S157",
+   "title": "Bourdel et al. 2004 — bibliographic data and acknowledgements",
+   "url": "https://cris.biu.ac.il/en/publications/experimental-study-of-the-bec-bcs-crossover-region-in-lithium-6-4/"
+  },
+  {
+   "id": "S158",
+   "title": "Christophe Salomon — Short CV, Laboratoire Kastler Brossel",
+   "url": "https://www.lkb.fr/membre/christophe-salomon/"
+  },
+  {
+   "id": "S159",
+   "title": "Christophe Salomon — French CV, ENS",
+   "url": "https://www.phys.ens.psl.eu/~salomon/images/CV%20f.pdf"
+  },
+  {
+   "id": "S160",
+   "title": "John 'Jan' Hall — Oral History, NIST, 5.08.2025",
+   "url": "https://nistdigitalarchives.contentdm.oclc.org/digital/api/collection/p16009coll2/id/755/download"
+  },
+  {
+   "id": "S161",
+   "title": "Murray Holland — CV, University of Colorado Boulder",
+   "url": "https://www.colorado.edu/physics/media/1752"
+  },
+  {
+   "id": "S162",
+   "title": "Murray Holland — Curriculum Vitae, University of Colorado Boulder",
+   "url": "https://experts.colorado.edu/vitas/105126.pdf#page=1"
+  },
+  {
+   "id": "S163",
+   "title": "Murray Holland — Department of Physics, University of Colorado Boulder",
+   "url": "https://www.colorado.edu/physics/murray-holland"
+  },
+  {
+   "id": "S164",
+   "title": "Murray Holland — biographical note for the OSC Colloquium talk, University of Arizona",
+   "url": "https://optics.arizona.edu/events/osc-colloquium-murray-holland-programmable-atom-interferometry-multidimensional-optical"
+  },
+  {
+   "id": "S165",
+   "title": "Christophe Salomon — original PhD thesis, 1984, HAL tel-00011852 (scan copy in CORE)",
+   "url": "https://files01.core.ac.uk/download/pdf/51446593.pdf#page=3"
+  },
+  {
+   "id": "S166",
+   "title": "Franges de Ramsey et spectroscopie laser à ultra-haute resolution dans l'infrarouge — HAL record",
+   "url": "https://theses.hal.science/tel-00011852"
+  },
+  {
+   "id": "S167",
+   "title": "Christophe Salomon — Curriculum Vitae in French, ENS",
+   "url": "https://www.phys.ens.psl.eu/~salomon/images/CV%20f.pdf#page=1"
+  },
+  {
+   "id": "S168",
+   "title": "Spectroscopie de saturation... — SUDOC record 042213371",
+   "url": "https://www.sudoc.fr/042213371"
+  },
+  {
+   "id": "S169",
+   "title": "John L. Hall — Full JILA CV",
+   "url": "https://jila.colorado.edu/~jhall/hall.pdf"
+  },
+  {
+   "id": "S170",
+   "title": "John L. Hall (2019) — Curriculum Vitae, University of Colorado Boulder",
+   "url": "https://experts.colorado.edu/vitas/103891.pdf#page=1"
+  },
+  {
+   "id": "S171",
+   "title": "Electron spin resonance of interstitial hydrogen atoms in calcium-fluoride — ProQuest, bibliographic record",
+   "url": "https://www.proquest.com/docview/302089629/"
+  },
+  {
+   "id": "S172",
+   "title": "John L. Hall — One-page Vita, JILA",
+   "url": "https://jila.colorado.edu/~jhall/onepage.html"
+  },
+  {
+   "id": "S173",
+   "title": "Murray Holland — CV, LENS / Università di Firenze",
+   "url": "https://lens.unifi.it/media/contracts/3de5dc09-4e6e-4b8b-9945-5f80cb7c4543/Holland.pdf"
+  },
+  {
+   "id": "S174",
+   "title": "Maciej Andrzej Lewenstein — official ICREA biographical note, Memoir 2024",
+   "url": "https://memoir.icrea.cat/2024/researchers/lewenstein-maciej-andrzej/"
+  },
+  {
+   "id": "S175",
+   "title": "Maciej Lewenstein — full Curriculum Vitae on the ICREA website",
+   "url": "https://www.icrea.cat/cvs/17467/maciej-andrzej-lewenstein/#page=1"
+  },
+  {
+   "id": "S176",
+   "title": "Maciej Lewenstein — Curriculum Vitae, Academia Europaea",
+   "url": "https://www2.ae-info.org/ae/Member/Lewenstein_Maciej/CV"
+  },
+  {
+   "id": "S177",
+   "title": "Piotr Kielanowski, Maciej Przanowski, Jerzy Plebański (1928–2005), Postępy Fizyki 74(3), 2023, p. 32",
+   "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-605b36f1-6b78-42f5-b879-3aeeebac492a/c/Kielanowski_Jerzy_PF_3_2023.pdf#page=2"
+  },
+  {
+   "id": "S178",
+   "title": "Iwo Białynicki-Birula — author's biographical note accompanying his article, Postępy Fizyki 56(6), 2005, p. 252",
+   "url": "https://pf.ptf.net.pl/PF-2005-6/docs/PF-2005-6.pdf#page=12"
+  },
+  {
+   "id": "S179",
+   "title": "Foundation for Polish Science annual report 2014 — biographical note on Iwo Białynicki-Birula, p. 47",
+   "url": "https://archiwalna.fnp.org.pl/assets/Raport_roczny_FNP_20141.pdf#page=47"
+  },
+  {
+   "id": "S180",
+   "title": "Boudewijn Johannes Verhaar, Hollen en stilstaan — record of the farewell lecture, TU Eindhoven, 2002",
+   "url": "https://research.tue.nl/nl/publications/hollen-en-stilstaan/"
+  },
+  {
+   "id": "S181",
+   "title": "Niels Bohr Collected Works, vol. 13, ed. Finn Aaserud, Elsevier 2008 — Bibliography of Bohr’s Publications, item 2",
+   "url": "https://search.worldcat.org/isbn/9780444532916"
+  },
+  {
+   "id": "S182",
+   "title": "Niels Bohr to Harald Bohr, 1 July 1909 — Niels Bohr Archive edition",
+   "url": "https://tekstnet.dk/en/books/bohr_letters/bohr_19090701001/"
+  },
+  {
+   "id": "S183",
+   "title": "University of Chicago Library — Guide to the Niels Bohr Collection 1909–1963",
+   "url": "https://www.lib.uchicago.edu/e/scrc/findingaids/view.php?eadid=ICU.SPCL.BOHR"
+  },
+  {
+   "id": "S184",
+   "title": "Niels Bohr Archive at 25 — chronology",
+   "url": "https://nba-old.nbi.dk/files/brochure.pdf"
+  },
+  {
+   "id": "S185",
+   "title": "John Campbell, Rutherford’s early life and work in New Zealand, Journal of the Royal Society of New Zealand, 2021",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/03036758.2021.1915805"
+  },
+  {
+   "id": "S186",
+   "title": "University of Utah / Netlib, bibliography of Ernest Rutherford, entry Rutherford:1895:MIH",
+   "url": "https://netlib.org/bibnet/authors/r/rutherford-ernest.html"
+  },
+  {
+   "id": "S187",
+   "title": "Lindau Nobel Laureate Meetings — John L. Hall CV",
+   "url": "https://mediatheque.lindau-nobel.org/laureates/hall/cv"
+  },
+  {
+   "id": "S188",
+   "title": "John L. Hall — ORCID record, education",
+   "url": "https://orcid.org/0000-0001-6137-8945"
+  },
+  {
+   "id": "S189",
+   "title": "Niels Bohr Institute, Historien om Niels Bohr",
+   "url": "https://nbi.ku.dk/hhh/bohr/bohr/niels-bohr-test/"
+  },
+  {
+   "id": "S190",
+   "title": "Leipzig University — Felix Klein, historical note",
+   "url": "https://research.uni-leipzig.de/agintern/UNIGESCH/ug199.htm"
+  },
+  {
+   "id": "S191",
+   "title": "Princeton Alumni Weekly — Peter Bender *56",
+   "url": "https://paw.princeton.edu/memorial/peter-bender-56"
+  },
+  {
+   "id": "S192",
+   "title": "JILA — Remembering Peter Bender",
+   "url": "https://www.colorado.edu/jila/2024/04/22/remembering-jila-fellow-and-founding-member-astrophysicist-peter-bender"
+  },
+  {
+   "id": "S193",
+   "title": "Nuffield Foundation — Sir Keith Burnett becomes Institute of Physics President-elect",
+   "url": "https://www.nuffieldfoundation.org/news/sir-keith-burnett-becomes-institute-of-physics-president-elect"
+  },
+  {
+   "id": "S194",
+   "title": "Columbia University Department of Physics: Nobel Prize Research",
+   "url": "https://www.physics.columbia.edu/content/nobel-prize-research"
+  },
+  {
+   "id": "S195",
+   "title": "Econophysics Now and Then, chapter 1, p. 45, biographical note on Wolfgang Weidlich",
+   "url": "https://www.asau.ru/files/pdf/2241372.pdf#page=54"
+  },
+  {
+   "id": "S196",
+   "title": "University of Stuttgart: Wolfgang Weidlich 70, Unikurier 88 (2001)",
+   "url": "https://www.uni-stuttgart.de/presse/archiv/uni-kurier/uk88/personalia/p115.html"
+  },
+  {
+   "id": "S197",
+   "title": "Catalogue of officers and graduates of Columbia University, entry Albert Potter Wills, p. 78",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Catalogue_of_officers_and_graduates_of_Columbia_University_from_the_foundation_of_King%27s_College_in_1754_%28IA_cu31924024910857%29.pdf#page=82"
+  },
+  {
+   "id": "S198",
+   "title": "Tufts University: Honorary Degree Recipients, Albert Potter Wills, Sc.D.1911",
+   "url": "https://trustees.tufts.edu/wp-content/uploads/HonDegree_Alpha_BA-updates_2024.pdf#page=22"
+  },
+  {
+   "id": "S199",
+   "title": "Joseph S. Ames: Arthur Gordon Webster, National Academy of Sciences Biographical Memoirs 18 (1937), pp. 337–",
+   "url": "https://www.nasonline.org/wp-content/uploads/2024/06/webster-a-g.pdf"
+  },
+  {
+   "id": "S200",
+   "title": "Clark University: Register and official announcement, biographical note on Arthur Gordon Webster",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Register_and_official_announcement_%28IA_registerof1720clar%29.pdf#page=13"
+  },
+  {
+   "id": "S201",
+   "title": "Roy Jay Glauber — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/2005/glauber/facts/"
+  },
+  {
+   "id": "S202",
+   "title": "Roy Jay Glauber — Royal Swedish Academy of Sciences, Nobel Prize 2005",
+   "url": "https://www.kva.se/en/prize-laureate/roy-j-glauber-2/"
+  },
+  {
+   "id": "S203",
+   "title": "Julian Schwinger — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1965/schwinger/facts/"
+  },
+  {
+   "id": "S204",
+   "title": "Julian Schwinger — Royal Swedish Academy of Sciences, Nobel Prize 1965",
+   "url": "https://www.kva.se/en/prize-laureate/julian-schwinger-2/"
+  },
+  {
+   "id": "S205",
+   "title": "Isidor Isaac Rabi — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1944/rabi/facts/"
+  },
+  {
+   "id": "S206",
+   "title": "Isidor Isaac Rabi — Royal Swedish Academy of Sciences, Nobel Prize 1944",
+   "url": "https://www.kva.se/en/prize-laureate/isidor-isaac-rabi-2/"
+  },
+  {
+   "id": "S207",
+   "title": "John William Strutt (Lord Rayleigh) — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1904/strutt/facts/"
+  },
+  {
+   "id": "S208",
+   "title": "John William Strutt (Lord Rayleigh) — Royal Swedish Academy of Sciences, Nobel Prize 1904",
+   "url": "https://www.kva.se/en/prize-laureate/lord-john-william-strutt-rayleigh-2/"
+  },
+  {
+   "id": "S209",
+   "title": "Joseph John Thomson — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1906/thomson/facts/"
+  },
+  {
+   "id": "S210",
+   "title": "Joseph John Thomson — Royal Swedish Academy of Sciences, Nobel Prize 1906",
+   "url": "https://www.kva.se/en/prize-laureate/joseph-john-thomson-2/"
+  },
+  {
+   "id": "S211",
+   "title": "Johannes Diderik van der Waals — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1910/waals/facts/"
+  },
+  {
+   "id": "S212",
+   "title": "Johannes Diderik van der Waals — Royal Swedish Academy of Sciences, Nobel Prize 1910",
+   "url": "https://www.kva.se/en/prize-laureate/johannes-diderik-van-der-waals-2/"
+  },
+  {
+   "id": "S213",
+   "title": "Wolfgang Pauli — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1945/pauli/facts/"
+  },
+  {
+   "id": "S214",
+   "title": "Wolfgang Pauli — Royal Swedish Academy of Sciences, Nobel Prize 1945",
+   "url": "https://www.kva.se/en/prize-laureate/wolfgang-pauli-2/"
+  },
+  {
+   "id": "S215",
+   "title": "Max Born — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1954/born/facts/"
+  },
+  {
+   "id": "S216",
+   "title": "Max Born — Royal Swedish Academy of Sciences, Nobel Prize 1954",
+   "url": "https://www.kva.se/en/prize-laureate/max-born-2/"
+  },
+  {
+   "id": "S217",
+   "title": "Niels Bohr — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/"
+  },
+  {
+   "id": "S218",
+   "title": "Niels Bohr — Royal Swedish Academy of Sciences, Nobel Prize 1922",
+   "url": "https://www.kva.se/en/prize-laureate/niels-henrik-david-bohr-2/"
+  },
+  {
+   "id": "S219",
+   "title": "Ernest Rutherford — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/"
+  },
+  {
+   "id": "S220",
+   "title": "Ernest Rutherford — Royal Swedish Academy of Sciences, Nobel Prize 1908",
+   "url": "https://www.kva.se/en/prize-laureate/ernest-rutherford-2/"
+  },
+  {
+   "id": "S221",
+   "title": "John Lewis Hall — NobelPrize.org, Facts",
+   "url": "https://www.nobelprize.org/prizes/physics/2005/hall/facts/"
+  },
+  {
+   "id": "S222",
+   "title": "John Lewis Hall — Royal Swedish Academy of Sciences, Nobel Prize 2005",
+   "url": "https://www.kva.se/en/prize-laureate/john-l-hall-2/"
+  },
+  {
+   "id": "S223",
+   "title": "Annals of the Philosophical Club of the Royal Society — biographical note on Hopkins and Sedgwick's influence, around p. 32 of the file",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Annals_of_the_Philosophical_Club_of_the_Royal_Society_%28IA_annalsofphilosop00bonnrich%29.pdf"
+  },
+  {
+   "id": "S224",
+   "title": "Admissions to Trinity College, vol. IV, p. 21 — Sedgwick and tutor Jones",
+   "url": "https://brittlebooks.library.illinois.edu/brittlebooks_open/Books2009-06/trinco0001admtri/trinco0001admtriv00004/trinco0001admtriv00004.pdf"
+  },
+  {
+   "id": "S225",
+   "title": "Admissions to Trinity College, vol. III, pp. 50, 118 and 161 — tutors of Taylor, Whisson and Postlethwaite",
+   "url": "https://brittlebooks.library.illinois.edu/brittlebooks_open/Books2009-06/trinco0001admtri/trinco0001admtriv00003/trinco0001admtriv00003.pdf"
+  },
+  {
+   "id": "S226",
+   "title": "Royal Society, biographical catalogue: Robert Smith — assistant of Roger Cotes",
+   "url": "https://catalogues.royalsociety.org/CalmView/Record.aspx?id=NA835&src=CalmView.Persons"
+  },
+  {
+   "id": "S227",
+   "title": "Newton Project, University of Oxford — Cotes as Newton's student and collaborator",
+   "url": "https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance"
+  },
+  {
+   "id": "S228",
+   "title": "Frank Stajano, Ross Anderson’s PhD ancestors, Cambridge 2025 — compilation of Mathematics Genealogy Project records",
+   "url": "https://www.cl.cam.ac.uk/~fms27/papers/2025-stajano-ancestors.pdf"
+  },
+  {
+   "id": "S229",
+   "title": "University of Illinois, Chemical Genealogy: index H, Hoffvenius–Elvius",
+   "url": "https://web-genealogy.scs.illinois.edu/h-list.php"
+  },
+  {
+   "id": "S230",
+   "title": "Northwestern University, Nguyen Group: historical chemical genealogy",
+   "url": "https://www.nguyengroup.northwestern.edu/people/sonbinh/"
+  }
+ ],
+ "awards": [
+  {
+   "person_id": "glauber",
+   "year": 2005,
+   "category": "Physics",
+   "motivation": "for his contribution to the quantum theory of optical coherence",
+   "url": "https://www.nobelprize.org/prizes/physics/2005/glauber/facts/"
+  },
+  {
+   "person_id": "schwinger",
+   "year": 1965,
+   "category": "Physics",
+   "motivation": "for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles",
+   "url": "https://www.nobelprize.org/prizes/physics/1965/schwinger/facts/"
+  },
+  {
+   "person_id": "rabi",
+   "year": 1944,
+   "category": "Physics",
+   "motivation": "for his resonance method for recording the magnetic properties of atomic nuclei",
+   "url": "https://www.nobelprize.org/prizes/physics/1944/rabi/facts/"
+  },
+  {
+   "person_id": "rayleigh",
+   "year": 1904,
+   "category": "Physics",
+   "motivation": "for his investigations of the densities of the most important gases and for his discovery of argon in connection with these studies",
+   "url": "https://www.nobelprize.org/prizes/physics/1904/strutt/facts/"
+  },
+  {
+   "person_id": "thomson",
+   "year": 1906,
+   "category": "Physics",
+   "motivation": "in recognition of the great merits of his theoretical and experimental investigations on the conduction of electricity by gases",
+   "url": "https://www.nobelprize.org/prizes/physics/1906/thomson/facts/"
+  },
+  {
+   "person_id": "van_der_waals",
+   "year": 1910,
+   "category": "Physics",
+   "motivation": "for his work on the equation of state for gases and liquids",
+   "url": "https://www.nobelprize.org/prizes/physics/1910/waals/facts/"
+  },
+  {
+   "person_id": "pauli",
+   "year": 1945,
+   "category": "Physics",
+   "motivation": "for the discovery of the Exclusion Principle, also called the Pauli Principle",
+   "url": "https://www.nobelprize.org/prizes/physics/1945/pauli/facts/"
+  },
+  {
+   "person_id": "born",
+   "year": 1954,
+   "category": "Physics",
+   "motivation": "for his fundamental research in quantum mechanics, especially for his statistical interpretation of the wave-function",
+   "url": "https://www.nobelprize.org/prizes/physics/1954/born/facts/"
+  },
+  {
+   "person_id": "bohr",
+   "year": 1922,
+   "category": "Physics",
+   "motivation": "for his services in the investigation of the structure of atoms and of the radiation emanating from them",
+   "url": "https://www.nobelprize.org/prizes/physics/1922/bohr/facts/"
+  },
+  {
+   "person_id": "rutherford",
+   "year": 1908,
+   "category": "Chemistry",
+   "motivation": "for his investigations into the disintegration of the elements, and the chemistry of radioactive substances",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/"
+  },
+  {
+   "person_id": "hall",
+   "year": 2005,
+   "category": "Physics",
+   "motivation": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique",
+   "url": "https://www.nobelprize.org/prizes/physics/2005/hall/facts/"
+  }
+ ],
+ "edge_labels": {
+  "R041": {
+   "placement": "headlabel",
+   "label_distance": 9.0,
+   "label_angle": 25
+  },
+  "R004": {
+   "placement": "headlabel",
+   "label_distance": 5.0,
+   "label_angle": 25
+  },
+  "R023": {
+   "placement": "headlabel",
+   "label_distance": 5.0,
+   "label_angle": 25
+  },
+  "R059": {
+   "text": "postdoc 1949–1951"
+  }
+ }
+}
