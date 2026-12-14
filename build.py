@@ -520,7 +520,10 @@ def build_genealogy():
              "genealogy_phd.svg", "genealogy_phd.png", "genealogy_full.svg", "genealogy_full.png"]
     data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
     return f"""<h1>Academic lineage</h1>
-<p class="lead">Here I present my academic lineage.</p>
+<blockquote class="gen-quote"><p>“If I have seen further it is by standing on the shoulders of Giants.”</p>
+<footer>Isaac Newton, letter to Robert Hooke, 1675</footer></blockquote>
+<p class="lead">Scientific discoveries grow out of the work of many generations of researchers, each trained by the one before.
+This page acknowledges the teachers and mentors behind my own research, traced back through doctoral supervision and postdoctoral mentoring.</p>
 <div class="gen-panel"><div class="gen-tools">
 <select id="gen-view" aria-label="View"><option value="gen-phd">Doctoral lineage</option><option value="gen-full">Full lineage</option></select>
 <button type="button" id="gen-in" aria-label="Zoom in">+</button><button type="button" id="gen-out" aria-label="Zoom out">−</button>
