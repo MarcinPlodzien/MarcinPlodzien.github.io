@@ -123,12 +123,12 @@ def dot(data, view, title, raster=False):
     tint = {b: TINTS[i % len(TINTS)] for i, b in enumerate(branches)}
     legend_kinds = ("phd",) if kinds == ("phd",) else ("master", "phd", "postdoc", "mentor")
     legend = " · ".join(f'<FONT COLOR="{STYLE[k][1]}">{STYLE[k][4]}</FONT>' for k in legend_kinds)
-    head = f'<FONT POINT-SIZE="20"><B>{esc(title)}</B></FONT><BR/>' if title else ""
-    label = f'{head}<FONT POINT-SIZE="11">Arrows point from mentor to student<BR/>{legend}</FONT>'
+    # the legend is on the web page; a title is drawn only when one is given
+    label = f'label=<<FONT POINT-SIZE="20"><B>{esc(title)}</B></FONT>>' if title else 'label=""'
 
     out = ["digraph genealogy {",
            f'graph [rankdir=BT, bgcolor="#ffffff", pad="0.35", nodesep="0.65", ranksep="1.0", splines=ortho, '
-           f'outputorder=edgesfirst, fontname="{FONT}", labelloc=t, label=<{label}>];',
+           f'outputorder=edgesfirst, fontname="{FONT}", labelloc=t, {label}];',
            f'node [shape=plain, fontname="{FONT}"];',
            f'edge [fontname="{FONT}", fontsize=10, arrowsize=0.8];']
     if raster:

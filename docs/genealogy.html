@@ -26,14 +26,19 @@
 <select id="gen-view" aria-label="View"><option value="gen-phd">Doctoral lineage</option><option value="gen-full">Full lineage</option></select>
 <button type="button" id="gen-in" aria-label="Zoom in">+</button><button type="button" id="gen-out" aria-label="Zoom out">−</button>
 <button type="button" id="gen-fit">Fit</button><span class="gen-hint">scroll to zoom, drag to move</span></div>
+<div class="gen-legend">
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#0072B2" stroke-width="2"/><path d="M36 1 L44 5 L36 9 Z" fill="#0072B2"/></svg>PhD supervision</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#8E5EA2" stroke-width="2" stroke-dasharray="2 3"/><path d="M36 1 L44 5 L36 9 Z" fill="#8E5EA2"/></svg>MSc supervision</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#008F6B" stroke-width="2" stroke-dasharray="7 4"/><path d="M36 1 L44 5 L36 9 Z" fill="#008F6B"/></svg>postdoctoral mentoring</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#6B7280" stroke-width="1"/><path d="M36 1.5 L43 5 L36 8.5 Z" fill="#fff" stroke="#6B7280"/></svg>teacher, tutor or historical <i>praeses</i></span>
+<span><b class="gen-nobel">★ Nobel Prize</b>laureate</span>
+<span class="gen-note">Arrows point from mentor to student. Line labels give years.</span></div>
 <div class="gen-canvas" id="gen-canvas" tabindex="0"></div></div>
-<template id="gen-phd"><svg width="363pt" height="1429pt"
- viewBox="0.00 0.00 363.40 1429.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 1404.2)">
+<template id="gen-phd"><svg width="363pt" height="1397pt"
+ viewBox="0.00 0.00 363.40 1397.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 1372.2)">
 <title>genealogy</title>
-<polygon fill="#ffffff" stroke="transparent" points="-25.2,25.2 -25.2,-1404.2 338.2,-1404.2 338.2,25.2 -25.2,25.2"/>
-<text text-anchor="start" x="54.5" y="-1366.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00">Arrows point from mentor to student</text>
-<text text-anchor="start" x="93" y="-1354.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00" fill="#0072b2">PhD supervision (solid)</text>
+<polygon fill="#ffffff" stroke="transparent" points="-25.2,25.2 -25.2,-1372.2 338.2,-1372.2 338.2,25.2 -25.2,25.2"/>
 <!-- sacha&#45;&gt;plodzien -->
 <g id="edge1" class="edge">
 <title>sacha&#45;&gt;plodzien</title>
@@ -217,19 +222,11 @@
 </g>
 </g>
 </svg>
-</template><template id="gen-full"><svg width="2890pt" height="3096pt"
- viewBox="0.00 0.00 2890.40 3096.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 3071.2)">
+</template><template id="gen-full"><svg width="2890pt" height="3066pt"
+ viewBox="0.00 0.00 2890.40 3066.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 3041.2)">
 <title>genealogy</title>
-<polygon fill="#ffffff" stroke="transparent" points="-25.2,25.2 -25.2,-3071.2 2865.2,-3071.2 2865.2,25.2 -25.2,25.2"/>
-<text text-anchor="start" x="1318" y="-3034.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00">Arrows point from mentor to student</text>
-<text text-anchor="start" x="1006.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00" fill="#8e5ea2">MSc supervision (dotted)</text>
-<text text-anchor="start" x="1145.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00"> · </text>
-<text text-anchor="start" x="1157.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00" fill="#0072b2">PhD supervision (solid)</text>
-<text text-anchor="start" x="1284.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00"> · </text>
-<text text-anchor="start" x="1296.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00" fill="#008f6b">postdoctoral mentoring (dashed)</text>
-<text text-anchor="start" x="1478.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00"> · </text>
-<text text-anchor="start" x="1490.5" y="-3023.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.00" fill="#6b7280">other teacher or mentor, historical praeses (thin, open arrow)</text>
+<polygon fill="#ffffff" stroke="transparent" points="-25.2,25.2 -25.2,-3041.2 2865.2,-3041.2 2865.2,25.2 -25.2,25.2"/>
 <!-- sacha&#45;&gt;plodzien -->
 <g id="edge38" class="edge">
 <title>sacha&#45;&gt;plodzien</title>

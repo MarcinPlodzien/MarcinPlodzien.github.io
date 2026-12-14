@@ -525,6 +525,13 @@ def build_genealogy():
 <select id="gen-view" aria-label="View"><option value="gen-phd">Doctoral lineage</option><option value="gen-full">Full lineage</option></select>
 <button type="button" id="gen-in" aria-label="Zoom in">+</button><button type="button" id="gen-out" aria-label="Zoom out">−</button>
 <button type="button" id="gen-fit">Fit</button><span class="gen-hint">scroll to zoom, drag to move</span></div>
+<div class="gen-legend">
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#0072B2" stroke-width="2"/><path d="M36 1 L44 5 L36 9 Z" fill="#0072B2"/></svg>PhD supervision</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#8E5EA2" stroke-width="2" stroke-dasharray="2 3"/><path d="M36 1 L44 5 L36 9 Z" fill="#8E5EA2"/></svg>MSc supervision</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#008F6B" stroke-width="2" stroke-dasharray="7 4"/><path d="M36 1 L44 5 L36 9 Z" fill="#008F6B"/></svg>postdoctoral mentoring</span>
+<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#6B7280" stroke-width="1"/><path d="M36 1.5 L43 5 L36 8.5 Z" fill="#fff" stroke="#6B7280"/></svg>teacher, tutor or historical <i>praeses</i></span>
+<span><b class="gen-nobel">★ Nobel Prize</b>laureate</span>
+<span class="gen-note">Arrows point from mentor to student. Line labels give years.</span></div>
 <div class="gen-canvas" id="gen-canvas" tabindex="0"></div></div>
 <template id="gen-phd">{svg("genealogy_phd")}</template><template id="gen-full">{svg("genealogy_full")}</template>
 <script>{GEN_JS}</script>
