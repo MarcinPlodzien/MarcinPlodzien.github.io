@@ -502,29 +502,14 @@ def build_genealogy():
     data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
     return f"""<h1>Academic genealogy</h1>
 <p class="lead">Doctoral supervision and postdoctoral mentoring, traced back from my own PhD.</p>
-<p>Following doctoral supervision back from my advisor Krzysztof Sacha leads through Jakub Zakrzewski,
-Kazimierz Rzążewski and Iwo Białynicki-Birula to Leopold Infeld, who obtained his doctorate in Kraków under
-Władysław Natanson. Natanson graduated from the University of Dorpat under Arthur von Oettingen, whose own
-doctorate the Mathematics Genealogy Project attributes to the meteorologist Ludwig Friedrich Kämtz.</p>
-<p>My two postdoctoral mentors add two more lines. Servaas Kokkelmans, my host in Eindhoven, descends through
-Boudewijn Verhaar, Jan de Boer, Antonius Michels and Philipp Kohnstamm from Johannes Diderik van der Waals.
-Maciej Lewenstein, in whose group at ICFO I worked from 2021 to 2026, obtained his doctorate under Fritz Haake
-and Kazimierz Rzążewski and was a postdoc of Roy Glauber. Glauber's doctoral line runs through Julian Schwinger,
-I. I. Rabi, Albert Wills and Arthur Webster to Hermann von Helmholtz, and his postdoctoral years with Wolfgang
-Pauli and Robert Oppenheimer connect the tree to Niels Bohr, Max Born, Arnold Sommerfeld, J. J. Thomson and
-Ernest Rutherford. Nobel laureates carry a gold label in the figures.</p>
 <figure class="gen"><a href="genealogy/genealogy_phd.svg"><img class="gen-phd" src="genealogy/genealogy_phd.svg"
  alt="PhD line from Marcin Płodzień back to Ludwig Friedrich Kämtz"></a>
-<figcaption>Doctoral line. Each box gives the degree, the thesis title and the university; arrows point from advisor to student.</figcaption></figure>
+</figure>
 <h2>Full tree</h2>
-<p>The full tree adds master's supervision, postdoctoral mentoring and, for earlier centuries, teachers and the
-<i>praeses</i> who presided over a disputation. Drag or scroll inside the frame, or
-<a href="genealogy/genealogy_full.svg">open the figure on its own</a> and zoom in the browser.</p>
+<p>The full tree also shows master's supervision, postdoctoral mentoring and earlier teachers. <a href="genealogy/genealogy_full.svg">Open the figure on its own</a> to zoom.</p>
 <div class="gen-scroll"><img src="genealogy/genealogy_full.svg" alt="Full academic genealogy of Marcin Płodzień"></div>
 <h2>Sources</h2>
-<p>The tree was compiled in December 2026 from CVs, university and dissertation records, biographies,
-obituaries and the Mathematics Genealogy Project. Relations that could not be confirmed are left out of the
-figures. Each entry below links to its sources; hover over a source code to see its title.</p>
+<p>Compiled in December 2026 from CVs, university records, biographies and the Mathematics Genealogy Project. Unconfirmed relations are not drawn.</p>
 <details><summary>Degrees and theses</summary><div class="gen-table"><table>
 <thead><tr><th>Person</th><th>Degree</th><th>Year</th><th>Institution</th><th>Thesis</th><th>Advisor</th><th>Sources</th></tr></thead>
 <tbody>{deg_rows}</tbody></table></div></details>
