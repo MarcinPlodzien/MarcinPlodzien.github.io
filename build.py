@@ -502,11 +502,12 @@ def build_genealogy():
     data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
     return f"""<h1>Academic lineage</h1>
 <p class="lead">Here I present my academic lineage.</p>
+<h2>Doctoral lineage</h2>
 <figure class="gen"><a href="genealogy/genealogy_phd.svg"><img class="gen-phd" src="genealogy/genealogy_phd.svg"
  alt="PhD line from Marcin Płodzień back to Ludwig Friedrich Kämtz"></a>
 </figure>
-<h2>Full tree</h2>
-<p>The full tree also shows master's supervision, postdoctoral mentoring and earlier teachers. <a href="genealogy/genealogy_full.svg">Open the figure on its own</a> to zoom.</p>
+<h2>Full lineage</h2>
+<p>The full lineage also shows master's supervision, postdoctoral mentoring and earlier teachers. <a href="genealogy/genealogy_full.svg">Open the figure on its own</a> to zoom.</p>
 <div class="gen-scroll"><img src="genealogy/genealogy_full.svg" alt="Full academic lineage of Marcin Płodzień"></div>
 <h2>Sources</h2>
 <p>Compiled in December 2026 from CVs, university records, biographies and the Mathematics Genealogy Project. Unconfirmed relations are not drawn.</p>

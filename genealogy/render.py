@@ -123,8 +123,9 @@ def dot(data, view, title, raster=False):
     tint = {b: TINTS[i % len(TINTS)] for i, b in enumerate(branches)}
     legend_kinds = ("phd",) if kinds == ("phd",) else ("master", "phd", "postdoc", "mentor")
     legend = " · ".join(f'<FONT COLOR="{STYLE[k][1]}">{STYLE[k][4]}</FONT>' for k in legend_kinds)
-    label = (f'<FONT POINT-SIZE="20"><B>{esc(title)}</B></FONT><BR/><FONT POINT-SIZE="11">'
-             f'Arrows point from mentor to student<BR/>{legend}</FONT>')
+    head = f'<FONT POINT-SIZE="20"><B>{esc(title)}</B></FONT><BR/>' if title else ""
+    label = f'{head}<FONT POINT-SIZE="11">Arrows point from mentor to student<BR/>{legend}</FONT>'
+
     out = ["digraph genealogy {",
            f'graph [rankdir=BT, bgcolor="#ffffff", pad="0.35", nodesep="0.65", ranksep="1.0", splines=ortho, '
            f'outputorder=edgesfirst, fontname="{FONT}", labelloc=t, label=<{label}>];',
@@ -161,8 +162,8 @@ def graphviz(text, fmt):
 
 def main():
     data = json.loads((HERE / "genealogy.json").read_text(encoding="utf-8"))
-    views = {"genealogy_phd": (phd_line(data), "PhD line of Marcin Płodzień"),
-             "genealogy_full": (connected(data), "Academic lineage of Marcin Płodzień")}
+    views = {"genealogy_phd": (phd_line(data), ""),
+             "genealogy_full": (connected(data), "")}
     for stem, (view, title) in views.items():
         svg = graphviz(dot(data, view, title), "svg").decode()
         # browsers without DejaVu Sans fall back to a narrower sans-serif, never to a serif font
