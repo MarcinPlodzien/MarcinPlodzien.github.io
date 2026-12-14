@@ -470,6 +470,21 @@ def build_code():
 # ---------------------------------------------------------------- genealogy
 GEN = HERE / "genealogy"   # genealogy.json and the figures drawn from it by genealogy/render.py
 
+GEN_JS = """(()=>{
+const c=document.getElementById('gen-canvas'),sel=document.getElementById('gen-view');let svg,init,box,drag=null;
+const set=()=>svg.setAttribute('viewBox',box.join(' '));
+function load(){c.replaceChildren(document.getElementById(sel.value).content.cloneNode(true));svg=c.querySelector('svg');
+init=svg.getAttribute('viewBox').split(/[ ,]+/).map(Number);svg.removeAttribute('width');svg.removeAttribute('height');
+const r=c.getBoundingClientRect(),w=r.width;box=[init[0]+(init[2]-w)/2,init[1],w,w*r.height/r.width];set()}
+function zoom(f,x=.5,y=.5){const w=box[2]*f,h=box[3]*f;if(w<60||w>init[2]*4)return;box=[box[0]+(box[2]-w)*x,box[1]+(box[3]-h)*y,w,h];set()}
+document.getElementById('gen-in').onclick=()=>zoom(.75);document.getElementById('gen-out').onclick=()=>zoom(1.33);
+document.getElementById('gen-fit').onclick=()=>{box=init.slice();set()};sel.onchange=load;
+c.addEventListener('wheel',e=>{e.preventDefault();const r=c.getBoundingClientRect();zoom(e.deltaY>0?1.12:.89,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)},{passive:false});
+c.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,b:box.slice()};c.setPointerCapture(e.pointerId);c.classList.add('drag')});
+c.addEventListener('pointermove',e=>{if(!drag)return;const r=c.getBoundingClientRect();box=[drag.b[0]-(e.clientX-drag.x)*drag.b[2]/r.width,drag.b[1]-(e.clientY-drag.y)*drag.b[3]/r.height,drag.b[2],drag.b[3]];set()});
+const end=()=>{drag=null;c.classList.remove('drag')};c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
+load()})();"""
+
 
 def build_genealogy():
     g = json.loads((GEN / "genealogy.json").read_text(encoding="utf-8"))
@@ -497,18 +512,22 @@ def build_genealogy():
         f'<tr><td>{who[r["from"]]}</td><td>{who[r["to"]]}</td><td>{html.escape(r["label"])}</td>'
         f'<td class="refs">{refs(r["source_ids"])}</td></tr>'
         for r in drawn if r["kind"] in ("postdoc", "mentor", "praeses"))
+    def svg(stem):
+        t = (GEN / f"{stem}.svg").read_text(encoding="utf-8")
+        return t[t.index("<svg"):]
+
     files = ["genealogy.json", "people.csv", "degrees.csv", "relationships.csv", "sources.csv",
              "genealogy_phd.svg", "genealogy_phd.png", "genealogy_full.svg", "genealogy_full.png"]
     data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
     return f"""<h1>Academic lineage</h1>
 <p class="lead">Here I present my academic lineage.</p>
-<h2>Doctoral lineage</h2>
-<figure class="gen"><a href="genealogy/genealogy_phd.svg"><img class="gen-phd" src="genealogy/genealogy_phd.svg"
- alt="PhD line from Marcin Płodzień back to Ludwig Friedrich Kämtz"></a>
-</figure>
-<h2>Full lineage</h2>
-<p>The full lineage also shows master's supervision, postdoctoral mentoring and earlier teachers. <a href="genealogy/genealogy_full.svg">Open the figure on its own</a> to zoom.</p>
-<div class="gen-scroll"><img src="genealogy/genealogy_full.svg" alt="Full academic lineage of Marcin Płodzień"></div>
+<div class="gen-panel"><div class="gen-tools">
+<select id="gen-view" aria-label="View"><option value="gen-phd">Doctoral lineage</option><option value="gen-full">Full lineage</option></select>
+<button type="button" id="gen-in" aria-label="Zoom in">+</button><button type="button" id="gen-out" aria-label="Zoom out">−</button>
+<button type="button" id="gen-fit">Fit</button><span class="gen-hint">scroll to zoom, drag to move</span></div>
+<div class="gen-canvas" id="gen-canvas" tabindex="0"></div></div>
+<template id="gen-phd">{svg("genealogy_phd")}</template><template id="gen-full">{svg("genealogy_full")}</template>
+<script>{GEN_JS}</script>
 <h2>Sources</h2>
 <p>Compiled in December 2026 from CVs, university records, biographies and the Mathematics Genealogy Project. Unconfirmed relations are not drawn.</p>
 <details><summary>Degrees and theses</summary><div class="gen-table"><table>

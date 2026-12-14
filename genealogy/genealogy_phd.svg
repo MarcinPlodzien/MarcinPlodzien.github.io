@@ -16,56 +16,56 @@
 <title>sacha&#45;&gt;plodzien</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-1188.37C156.5,-1188.37 156.5,-1251.77 156.5,-1251.77"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-1251.77 156.5,-1259.77 159.3,-1251.77 153.7,-1251.77"/>
-<text text-anchor="start" x="109.5" y="-1212.07" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 2014</text>
+<text text-anchor="start" x="131.5" y="-1212.07" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2014</text>
 </g>
 <!-- zakrzewski&#45;&gt;sacha -->
 <g id="edge2" class="edge">
 <title>zakrzewski&#45;&gt;sacha</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-1029.31C156.5,-1029.31 156.5,-1092.97 156.5,-1092.97"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-1092.97 156.5,-1100.97 159.3,-1092.97 153.7,-1092.97"/>
-<text text-anchor="start" x="109.5" y="-1053.14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1998</text>
+<text text-anchor="start" x="131.5" y="-1053.14" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1998</text>
 </g>
 <!-- rzazewski&#45;&gt;zakrzewski -->
 <g id="edge3" class="edge">
 <title>rzazewski&#45;&gt;zakrzewski</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-871.21C156.5,-871.21 156.5,-934.88 156.5,-934.88"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-934.88 156.5,-942.88 159.3,-934.88 153.7,-934.88"/>
-<text text-anchor="start" x="109.5" y="-895.05" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1985</text>
+<text text-anchor="start" x="131.5" y="-895.05" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1985</text>
 </g>
 <!-- bialynicki&#45;&gt;rzazewski -->
 <g id="edge4" class="edge">
 <title>bialynicki&#45;&gt;rzazewski</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-723.11C156.5,-723.11 156.5,-786.76 156.5,-786.76"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-786.76 156.5,-794.76 159.3,-786.76 153.7,-786.76"/>
-<text text-anchor="start" x="109.5" y="-746.94" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1972</text>
+<text text-anchor="start" x="131.5" y="-746.94" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1972</text>
 </g>
 <!-- infeld&#45;&gt;bialynicki -->
 <g id="edge5" class="edge">
 <title>infeld&#45;&gt;bialynicki</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-575.08C156.5,-575.08 156.5,-638.8 156.5,-638.8"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-638.8 156.5,-646.8 159.3,-638.8 153.7,-638.8"/>
-<text text-anchor="start" x="109.5" y="-598.94" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1959</text>
+<text text-anchor="start" x="131.5" y="-598.94" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1959</text>
 </g>
 <!-- natanson&#45;&gt;infeld -->
 <g id="edge6" class="edge">
 <title>natanson&#45;&gt;infeld</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-416.36C156.5,-416.36 156.5,-479.77 156.5,-479.77"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-479.77 156.5,-487.77 159.3,-479.77 153.7,-479.77"/>
-<text text-anchor="start" x="109.5" y="-440.06" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1921</text>
+<text text-anchor="start" x="131.5" y="-440.06" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1921</text>
 </g>
 <!-- oettingen&#45;&gt;natanson -->
 <g id="edge7" class="edge">
 <title>oettingen&#45;&gt;natanson</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-246.17C156.5,-246.17 156.5,-309.94 156.5,-309.94"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-309.94 156.5,-317.94 159.3,-309.94 153.7,-309.94"/>
-<text text-anchor="start" x="109.5" y="-270.06" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1888</text>
+<text text-anchor="start" x="131.5" y="-270.06" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1888</text>
 </g>
 <!-- kaemtz&#45;&gt;oettingen -->
 <g id="edge8" class="edge">
 <title>kaemtz&#45;&gt;oettingen</title>
 <path fill="none" stroke="#0072b2" stroke-width="1.8" d="M156.5,-76.08C156.5,-76.08 156.5,-139.78 156.5,-139.78"/>
 <polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="153.7,-139.78 156.5,-147.78 159.3,-139.78 153.7,-139.78"/>
-<text text-anchor="start" x="77.5" y="-99.93" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">PhD 1865 · MGP</text>
+<text text-anchor="start" x="100.5" y="-99.93" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1865 · MGP</text>
 </g>
 <!-- sacha -->
 <g id="node1" class="node">
