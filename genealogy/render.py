@@ -162,7 +162,7 @@ def graphviz(text, fmt):
 def main():
     data = json.loads((HERE / "genealogy.json").read_text(encoding="utf-8"))
     views = {"genealogy_phd": (phd_line(data), "PhD line of Marcin Płodzień"),
-             "genealogy_full": (connected(data), "Academic genealogy of Marcin Płodzień")}
+             "genealogy_full": (connected(data), "Academic lineage of Marcin Płodzień")}
     for stem, (view, title) in views.items():
         svg = graphviz(dot(data, view, title), "svg").decode()
         # browsers without DejaVu Sans fall back to a narrower sans-serif, never to a serif font

@@ -31,7 +31,7 @@ NAV = [
     ("publications", "publications.html"),
     ("teaching", "teaching.html"),
     ("code", "code.html"),
-    ("genealogy", "genealogy.html"),
+    ("academic lineage", "genealogy.html"),
     ("cv", CV_PDF),
 ]
 

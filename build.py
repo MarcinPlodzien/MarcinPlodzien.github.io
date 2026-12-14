@@ -500,14 +500,14 @@ def build_genealogy():
     files = ["genealogy.json", "people.csv", "degrees.csv", "relationships.csv", "sources.csv",
              "genealogy_phd.svg", "genealogy_phd.png", "genealogy_full.svg", "genealogy_full.png"]
     data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
-    return f"""<h1>Academic genealogy</h1>
-<p class="lead">Doctoral supervision and postdoctoral mentoring, traced back from my own PhD.</p>
+    return f"""<h1>Academic lineage</h1>
+<p class="lead">Here I present my academic lineage.</p>
 <figure class="gen"><a href="genealogy/genealogy_phd.svg"><img class="gen-phd" src="genealogy/genealogy_phd.svg"
  alt="PhD line from Marcin Płodzień back to Ludwig Friedrich Kämtz"></a>
 </figure>
 <h2>Full tree</h2>
 <p>The full tree also shows master's supervision, postdoctoral mentoring and earlier teachers. <a href="genealogy/genealogy_full.svg">Open the figure on its own</a> to zoom.</p>
-<div class="gen-scroll"><img src="genealogy/genealogy_full.svg" alt="Full academic genealogy of Marcin Płodzień"></div>
+<div class="gen-scroll"><img src="genealogy/genealogy_full.svg" alt="Full academic lineage of Marcin Płodzień"></div>
 <h2>Sources</h2>
 <p>Compiled in December 2026 from CVs, university records, biographies and the Mathematics Genealogy Project. Unconfirmed relations are not drawn.</p>
 <details><summary>Degrees and theses</summary><div class="gen-table"><table>
@@ -532,7 +532,7 @@ def main():
         "publications.html": ("publications", build_publications(), False),
         "teaching.html": ("teaching", build_teaching(), False),
         "code.html": ("code", build_code(), False),
-        "genealogy.html": ("genealogy", build_genealogy(), False),
+        "genealogy.html": ("academic lineage", build_genealogy(), False),
     }
     if OUT.exists():
         shutil.rmtree(OUT)
