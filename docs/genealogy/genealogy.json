@@ -343,11 +343,6 @@
    "branch": "Co-authors"
   },
   {
-   "id": "co_j_major",
-   "name": "Jan Major",
-   "branch": "Co-authors"
-  },
-  {
    "id": "co_m_gajda",
    "name": "Mariusz Gajda",
    "branch": "Co-authors"
@@ -1771,22 +1766,6 @@
    ]
   },
   {
-   "id": "D088",
-   "person_id": "co_j_major",
-   "degree_type": "phd",
-   "degree_label": "PhD",
-   "year": "2017",
-   "institution": "Jagiellonian University, Faculty of Physics, Astronomy and Applied Computer Science, Kraków",
-   "title_original": "Anderson localization in low dimensional optical lattices",
-   "title_language": "",
-   "advisor": "Jakub Zakrzewski",
-   "status": "confirmed",
-   "source_ids": [
-    "S242",
-    "S243"
-   ]
-  },
-  {
    "id": "D094",
    "person_id": "co_m_gajda",
    "degree_type": "phd",
@@ -2826,18 +2805,6 @@
    "source_ids": [
     "S240",
     "S241"
-   ]
-  },
-  {
-   "id": "R075",
-   "from": "zakrzewski",
-   "to": "co_j_major",
-   "kind": "phd",
-   "label": "PhD 2017",
-   "status": "confirmed",
-   "source_ids": [
-    "S242",
-    "S243"
    ]
   },
   {
@@ -4182,16 +4149,6 @@
    "id": "S241",
    "title": "Arkadiusz Kosior — Ludzie Nauki profile (Dr 2016, UJ WFAIS)",
    "url": "https://ludzie.nauka.gov.pl/ln/profiles/XKNuUoej3Je"
-  },
-  {
-   "id": "S242",
-   "title": "Jan Major — Jan Major personal page",
-   "url": "https://sites.google.com/view/jan-major-physics"
-  },
-  {
-   "id": "S243",
-   "title": "Jan Major — arXiv:1707.05400 (PhD thesis, corrected version)",
-   "url": "https://arxiv.org/abs/1707.05400"
   },
   {
    "id": "S252",

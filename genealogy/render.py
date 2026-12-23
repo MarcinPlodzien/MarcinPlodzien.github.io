@@ -41,6 +41,7 @@ SKIP = {"Maciej M. Maśka", "Timo Hyart", "Katarzyna Roszak", "Alba Cervera-Lier
         "Wojciech Bruzda", "Ravindra W. Chhajlany", "Giedrius Žlabys", "Antonio Acín", "Enrique Rico",
         "Michał Tomza", "Anna Dawid", "Jessica O. de Almeida", "Mohit Lal Bera", "Tymoteusz Salamon",
         "Tobias Grass",
+        "Jan Major",
         "Bogdan Damski"}   # not a co-author; stays in the lineage view
 ONLY_TREE = True   # draw a co-author only when drawn relations link them to Marcin Płodzień's tree
 GRID_COLUMNS = 8           # co-authors without an established lineage link are set in a grid
