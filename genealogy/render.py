@@ -291,7 +291,7 @@ def dot(data, view, title, raster=False, joint=None, grid=()):
         style, colour, width, head, _ = STYLE[e["kind"]]
         opts = placement.get(e["id"], {}) if kinds != ("phd",) else {}
         # the line style already says PhD / MSc / postdoc, so the label keeps only the rest
-        text = re.sub(r"^(PhD|MSc|postdoc)\s*[·,]?\s*", "", opts.get("text") or e.get("label", ""))
+        text = re.sub(r"^(PhD|MSc|postdoctoral|postdoc)\b\s*[·,]?\s*", "", opts.get("text") or e.get("label", ""))
         text = wrap(text, 28)
         where = opts.get("placement", "xlabel")
         extra = (f', labeldistance="{opts.get("label_distance", 5)}", labelangle="{opts.get("label_angle", 25)}"'

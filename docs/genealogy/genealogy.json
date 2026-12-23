@@ -391,6 +391,11 @@
    "id": "trippenbach",
    "name": "Marek Trippenbach",
    "branch": "Supervisors of co-authors"
+  },
+  {
+   "id": "einstein",
+   "name": "Albert Einstein",
+   "branch": "Polish / Cambridge line"
   }
  ],
  "degrees": [
@@ -1930,6 +1935,21 @@
    "source_ids": [
     "S065"
    ]
+  },
+  {
+   "id": "D123",
+   "person_id": "einstein",
+   "degree_type": "phd",
+   "degree_label": "Dr. phil.",
+   "year": "1905",
+   "institution": "Universität Zürich",
+   "title_original": "Eine neue Bestimmung der Moleküldimensionen",
+   "title_language": "de",
+   "advisor": "Alfred Kleiner",
+   "status": "catalogued",
+   "source_ids": [
+    "S296"
+   ]
   }
  ],
  "relationships": [
@@ -2951,6 +2971,19 @@
    "status": "user",
    "source_ids": [
     "S065"
+   ]
+  },
+  {
+   "id": "R108",
+   "from": "einstein",
+   "to": "infeld",
+   "kind": "postdoc",
+   "label": "postdoctoral fellowship, Princeton 1936–1938",
+   "status": "corroborated",
+   "source_ids": [
+    "S293",
+    "S294",
+    "S295"
    ]
   }
  ],
@@ -4184,6 +4217,26 @@
    "id": "S292",
    "title": "Tomasz Sowiński — Institute of Physics PAS, news on his professorship: MSc thesis (2005) and PhD thesis (2008) under Iwo Białynicki-Birula at CFT PAN",
    "url": "https://www.ifpan.edu.pl/en/current/news/new-professor-nomination-at-the-institute-for-tomasz-sowinski.html"
+  },
+  {
+   "id": "S293",
+   "title": "Dictionary of Scientific Biography (encyclopedia.com) — Infeld, Leopold: fellowship at the Institute for Advanced Study at Einstein's suggestion; Princeton 1936–1938, work with Einstein on the motion of heavy bodies (read in a search excerpt)",
+   "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/infeld-leopold"
+  },
+  {
+   "id": "S294",
+   "title": "A. Einstein, L. Infeld, B. Hoffmann, The Gravitational Equations and the Problem of Motion, Annals of Mathematics 39, 65–100 (1938)",
+   "url": "https://edition-open-sources.org/sources/10/17/index.html"
+  },
+  {
+   "id": "S295",
+   "title": "Wikipedia — Leopold Infeld: 'He collaborated with Albert Einstein at Princeton University (1936–1938)'",
+   "url": "https://en.wikipedia.org/wiki/Leopold_Infeld"
+  },
+  {
+   "id": "S296",
+   "title": "Mathematics Genealogy Project — Albert Einstein, ID 53269: Dr. phil., Universität Zürich 1905; advisors Alfred Kleiner, Heinrich Burkhardt",
+   "url": "https://www.mathgenealogy.org/id.php?id=53269"
   }
  ],
  "awards": [
@@ -4263,6 +4316,13 @@
    "category": "Physics",
    "motivation": "for their contributions to the development of laser-based precision spectroscopy, including the optical frequency comb technique",
    "url": "https://www.nobelprize.org/prizes/physics/2005/hall/facts/"
+  },
+  {
+   "person_id": "einstein",
+   "year": 1921,
+   "category": "Physics",
+   "motivation": "for his services to Theoretical Physics, and especially for his discovery of the law of the photoelectric effect",
+   "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/"
   }
  ],
  "edge_labels": {
