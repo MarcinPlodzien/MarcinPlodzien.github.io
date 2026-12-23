@@ -320,7 +320,7 @@
   {
    "id": "co_t_sowinski",
    "name": "Tomasz Sowiński",
-   "branch": "Co-authors"
+   "branch": "Polish / Cambridge line"
   },
   {
    "id": "co_t_yanes",
@@ -3337,6 +3337,18 @@
    "source_ids": [
     "S300"
    ]
+  },
+  {
+   "id": "R120",
+   "from": "co_t_sowinski",
+   "to": "plodzien",
+   "kind": "postdoc",
+   "label": "postdoc 2017–2018",
+   "status": "user",
+   "source_ids": [
+    "S301",
+    "S064"
+   ]
   }
  ],
  "sources": [
@@ -4619,6 +4631,11 @@
    "id": "S300",
    "title": "Mathematics Genealogy Project id 129233, Wojciech Rubinowicz: Dr. phil. Czernowitz 1914; advisor 1 Josef von Geitler-Armingen, advisor 2 Arnold Sommerfeld; students include Jerzy Rayski (Uniwersytet Warszawski, 1946)",
    "url": "https://mathgenealogy.org/id.php?id=129233"
+  },
+  {
+   "id": "S301",
+   "title": "Information from Marcin Płodzień, 23 December 2026: postdoctoral work with Tomasz Sowiński at the Institute of Physics, Polish Academy of Sciences, about 2017–2018",
+   "url": ""
   }
  ],
  "awards": [
