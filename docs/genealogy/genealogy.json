@@ -1,6 +1,6 @@
 {
  "title": "Academic genealogy of Marcin Płodzień",
- "compiled": "2026-12-12",
+ "compiled": "2026-12-23",
  "statuses": {
   "confirmed": "primary source (CV, record, thesis, interview)",
   "corroborated": "secondary account (biography, obituary, history)",
@@ -311,6 +311,91 @@
    "id": "christiansen",
    "name": "Christian Christiansen",
    "branch": "MSc supervision: Bohr"
+  },
+  {
+   "id": "co_j_chwedenczuk",
+   "name": "Jan Chwedeńczuk",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_e_witkowska",
+   "name": "Emilia Witkowska",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_t_sowinski",
+   "name": "Tomasz Sowiński",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_t_yanes",
+   "name": "Tanausú Hernández-Yanes",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_g_mieldzioc",
+   "name": "Grzegorz Rajchel-Mieldzioć",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_a_kosior",
+   "name": "Arkadiusz Kosior",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_j_major",
+   "name": "Jan Major",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_m_gajda",
+   "name": "Mariusz Gajda",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_a_srivastava",
+   "name": "Anubhav Kumar Srivastava",
+   "branch": "Students of Marcin Płodzień"
+  },
+  {
+   "id": "co_p_sierant",
+   "name": "Piotr Sierant",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_p_wysocki",
+   "name": "Piotr Wysocki",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "dutkiewicz",
+   "name": "Kamil Dutkiewicz",
+   "branch": "Students of Marcin Płodzień"
+  },
+  {
+   "id": "narvaez",
+   "name": "Roberto Narváez Hernández",
+   "branch": "Students of Marcin Płodzień"
+  },
+  {
+   "id": "pascual",
+   "name": "David Pascual Solis",
+   "branch": "Students of Marcin Płodzień"
+  },
+  {
+   "id": "liu",
+   "name": "Yingjian Liu",
+   "branch": "Students of Marcin Płodzień"
+  },
+  {
+   "id": "gupta",
+   "name": "Sabhyata Gupta",
+   "branch": "Students of Marcin Płodzień"
+  },
+  {
+   "id": "trippenbach",
+   "name": "Marek Trippenbach",
+   "branch": "Supervisors of co-authors"
   }
  ],
  "degrees": [
@@ -1604,6 +1689,268 @@
    "source_ids": [
     "S131"
    ]
+  },
+  {
+   "id": "D082",
+   "person_id": "co_j_chwedenczuk",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2007",
+   "institution": "Uniwersytet Warszawski, Wydział Fizyki",
+   "title_original": "Zderzenia dwuciałowe w zimnych gazach atomowych",
+   "title_language": "",
+   "advisor": "Marek Trippenbach",
+   "status": "corroborated",
+   "source_ids": [
+    "S231",
+    "S232"
+   ]
+  },
+  {
+   "id": "D084",
+   "person_id": "co_t_sowinski",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2008",
+   "institution": "Centrum Fizyki Teoretycznej PAN (Center for Theoretical Physics PAS), Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Iwo Białynicki-Birula",
+   "status": "confirmed",
+   "source_ids": [
+    "S235",
+    "S292"
+   ]
+  },
+  {
+   "id": "D085",
+   "person_id": "co_t_yanes",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2025",
+   "institution": "Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",
+   "title_original": "Practical Spin-Squeezing with Ultra-Cold Atoms in Optical Lattices",
+   "title_language": "",
+   "advisor": "Emilia Witkowska",
+   "status": "confirmed",
+   "source_ids": [
+    "S236"
+   ]
+  },
+  {
+   "id": "D086",
+   "person_id": "co_g_mieldzioc",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2021",
+   "institution": "Center for Theoretical Physics, Polish Academy of Sciences (CFT PAN), Warsaw",
+   "title_original": "Quantum mappings and designs",
+   "title_language": "",
+   "advisor": "Karol Życzkowski",
+   "status": "confirmed",
+   "source_ids": [
+    "S237",
+    "S238",
+    "S239"
+   ]
+  },
+  {
+   "id": "D087",
+   "person_id": "co_a_kosior",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2016",
+   "institution": "Uniwersytet Jagielloński, Wydział Fizyki, Astronomii i Informatyki Stosowanej, Instytut Fizyki im. M. Smoluchowskiego",
+   "title_original": "Manipulacja ultrazimną materią kwantową : od układów z polem cechowania po lokalizację fal materii (EN: Manipulations of ultracold quantum matter : from systems with gauge fields to matter wave localization)",
+   "title_language": "",
+   "advisor": "Krzysztof Sacha",
+   "status": "confirmed",
+   "source_ids": [
+    "S240",
+    "S241"
+   ]
+  },
+  {
+   "id": "D088",
+   "person_id": "co_j_major",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2017",
+   "institution": "Jagiellonian University, Faculty of Physics, Astronomy and Applied Computer Science, Kraków",
+   "title_original": "Anderson localization in low dimensional optical lattices",
+   "title_language": "",
+   "advisor": "Jakub Zakrzewski",
+   "status": "confirmed",
+   "source_ids": [
+    "S242",
+    "S243"
+   ]
+  },
+  {
+   "id": "D094",
+   "person_id": "co_m_gajda",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1986",
+   "institution": "Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",
+   "title_original": "Oddziaływanie izolowanych jonów z promieniowaniem elektromagnetycznym",
+   "title_language": "",
+   "advisor": "Jan Mostowski",
+   "status": "confirmed",
+   "source_ids": [
+    "S284"
+   ]
+  },
+  {
+   "id": "D100",
+   "person_id": "co_a_srivastava",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2026",
+   "institution": "ICFO – The Institute of Photonic Sciences, Barcelona",
+   "title_original": "Quantum simulations of spin systems for optimal quantum metrology",
+   "title_language": "",
+   "advisor": "Maciej Lewenstein, Marcin Płodzień",
+   "status": "confirmed",
+   "source_ids": [
+    "S263",
+    "S264"
+   ]
+  },
+  {
+   "id": "D110",
+   "person_id": "dutkiewicz",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "2025",
+   "institution": "ICFO and University of Warsaw",
+   "title_original": "Superfluid-Mott insulator transition in the Bose-Hubbard model on fractal lattices",
+   "title_language": "English",
+   "advisor": "Marcin Płodzień",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "D111",
+   "person_id": "narvaez",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "2024",
+   "institution": "ICFO and Karlsruhe Institute of Technology",
+   "title_original": "Quantum State Preparation and Unitary Matrix Synthesis Using Deep Reinforcement Learning",
+   "title_language": "English",
+   "advisor": "Marcin Płodzień",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "D112",
+   "person_id": "pascual",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "2023",
+   "institution": "ICFO and UPC Universitat Politècnica de Catalunya",
+   "title_original": "Variational Quantum states for Eigenstate Thermalization Hypothesis violation in NISQ-era",
+   "title_language": "English",
+   "advisor": "Marcin Płodzień",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "D113",
+   "person_id": "liu",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "2023",
+   "institution": "ICFO and Karlsruhe Institute of Technology",
+   "title_original": "Variational Quantum Simulations of quantum many-body systems: Quantum algorithms and Hamiltonian learning for quantum many-body scars",
+   "title_language": "English",
+   "advisor": "Marcin Płodzień",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "D114",
+   "person_id": "gupta",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "2022",
+   "institution": "ICFO and University of Barcelona",
+   "title_original": "Probing the phases of Extended Bose-Hubbard model with fermionic impurities",
+   "title_language": "English",
+   "advisor": "Marcin Płodzień",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "D115",
+   "person_id": "trippenbach",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "",
+   "institution": "Center for Theoretical Physics, Polish Academy of Sciences (CFT PAN), Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Kazimierz Rzążewski",
+   "status": "confirmed",
+   "source_ids": [
+    "S235"
+   ]
+  },
+  {
+   "id": "D116",
+   "person_id": "co_p_sierant",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2019",
+   "institution": "Jagiellonian University, Faculty of Physics, Astronomy and Applied Computer Science, Kraków",
+   "title_original": "Many-body localization of cold atoms",
+   "title_language": "",
+   "advisor": "Jakub Zakrzewski",
+   "status": "confirmed",
+   "source_ids": [
+    "S286"
+   ]
+  },
+  {
+   "id": "D118",
+   "person_id": "co_e_witkowska",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2007",
+   "institution": "Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",
+   "title_original": "Metoda pól klasycznych w opisie gazu bozonowego w równowadze termodynamicznej",
+   "title_language": "",
+   "advisor": "Mariusz Gajda",
+   "status": "confirmed",
+   "source_ids": [
+    "S285"
+   ]
+  },
+  {
+   "id": "D122",
+   "person_id": "co_p_wysocki",
+   "degree_type": "master",
+   "degree_label": "MSc",
+   "year": "",
+   "institution": "University of Warsaw, Faculty of Physics",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Jan Chwedeńczuk",
+   "status": "user",
+   "source_ids": [
+    "S065"
+   ]
   }
  ],
  "relationships": [
@@ -2431,6 +2778,212 @@
     "S183",
     "S182",
     "S189"
+   ]
+  },
+  {
+   "id": "R071",
+   "from": "bialynicki",
+   "to": "co_t_sowinski",
+   "kind": "phd",
+   "label": "PhD 2008",
+   "status": "confirmed",
+   "source_ids": [
+    "S235",
+    "S292"
+   ]
+  },
+  {
+   "id": "R072",
+   "from": "co_e_witkowska",
+   "to": "co_t_yanes",
+   "kind": "phd",
+   "label": "PhD 2025",
+   "status": "confirmed",
+   "source_ids": [
+    "S236"
+   ]
+  },
+  {
+   "id": "R073",
+   "from": "zyczkowski",
+   "to": "co_g_mieldzioc",
+   "kind": "phd",
+   "label": "PhD 2021",
+   "status": "confirmed",
+   "source_ids": [
+    "S237",
+    "S238",
+    "S239"
+   ]
+  },
+  {
+   "id": "R074",
+   "from": "sacha",
+   "to": "co_a_kosior",
+   "kind": "phd",
+   "label": "PhD 2016",
+   "status": "confirmed",
+   "source_ids": [
+    "S240",
+    "S241"
+   ]
+  },
+  {
+   "id": "R075",
+   "from": "zakrzewski",
+   "to": "co_j_major",
+   "kind": "phd",
+   "label": "PhD 2017",
+   "status": "confirmed",
+   "source_ids": [
+    "S242",
+    "S243"
+   ]
+  },
+  {
+   "id": "R079",
+   "from": "lewenstein",
+   "to": "co_a_srivastava",
+   "kind": "phd",
+   "label": "PhD 2026, co-supervisor",
+   "status": "confirmed",
+   "source_ids": [
+    "S263",
+    "S264"
+   ]
+  },
+  {
+   "id": "R080",
+   "from": "plodzien",
+   "to": "co_a_srivastava",
+   "kind": "phd",
+   "label": "PhD 2026, co-supervisor",
+   "status": "confirmed",
+   "source_ids": [
+    "S263",
+    "S264"
+   ]
+  },
+  {
+   "id": "R084",
+   "from": "plodzien",
+   "to": "dutkiewicz",
+   "kind": "master",
+   "label": "MSc 2025",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "R085",
+   "from": "plodzien",
+   "to": "narvaez",
+   "kind": "master",
+   "label": "MSc 2024",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "R086",
+   "from": "plodzien",
+   "to": "pascual",
+   "kind": "master",
+   "label": "MSc 2023",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "R087",
+   "from": "plodzien",
+   "to": "liu",
+   "kind": "master",
+   "label": "MSc 2023",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "R088",
+   "from": "plodzien",
+   "to": "gupta",
+   "kind": "master",
+   "label": "MSc 2022",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
+   "id": "R089",
+   "from": "rzazewski",
+   "to": "trippenbach",
+   "kind": "phd",
+   "label": "PhD",
+   "status": "confirmed",
+   "source_ids": [
+    "S235"
+   ]
+  },
+  {
+   "id": "R090",
+   "from": "trippenbach",
+   "to": "co_j_chwedenczuk",
+   "kind": "phd",
+   "label": "PhD 2007",
+   "status": "corroborated",
+   "source_ids": [
+    "S231",
+    "S232"
+   ]
+  },
+  {
+   "id": "R091",
+   "from": "zakrzewski",
+   "to": "co_p_sierant",
+   "kind": "phd",
+   "label": "PhD 2019",
+   "status": "confirmed",
+   "source_ids": [
+    "S286"
+   ]
+  },
+  {
+   "id": "R101",
+   "from": "mostowski",
+   "to": "co_m_gajda",
+   "kind": "phd",
+   "label": "PhD 1986",
+   "status": "confirmed",
+   "source_ids": [
+    "S284"
+   ]
+  },
+  {
+   "id": "R102",
+   "from": "co_m_gajda",
+   "to": "co_e_witkowska",
+   "kind": "phd",
+   "label": "PhD 2007",
+   "status": "confirmed",
+   "source_ids": [
+    "S285"
+   ]
+  },
+  {
+   "id": "R107",
+   "from": "co_j_chwedenczuk",
+   "to": "co_p_wysocki",
+   "kind": "master",
+   "label": "MSc",
+   "status": "user",
+   "source_ids": [
+    "S065"
    ]
   }
  ],
@@ -3584,6 +4137,96 @@
    "id": "S230",
    "title": "Northwestern University, Nguyen Group: historical chemical genealogy",
    "url": "https://www.nguyengroup.northwestern.edu/people/sonbinh/"
+  },
+  {
+   "id": "S231",
+   "title": "Jan Chwedeńczuk — Habilitation autoreferat (PL), FUW",
+   "url": "https://fuw.edu.pl/tl_files/habilitacje/Chwedenczuk_Jan/public/Autoreferat_pol.pdf"
+  },
+  {
+   "id": "S232",
+   "title": "Jan Chwedeńczuk — Habilitation autoreferat (EN), FUW",
+   "url": "https://fuw.edu.pl/tl_files/habilitacje/Chwedenczuk_Jan/public/Autoreferat_eng.pdf"
+  },
+  {
+   "id": "S235",
+   "title": "Tomasz Sowiński — CFT PAN alumni list (Lista absolwentów CFT PAN), PDF text extracted locally",
+   "url": "https://www.cft.edu.pl/wp-content/uploads/2026/01/absolwenci-cft-edit.pdf"
+  },
+  {
+   "id": "S236",
+   "title": "Tanausú Hernández-Yanes — IF PAN doctoral dissertations 2024: Tanausú Hernández-Yanes",
+   "url": "https://www.ifpan.edu.pl/en/activities/doctoral-dissertations/2024/tanausu-hernandez-yanes.html"
+  },
+  {
+   "id": "S237",
+   "title": "Grzegorz Rajchel-Mieldzioć — arXiv:2204.13008 (PhD thesis, title page names supervisor)",
+   "url": "https://arxiv.org/abs/2204.13008"
+  },
+  {
+   "id": "S238",
+   "title": "Grzegorz Rajchel-Mieldzioć — CFT PAN doctorate announcement",
+   "url": "https://django.cft.edu.pl/annoucements/doctorate/7"
+  },
+  {
+   "id": "S239",
+   "title": "Grzegorz Rajchel-Mieldzioć — CFT PAN defence notice (PDF)",
+   "url": "https://www.cft.edu.pl/wp-content/uploads/2024/12/61a9fede9027ddfaa28e67b9_ogC582oszenie20o20obronie20GRM-6.pdf"
+  },
+  {
+   "id": "S240",
+   "title": "Arkadiusz Kosior — RUJ repository record item/319489 (advisor Sacha, Krzysztof; date submitted 2016-09-16)",
+   "url": "https://ruj.uj.edu.pl/xmlui/handle/item/319489"
+  },
+  {
+   "id": "S241",
+   "title": "Arkadiusz Kosior — Ludzie Nauki profile (Dr 2016, UJ WFAIS)",
+   "url": "https://ludzie.nauka.gov.pl/ln/profiles/XKNuUoej3Je"
+  },
+  {
+   "id": "S242",
+   "title": "Jan Major — Jan Major personal page",
+   "url": "https://sites.google.com/view/jan-major-physics"
+  },
+  {
+   "id": "S243",
+   "title": "Jan Major — arXiv:1707.05400 (PhD thesis, corrected version)",
+   "url": "https://arxiv.org/abs/1707.05400"
+  },
+  {
+   "id": "S252",
+   "title": "Mariusz Gajda — PASIFIC supervisors from Institute of Physics PAS",
+   "url": "https://pasific.pan.pl/supervisors-from-institute-of-physics/"
+  },
+  {
+   "id": "S263",
+   "title": "Anubhav Kumar Srivastava — ICFO thesis defense event, 29 June 2026",
+   "url": "https://www.icfo.eu/event/4304/anubhav-kumar-srivastava/"
+  },
+  {
+   "id": "S264",
+   "title": "Anubhav Kumar Srivastava — ICFO news: Congratulations to new ICFO PhD graduate",
+   "url": "https://www.icfo.eu/news/2685/congratulations-to-new-icfo-phd-graduate/"
+  },
+  {
+   "id": "S284",
+   "title": "Mariusz Gajda — Ludzie Nauki (ludzie.nauka.gov.pl, OPI national registry), doctoral-thesis record of Mariusz Gajda (record read through the registry's public interface)",
+   "url": "https://ludzie.nauka.gov.pl/ln/profiles/VzrVLjOfNiR/research-work/c497d00c-4af0-4cd2-aab1-41429cbd8891"
+  },
+  {
+   "id": "S285",
+   "title": "Emilia Witkowska — IF PAN, Doctoral dissertations 2007: mgr Emilia Witkowska (defence notice)",
+   "url": "https://www.ifpan.edu.pl/en/activities/doctoral-dissertations/2007/emilia-witkowska.html"
+  },
+  {
+   "id": "S286",
+   "title": "Piotr Sierant — Jagiellonian University Repository (RUJ), thesis record",
+   "url": "https://ruj.uj.edu.pl/entities/publication/773d6dc0-394a-4a2d-b643-f735db51146f"
+  },
+  {
+   "id": "S292",
+   "title": "Tomasz Sowiński — Institute of Physics PAS, news on his professorship: MSc thesis (2005) and PhD thesis (2008) under Iwo Białynicki-Birula at CFT PAN",
+   "url": "https://www.ifpan.edu.pl/en/current/news/new-professor-nomination-at-the-institute-for-tomasz-sowinski.html"
   }
  ],
  "awards": [

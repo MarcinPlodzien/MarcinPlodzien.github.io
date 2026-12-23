@@ -68,3 +68,21 @@ R066,burnett,holland,phd,D.Phil. 1994,confirmed,S161
 R067,plebanski,bialynicki,master,MSc supervision 1956,confirmed,S178;S177;S092;S179
 R068,walls,holland,master,"research supervision for M.Sc., 1990",corroborated,S164
 R069,christiansen,bohr,master,"master's thesis supervision, 1909",corroborated,S183;S182;S189
+R071,bialynicki,co_t_sowinski,phd,PhD 2008,confirmed,S235;S292
+R072,co_e_witkowska,co_t_yanes,phd,PhD 2025,confirmed,S236
+R073,zyczkowski,co_g_mieldzioc,phd,PhD 2021,confirmed,S237;S238;S239
+R074,sacha,co_a_kosior,phd,PhD 2016,confirmed,S240;S241
+R075,zakrzewski,co_j_major,phd,PhD 2017,confirmed,S242;S243
+R079,lewenstein,co_a_srivastava,phd,"PhD 2026, co-supervisor",confirmed,S263;S264
+R080,plodzien,co_a_srivastava,phd,"PhD 2026, co-supervisor",confirmed,S263;S264
+R084,plodzien,dutkiewicz,master,MSc 2025,user,S064
+R085,plodzien,narvaez,master,MSc 2024,user,S064
+R086,plodzien,pascual,master,MSc 2023,user,S064
+R087,plodzien,liu,master,MSc 2023,user,S064
+R088,plodzien,gupta,master,MSc 2022,user,S064
+R089,rzazewski,trippenbach,phd,PhD,confirmed,S235
+R090,trippenbach,co_j_chwedenczuk,phd,PhD 2007,corroborated,S231;S232
+R091,zakrzewski,co_p_sierant,phd,PhD 2019,confirmed,S286
+R101,mostowski,co_m_gajda,phd,PhD 1986,confirmed,S284
+R102,co_m_gajda,co_e_witkowska,phd,PhD 2007,confirmed,S285
+R107,co_j_chwedenczuk,co_p_wysocki,master,MSc,user,S065

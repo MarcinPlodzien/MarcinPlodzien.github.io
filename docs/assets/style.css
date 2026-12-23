@@ -231,6 +231,14 @@ figure.gen figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem
 .gen-legend span { display: inline-flex; align-items: center; gap: 7px; }
 .gen-legend .gen-note { color: var(--muted); }
 .gen-nobel { background: #fff1bb; color: #785400; border-radius: 4px; padding: 1px 6px; font-size: .8rem; }
+.gen-co { background: #fde3cc; color: #8a3d00; border-radius: 4px; padding: 1px 6px; font-size: .8rem; }
+.gen-legend label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; }
+.gen-legend input:disabled + * , .gen-legend input:disabled ~ * { opacity: .45; }
+.gen-path { min-height: 1.6em; padding: 4px 12px; font-size: .85rem; border-bottom: 1px solid var(--line); }
+.gen-canvas g.node { cursor: pointer; }
+.gen-canvas g.off { display: none; }
+.gen-canvas svg.tracing g.node, .gen-canvas svg.tracing g.edge { opacity: .16; }
+.gen-canvas svg.tracing g.hl { opacity: 1; }
 .gen-quote { margin: 1.2rem 0 1rem; padding: .2rem 0 .2rem 1.1rem; border-left: 3px solid var(--accent); }
 .gen-quote p { margin: 0; font-size: 1.15rem; font-style: italic; }
 .gen-quote footer { color: var(--muted); font-size: .9rem; margin-top: .3rem; }

@@ -80,3 +80,20 @@ plebanski,phd,Doctorate,1954,University of Warsaw,O funkcji stanu w kwantowej te
 bohr,master,Magister / magisterkonferens in physics,1909,University of Copenhagen,En Fremstilling af Elektrontheoriens Anvendelse til Forklaring af Metallernes fysiske Egenskaber,da,Christian Christiansen,confirmed,S181;S127;S182;S183;S184
 rutherford,master,M.A. with distinction in mathematics and experimental sciences,1893,"University of New Zealand, studied at Canterbury College",,,,confirmed,S185;S186
 sommerfeld,historical,Staatliche Prüfung für das Lehramt — state teaching examination,1892,University of Königsberg,,,,confirmed,S131
+co_j_chwedenczuk,phd,PhD,2007,"Uniwersytet Warszawski, Wydział Fizyki",Zderzenia dwuciałowe w zimnych gazach atomowych,,Marek Trippenbach,corroborated,S231;S232
+co_t_sowinski,phd,PhD,2008,"Centrum Fizyki Teoretycznej PAN (Center for Theoretical Physics PAS), Warsaw",,,Iwo Białynicki-Birula,confirmed,S235;S292
+co_t_yanes,phd,PhD,2025,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Practical Spin-Squeezing with Ultra-Cold Atoms in Optical Lattices,,Emilia Witkowska,confirmed,S236
+co_g_mieldzioc,phd,PhD,2021,"Center for Theoretical Physics, Polish Academy of Sciences (CFT PAN), Warsaw",Quantum mappings and designs,,Karol Życzkowski,confirmed,S237;S238;S239
+co_a_kosior,phd,PhD,2016,"Uniwersytet Jagielloński, Wydział Fizyki, Astronomii i Informatyki Stosowanej, Instytut Fizyki im. M. Smoluchowskiego",Manipulacja ultrazimną materią kwantową : od układów z polem cechowania po lokalizację fal materii (EN: Manipulations of ultracold quantum matter : from systems with gauge fields to matter wave localization),,Krzysztof Sacha,confirmed,S240;S241
+co_j_major,phd,PhD,2017,"Jagiellonian University, Faculty of Physics, Astronomy and Applied Computer Science, Kraków",Anderson localization in low dimensional optical lattices,,Jakub Zakrzewski,confirmed,S242;S243
+co_m_gajda,phd,PhD,1986,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Oddziaływanie izolowanych jonów z promieniowaniem elektromagnetycznym,,Jan Mostowski,confirmed,S284
+co_a_srivastava,phd,PhD,2026,"ICFO – The Institute of Photonic Sciences, Barcelona",Quantum simulations of spin systems for optimal quantum metrology,,"Maciej Lewenstein, Marcin Płodzień",confirmed,S263;S264
+dutkiewicz,master,MSc,2025,ICFO and University of Warsaw,Superfluid-Mott insulator transition in the Bose-Hubbard model on fractal lattices,English,Marcin Płodzień,user,S064
+narvaez,master,MSc,2024,ICFO and Karlsruhe Institute of Technology,Quantum State Preparation and Unitary Matrix Synthesis Using Deep Reinforcement Learning,English,Marcin Płodzień,user,S064
+pascual,master,MSc,2023,ICFO and UPC Universitat Politècnica de Catalunya,Variational Quantum states for Eigenstate Thermalization Hypothesis violation in NISQ-era,English,Marcin Płodzień,user,S064
+liu,master,MSc,2023,ICFO and Karlsruhe Institute of Technology,Variational Quantum Simulations of quantum many-body systems: Quantum algorithms and Hamiltonian learning for quantum many-body scars,English,Marcin Płodzień,user,S064
+gupta,master,MSc,2022,ICFO and University of Barcelona,Probing the phases of Extended Bose-Hubbard model with fermionic impurities,English,Marcin Płodzień,user,S064
+trippenbach,phd,PhD,,"Center for Theoretical Physics, Polish Academy of Sciences (CFT PAN), Warsaw",,,Kazimierz Rzążewski,confirmed,S235
+co_p_sierant,phd,PhD,2019,"Jagiellonian University, Faculty of Physics, Astronomy and Applied Computer Science, Kraków",Many-body localization of cold atoms,,Jakub Zakrzewski,confirmed,S286
+co_e_witkowska,phd,PhD,2007,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Metoda pól klasycznych w opisie gazu bozonowego w równowadze termodynamicznej,,Mariusz Gajda,confirmed,S285
+co_p_wysocki,master,MSc,,"University of Warsaw, Faculty of Physics",,,Jan Chwedeńczuk,user,S065

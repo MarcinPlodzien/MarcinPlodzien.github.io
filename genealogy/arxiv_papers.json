@@ -1,0 +1,835 @@
+[
+ {
+  "id": "2612.15123",
+  "year": "2026",
+  "title": "Ubiquitous many-body Bell correlations in a simple Ising model",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2612.10127",
+  "year": "2026",
+  "title": "Ellipsoids in above-threshold ionization: efficient encoding of macroscopic coherent state superpositions",
+  "authors": [
+   "J. Rivera-Dean",
+   "P. Stammer",
+   "M. Płodzień",
+   "C. Figueira de Morisson Faria",
+   "M. Khokhlova",
+   "E. Pisanty",
+   "M. Lewenstein",
+   "F. Centrone"
+  ]
+ },
+ {
+  "id": "2611.37787",
+  "year": "2026",
+  "title": "Analog preparation of absolutely maximally entangled states",
+  "authors": [
+   "Marcin Płodzień",
+   "Grzegorz Rajchel-MieldzioĆ",
+   "Karol Życzkowski"
+  ]
+ },
+ {
+  "id": "2611.14006",
+  "year": "2026",
+  "title": "Normalizing Flows for Classical Simulation of Quantum Circuits in Phase Space",
+  "authors": [
+   "Edward Jiang",
+   "Timothy Heightman",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2610.37116",
+  "year": "2026",
+  "title": "Generative quantum extreme learning machines",
+  "authors": [
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2609.32025",
+  "year": "2026",
+  "title": "Nonstabilizerness of the entangling layer in quantum circuit Born machines",
+  "authors": [
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2608.28440",
+  "year": "2026",
+  "title": "From quantum reservoirs to quantum extreme learning machines through a nearest-neighbor spin chain with tunable quantum memory",
+  "authors": [
+   "Carlos Ramon-Escandell",
+   "Arnau Riera",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2608.28719",
+  "year": "2026",
+  "title": "Emergent hydrodynamic response and dynamical backreaction: Magnon bound-state propagation in a Bose-Hubbard fluid",
+  "authors": [
+   "Andrés N. Cáliz",
+   "Arnau Riera",
+   "Enrique Rico",
+   "João Barata",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2608.17980",
+  "year": "2026",
+  "title": "Dressed magnon dynamics in a Bose-Hubbard bath: retardation, pairing, entanglement and two-magnon scattering",
+  "authors": [
+   "Andrés N. Cáliz",
+   "Arnau Riera",
+   "Enrique Rico",
+   "João Barata",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2607.21501",
+  "year": "2026",
+  "title": "Flow of local sensitivity in a spin chain coupled to a bosonic bath",
+  "authors": [
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2605.06577",
+  "year": "2026",
+  "title": "Entanglement generation in a two-body Schrödinger--Newton model",
+  "authors": [
+   "Marcin Płodzień",
+   "Julia Osęka-Lenart",
+   "Maciej Lewenstein",
+   "Michał Eckstein"
+  ]
+ },
+ {
+  "id": "2605.02774",
+  "year": "2026",
+  "title": "Operator spreading and recoverability of local quantum Fisher information in a $U(1)$-broken spin chain",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2605.00770",
+  "year": "2026",
+  "title": "Topological protection of local quantum Fisher information",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2603.17071",
+  "year": "2026",
+  "title": "Scalable quantum resources with short-range interacting spin-1/2 chains",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2603.07778",
+  "year": "2026",
+  "title": "Lindbladian Learning with Neural Differential Equations",
+  "authors": [
+   "Timothy Heightman",
+   "Roman Aseguinolaza Gallo",
+   "Edward Jiang",
+   "JRM Saavedra",
+   "Antonio Acín",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2602.19792",
+  "year": "2026",
+  "title": "Unlocking photodetection for quantum sensing with Bayesian likelihood-free methods and deep learning",
+  "authors": [
+   "Mateusz Molenda",
+   "Lewis A. Clark",
+   "Marcin Płodzień",
+   "Jan Kolodynski"
+  ]
+ },
+ {
+  "id": "2602.17281",
+  "year": "2026",
+  "title": "Quantum Scrambling Born Machine",
+  "authors": [
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2602.09086",
+  "year": "2026",
+  "title": "Volume-law protection of metrological advantage",
+  "authors": [
+   "Piotr Wysocki",
+   "Jan Chwedeńczuk",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2512.19260",
+  "year": "2025",
+  "title": "Quantifying superluminal signalling in Schrödinger-Newton model",
+  "authors": [
+   "Julia Osęka-Lenart",
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Michał Eckstein"
+  ]
+ },
+ {
+  "id": "2512.13121",
+  "year": "2025",
+  "title": "Neural quantum states for entanglement depth certification from randomized Pauli measurements",
+  "authors": [
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2511.14397",
+  "year": "2025",
+  "title": "Lecture Notes on Information Scrambling, Quantum Chaos, and Haar-Random States",
+  "authors": [
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2511.01962",
+  "year": "2025",
+  "title": "Generation and read-out of many-body Bell correlations with a probe qubit",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2510.01380",
+  "year": "2025",
+  "title": "Non-stabilizerness in quantum-enhanced metrological protocols",
+  "authors": [
+   "Tanausú Hernández-Yanes",
+   "Piotr Sierant",
+   "Jakub Zakrzewski",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2508.10666",
+  "year": "2025",
+  "title": "Deep Learning in Classical and Quantum Physics",
+  "authors": [
+   "Timothy Heightman",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2507.12117",
+  "year": "2025",
+  "title": "Quantum Machine Learning in Multi-Qubit Phase-Space Part I: Foundations",
+  "authors": [
+   "Timothy Heightman",
+   "Edward Jiang",
+   "Ruth Mora-Soto",
+   "Maciej Lewenstein",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2507.03134",
+  "year": "2025",
+  "title": "Quantics Tensor Train for solving Gross-Pitaevskii equation",
+  "authors": [
+   "Aleix Bou-Comas",
+   "Marcin Płodzień",
+   "Luca Tagliacozzo",
+   "Juan José García-Ripoll"
+  ]
+ },
+ {
+  "id": "2505.16885",
+  "year": "2025",
+  "title": "Bose-Einstein condensation in exotic lattice geometries",
+  "authors": [
+   "Kamil Dutkiewicz",
+   "Marcin Płodzień",
+   "Abel Rojo-Francàs",
+   "Bruno Juliá-Díaz",
+   "Maciej Lewenstein",
+   "Tobias Grass"
+  ]
+ },
+ {
+  "id": "2505.11159",
+  "year": "2025",
+  "title": "Sonification of entanglement dynamics in many-qubit systems",
+  "authors": [
+   "Juliette Tudoce",
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Reiko Yamada"
+  ]
+ },
+ {
+  "id": "2504.16994",
+  "year": "2025",
+  "title": "Transfer of quantum-enhanced information through a many-body system",
+  "authors": [
+   "Piotr Wysocki",
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2504.05394",
+  "year": "2025",
+  "title": "Quantum Circuits for High-Dimensional Absolutely Maximally Entangled States",
+  "authors": [
+   "Berta Casas",
+   "Grzegorz Rajchel-Mieldzioć",
+   "Suhail Ahmad Rather",
+   "Marcin Płodzień",
+   "Wojciech Bruzda",
+   "Alba Cervera-Lierta",
+   "Karol Życzkowski"
+  ]
+ },
+ {
+  "id": "2501.00604",
+  "year": "2024",
+  "title": "String breaking dynamics in Ising chain with local vibrations",
+  "authors": [
+   "Arindam Mallick",
+   "Maciej Lewenstein",
+   "Jakub Zakrzewski",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2411.03979",
+  "year": "2024",
+  "title": "Harnessing quantum back-action for time-series processing",
+  "authors": [
+   "Giacomo Franceschetto",
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Antonio Acín",
+   "Pere Mujal"
+  ]
+ },
+ {
+  "id": "2411.03420",
+  "year": "2024",
+  "title": "Boosting thermalization of classical and quantum many-body systems",
+  "authors": [
+   "Jin-Fu Chen",
+   "Kshiti Sneh Rai",
+   "Patrick Emonts",
+   "Donato Farina",
+   "Marcin Płodzień",
+   "Przemyslaw Grzybowski",
+   "Maciej Lewenstein",
+   "Jordi Tura"
+  ]
+ },
+ {
+  "id": "2410.22003",
+  "year": "2024",
+  "title": "Harnessing spin-qubit decoherence to probe strongly-interacting quantum systems",
+  "authors": [
+   "Marcin Płodzień",
+   "Sambunath Das",
+   "Maciej Lewenstein",
+   "Christina Psaroudaki",
+   "Katarzyna Roszak"
+  ]
+ },
+ {
+  "id": "2410.12487",
+  "year": "2024",
+  "title": "Many-body quantum resources of graph states",
+  "authors": [
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2406.10662",
+  "year": "2024",
+  "title": "Entanglement classification and \\emph{non-k}-separability certification via Greenberger-Horne-Zeilinger-class fidelity",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk",
+   "Maciej Lewenstein",
+   "Grzegorz Rajchel-Mieldzioć"
+  ]
+ },
+ {
+  "id": "2406.10012",
+  "year": "2024",
+  "title": "Characterizing out-of-distribution generalization of neural networks: application to the disordered Su-Schrieffer-Heeger model",
+  "authors": [
+   "Kacper Cybiński",
+   "Marcin Płodzień",
+   "Michał Tomza",
+   "Maciej Lewenstein",
+   "Alexandre Dauphin",
+   "Anna Dawid"
+  ]
+ },
+ {
+  "id": "2405.16974",
+  "year": "2024",
+  "title": "Inherent quantum resources in stationary spin chains",
+  "authors": [
+   "Marcin Płodzień",
+   "Jan Chwedeńczuk",
+   "Maciej Lewenstein"
+  ]
+ },
+ {
+  "id": "2405.03338",
+  "year": "2024",
+  "title": "Quantum Algorithms for Inverse Participation Ratio Estimation in multi-qubit and multi-qudit systems",
+  "authors": [
+   "Yingjian Liu",
+   "Piotr Sierant",
+   "Paolo Stornati",
+   "Maciej Lewenstein",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2404.14411",
+  "year": "2024",
+  "title": "High Harmonic Tracking of Ultrafast Electron Dynamics across the Mott to Charge Density Wave Phase Transition",
+  "authors": [
+   "Marlena Dziurawiec",
+   "Jessica O. de Almeida",
+   "Mohit Lal Bera",
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Tobias Grass",
+   "Ravindra W. Chhajlany",
+   "Maciej M. Maśka",
+   "Utso Bhattacharya"
+  ]
+ },
+ {
+  "id": "2311.14524",
+  "year": "2023",
+  "title": "Topological quantum thermometry",
+  "authors": [
+   "Anubhav Kumar Srivastava",
+   "Utso Bhattacharya",
+   "Maciej Lewenstein",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2310.19549",
+  "year": "2023",
+  "title": "Synthetic dimensions for topological and quantum phases: Perspective",
+  "authors": [
+   "Javier Argüello-Luengo",
+   "Utso Bhattacharya",
+   "Alessio Celi",
+   "Ravindra W. Chhajlany",
+   "Tobias Grass",
+   "Marcin Płodzień",
+   "Debraj Rakshit",
+   "Tymoteusz Salamon",
+   "Paolo Stornati",
+   "Leticia Tarruell",
+   "Maciej Lewenstein"
+  ]
+ },
+ {
+  "id": "2310.02757",
+  "year": "2023",
+  "title": "Unraveling Multifractality and Mobility Edges in Quasiperiodic Aubry-André-Harper Chains through High-Harmonic Generation",
+  "authors": [
+   "Marlena Dziurawiec",
+   "Jessica O. de Almeida",
+   "Mohit Lal Bera",
+   "Marcin Płodzień",
+   "Maciej M. Maśka",
+   "Maciej Lewenstein",
+   "Tobias Grass",
+   "Utso Bhattacharya"
+  ]
+ },
+ {
+  "id": "2309.10616",
+  "year": "2023",
+  "title": "Enhancing quantum state tomography via resource-efficient attention-based neural networks",
+  "authors": [
+   "Adriano Macarone Palmieri",
+   "Guillem Müller-Rigat",
+   "Anubhav Kumar Srivastava",
+   "Maciej Lewenstein",
+   "Grzegorz Rajchel-Mieldzioć",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2307.04471",
+  "year": "2023",
+  "title": "Phonon-assisted coherent transport of excitations in Rydberg-dressed atom arrays",
+  "authors": [
+   "Arkadiusz Kosior",
+   "Servaas Kokkelmans",
+   "Maciej Lewenstein",
+   "Jakub Zakrzewski",
+   "Marcin Płodzień"
+  ]
+ },
+ {
+  "id": "2306.06173",
+  "year": "2023",
+  "title": "Generation of scalable many-body Bell correlations in spin chains with short-range two-body interactions",
+  "authors": [
+   "Marcin Płodzień",
+   "Tomasz Wasak",
+   "Emilia Witkowska",
+   "Maciej Lewenstein",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2305.02025",
+  "year": "2023",
+  "title": "Topological phase detection through high-harmonic spectroscopy in extended Su-Schrieffer-Heeger chains",
+  "authors": [
+   "Mohit Lal Bera",
+   "Jessica O. de Almeida",
+   "Marlena Dziurawiec",
+   "Marcin Płodzień",
+   "Maciej M. Maśka",
+   "Maciej Lewenstein",
+   "Tobias Grass",
+   "Utso Bhattacharya"
+  ]
+ },
+ {
+  "id": "2302.09829",
+  "year": "2023",
+  "title": "Spin squeezing in open Heisenberg spin chains",
+  "authors": [
+   "Tanausú Hernández Yanes",
+   "Giedrius Žlabys",
+   "Marcin Płodzień",
+   "Domantas Burba",
+   "Mažena Mackoit Sinkevičienė",
+   "Emilia Witkowska",
+   "Gediminas Juzeliūnas"
+  ]
+ },
+ {
+  "id": "2210.10553",
+  "year": "2022",
+  "title": "Qubit-environment entanglement outside of pure decoherence: hyperfine interaction",
+  "authors": [
+   "Tymoteusz Salamon",
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Katarzyna Roszak"
+  ]
+ },
+ {
+  "id": "2210.02985",
+  "year": "2022",
+  "title": "Non-Hermitian topological quantum states in a reservoir-engineered transmon chain",
+  "authors": [
+   "Wojciech Brzezicki",
+   "Matti Silveri",
+   "Marcin Płodzień",
+   "Francesco Massel",
+   "Timo Hyart"
+  ]
+ },
+ {
+  "id": "2208.04019",
+  "year": "2022",
+  "title": "Accelerating many-body entanglement generation by dipolar interactions in the Bose-Hubbard model",
+  "authors": [
+   "Marlena Dziurawiec",
+   "Tanausú Hernández Yanes",
+   "Marcin Płodzień",
+   "Mariusz Gajda",
+   "Maciej Lewenstein",
+   "Emilia Witkowska"
+  ]
+ },
+ {
+  "id": "2206.10542",
+  "year": "2022",
+  "title": "One-axis twisting as a method of generating many-body Bell correlations",
+  "authors": [
+   "Marcin Płodzień",
+   "Maciej Lewenstein",
+   "Emilia Witkowska",
+   "Jan Chwedeńczuk"
+  ]
+ },
+ {
+  "id": "2204.06065",
+  "year": "2022",
+  "title": "One- and two-axis squeezing via laser coupling in an atomic Fermi-Hubbard model",
+  "authors": [
+   "T. Hernández Yanes",
+   "M. Płodzień",
+   "M. Mackoit Sinkevičienė",
+   "G. Žlabys",
+   "G. Juzeliūnas",
+   "E. Witkowska"
+  ]
+ },
+ {
+  "id": "2204.04198",
+  "year": "2022",
+  "title": "Modern applications of machine learning in quantum sciences",
+  "authors": [
+   "Anna Dawid",
+   "Julian Arnold",
+   "Borja Requena",
+   "Alexander Gresch",
+   "Marcin Płodzień",
+   "Kaelan Donatella",
+   "Kim A. Nicoli",
+   "Paolo Stornati",
+   "Rouven Koch",
+   "Miriam Büttner",
+   "Robert Okuła",
+   "Gorka Muñoz-Gil",
+   "Rodrigo A. Vargas-Hernández",
+   "Alba Cervera-Lierta",
+   "Juan Carrasquilla",
+   "Vedran Dunjko",
+   "Marylou Gabrié",
+   "Patrick Huembeli",
+   "Evert van Nieuwenburg",
+   "Filippo Vicentini",
+   "Lei Wang",
+   "Sebastian J. Wetzel",
+   "Giuseppe Carleo",
+   "Eliška Greplová",
+   "Roman Krems",
+   "Florian Marquardt",
+   "Michał Tomza",
+   "Maciej Lewenstein",
+   "Alexandre Dauphin"
+  ]
+ },
+ {
+  "id": "2112.06777",
+  "year": "2021",
+  "title": "Identifying Chern numbers of superconductors from local measurements",
+  "authors": [
+   "Paul Baireuther",
+   "Marcin Płodzień",
+   "Teemu Ojanen",
+   "Jakub Tworzydło",
+   "Timo Hyart"
+  ]
+ },
+ {
+  "id": "2104.06895",
+  "year": "2021",
+  "title": "Manifestation of relative phase in dynamics of two interacting Bose-Bose droplets",
+  "authors": [
+   "Maciej Pylak",
+   "Filip Gampel",
+   "Marcin Płodzień",
+   "Mariusz Gajda"
+  ]
+ },
+ {
+  "id": "2012.15804",
+  "year": "2020",
+  "title": "Berry-phase induced entanglement of hole-spin qubits in a microwave cavity",
+  "authors": [
+   "Marcin M. Wysokiński",
+   "Marcin Płodzień",
+   "Mircea Trif"
+  ]
+ },
+ {
+  "id": "2005.02676",
+  "year": "2020",
+  "title": "Producing and storing spin-squeezed states and Greenberger-Horne-Zeilinger states in a one-dimensional optical lattice",
+  "authors": [
+   "M. Płodzień",
+   "M. Kościelski",
+   "E. Witkowska",
+   "A. Sinatra"
+  ]
+ },
+ {
+  "id": "1904.05714",
+  "year": "2019",
+  "title": "Rabi-resonant behavior of periodically-driven correlated fermion systems",
+  "authors": [
+   "Marcin Płodzień",
+   "Marcin M. Wysokiński"
+  ]
+ },
+ {
+  "id": "1804.06342",
+  "year": "2018",
+  "title": "Variational approach for interacting ultra-cold atoms in arbitrary one-dimensional confinement",
+  "authors": [
+   "Przemysław Kościk",
+   "Marcin Płodzień",
+   "Tomasz Sowiński"
+  ]
+ },
+ {
+  "id": "1804.04506",
+  "year": "2018",
+  "title": "Few-fermion thermometry",
+  "authors": [
+   "Marcin Płodzień",
+   "Rafał Demkowicz-Dobrzański",
+   "Tomasz Sowiński"
+  ]
+ },
+ {
+  "id": "1803.08387",
+  "year": "2018",
+  "title": "Numerically exact approach to few-body problems far from a perturbative regime",
+  "authors": [
+   "Marcin Płodzień",
+   "Dariusz Wiater",
+   "Andrzej Chrostowski",
+   "Tomasz Sowiński"
+  ]
+ },
+ {
+  "id": "1707.04120",
+  "year": "2017",
+  "title": "Simulating polaron biophysics with Rydberg atoms",
+  "authors": [
+   "Marcin Płodzień",
+   "Tomasz Sowiński",
+   "Servaas Kokkelmans"
+  ]
+ },
+ {
+  "id": "1706.07497",
+  "year": "2017",
+  "title": "Synthetic Random Flux Model in a periodically-driven optical lattice",
+  "authors": [
+   "Jan Major",
+   "Marcin Płodzień",
+   "Omjyoti Dutta",
+   "Jakub Zakrzewski"
+  ]
+ },
+ {
+  "id": "1605.04440",
+  "year": "2016",
+  "title": "Rydberg dressing of a one-dimensional Bose-Einstein condensate",
+  "authors": [
+   "Marcin Płodzień",
+   "Graham Lochead",
+   "Julius de Hond",
+   "N. J. van Druten",
+   "Servaas Kokkelmans"
+  ]
+ },
+ {
+  "id": "1507.05502",
+  "year": "2015",
+  "title": "Role of correlations and off-diagonal terms in binary disordered one dimensional systems",
+  "authors": [
+   "Arkadiusz Kosior",
+   "Jan Major",
+   "Marcin Płodzień",
+   "Jakub Zakrzewski"
+  ]
+ },
+ {
+  "id": "1502.02453",
+  "year": "2015",
+  "title": "Controlling disorder with periodically modulated interactions",
+  "authors": [
+   "Arkadiusz Kosior",
+   "Jan Major",
+   "Marcin Płodzień",
+   "Jakub Zakrzewski"
+  ]
+ },
+ {
+  "id": "1303.4599",
+  "year": "2013",
+  "title": "Matter-Wave Interference versus Spontaneous Pattern Formation in Spinor Bose-Einstein Condensate",
+  "authors": [
+   "Marcin Witkowski",
+   "Rafal Gartman",
+   "Bartlomiej Nagorny",
+   "Marcin Piotrowski",
+   "Marcin Plodzien",
+   "Krzysztof Sacha",
+   "Jacek Szczepkowski",
+   "Jerzy Zachorowski",
+   "Michal Zawada",
+   "Wojciech Gawlik"
+  ]
+ },
+ {
+  "id": "1207.2001",
+  "year": "2012",
+  "title": "Many-body Anderson localization in one dimensional systems",
+  "authors": [
+   "Dominique Delande",
+   "Krzysztof Sacha",
+   "Marcin Plodzien",
+   "Sanat K. Avazbaev",
+   "Jakub Zakrzewski"
+  ]
+ },
+ {
+  "id": "1205.3430",
+  "year": "2012",
+  "title": "Breakdown of Anderson localization of interacting quantum bright solitons in a disorder potential",
+  "authors": [
+   "Marcin Płodzień",
+   "Krzysztof Sacha"
+  ]
+ },
+ {
+  "id": "1111.5248",
+  "year": "2011",
+  "title": "Dark soliton in a disorder potential",
+  "authors": [
+   "Małgorzata Mochol",
+   "Marcin Płodzień",
+   "Krzysztof Sacha"
+  ]
+ },
+ {
+  "id": "1103.3424",
+  "year": "2011",
+  "title": "Matter-wave analog of an optical random laser",
+  "authors": [
+   "Marcin Plodzien",
+   "Krzysztof Sacha"
+  ]
+ }
+]

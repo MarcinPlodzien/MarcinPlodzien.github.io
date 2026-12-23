@@ -9,6 +9,7 @@ Text lives in site_content.py, the look in assets/style.css. Publications are re
 LaTeX list used for the CV; abstracts and BibTeX are fetched once (doi.org, Crossref, arXiv)
 and cached in data/pubmeta.json, which you can also edit by hand.
 """
+import csv
 import html
 import importlib.util
 import json
@@ -471,23 +472,60 @@ def build_code():
 GEN = HERE / "genealogy"   # genealogy.json and the figures drawn from it by genealogy/render.py
 
 GEN_JS = """(()=>{
-const c=document.getElementById('gen-canvas'),sel=document.getElementById('gen-view');let svg,init,box,drag=null;
+const ME='plodzien',KINDS=['phd','master','postdoc','mentor'],COST={phd:1,master:1.2,postdoc:2.5,mentor:3};
+const c=document.getElementById('gen-canvas'),sel=document.getElementById('gen-view'),says=document.getElementById('gen-path');
+const boxes=[...document.querySelectorAll('.gen-legend input')];
+let svg,init,box,drag=null,moved=0,nodes,edges;
 const set=()=>svg.setAttribute('viewBox',box.join(' '));
+const isCo=id=>{const n=nodes.get(id);return !!n&&(n.classList.contains('co')||n.classList.contains('via'))};
+const off=k=>boxes.some(b=>b.dataset.k===k&&!b.checked&&!b.disabled);
 function load(){c.replaceChildren(document.getElementById(sel.value).content.cloneNode(true));svg=c.querySelector('svg');
 init=svg.getAttribute('viewBox').split(/[ ,]+/).map(Number);svg.removeAttribute('width');svg.removeAttribute('height');
-const r=c.getBoundingClientRect(),w=r.width;box=[init[0]+(init[2]-w)/2,init[1],w,w*r.height/r.width];set()}
+nodes=new Map();svg.querySelectorAll('g.node').forEach(g=>nodes.set(g.dataset.id,g));
+const r=c.getBoundingClientRect(),w=Math.min(r.width,init[2]),h=w*r.height/r.width,me=nodes.get(ME).getBBox(),
+tr=(svg.querySelector('g.graph').getAttribute('transform').match(/translate\\(([-\\d.]+)[ ,]+([-\\d.]+)\\)/)||[0,0,0]).map(Number);
+box=[me.x+me.width/2+tr[1]-w/2,Math.max(init[1],me.y+me.height/2+tr[2]-h*.4),w,h];set();
+edges=[...svg.querySelectorAll('g.edge')].map(g=>({g,a:g.dataset.a,b:g.dataset.b,k:KINDS.find(k=>g.classList.contains(k))}));
+boxes.forEach(b=>{b.disabled=b.dataset.k==='co'?![...nodes.keys()].some(isCo):!edges.some(e=>e.k===b.dataset.k)});
+apply()}
+function links(){const m=new Map();const add=(x,y,e)=>{if(!m.has(x))m.set(x,[]);m.get(x).push([y,e])};
+edges.forEach(e=>{if(e.on){add(e.a,e.b,e);add(e.b,e.a,e)}});return m}
+function apply(){edges.forEach(e=>{e.on=!off(e.k)&&!(off('co')&&(isCo(e.a)||isCo(e.b)))});
+const m=links(),seen=new Set([ME]),q=[ME];while(q.length)for(const [n] of m.get(q.pop())||[])if(!seen.has(n)){seen.add(n);q.push(n)}
+nodes.forEach((g,id)=>g.classList.toggle('off',!seen.has(id)));
+edges.forEach(e=>{e.on=e.on&&seen.has(e.a)&&seen.has(e.b);e.g.classList.toggle('off',!e.on)});clear()}
+function clear(){svg.classList.remove('tracing');svg.querySelectorAll('.hl').forEach(g=>g.classList.remove('hl'));says.textContent=''}
+function trace(id){clear();if(id===ME||!nodes.has(id))return;
+const m=links(),from=new Map([[id,null]]),d=new Map([[id,0]]),done=new Set();
+for(;;){let x=null;d.forEach((v,k)=>{if(!done.has(k)&&(x===null||v<d.get(x)))x=k});if(x===null||x===ME)break;done.add(x);
+for(const [n,e] of m.get(x)||[]){const v=d.get(x)+COST[e.k];if(!d.has(n)||v<d.get(n)){d.set(n,v);from.set(n,[x,e])}}}
+if(!from.has(ME))return;const names=[];let x=ME;
+while(x!==null){nodes.get(x).classList.add('hl');names.unshift(nodes.get(x).dataset.name);
+const s=from.get(x);if(s){s[1].g.classList.add('hl');x=s[0]}else x=null}
+svg.classList.add('tracing');says.textContent=names.join(' \\u2192 ')}
 function zoom(f,x=.5,y=.5){const w=box[2]*f,h=box[3]*f;if(w<60||w>init[2]*4)return;box=[box[0]+(box[2]-w)*x,box[1]+(box[3]-h)*y,w,h];set()}
 document.getElementById('gen-in').onclick=()=>zoom(.75);document.getElementById('gen-out').onclick=()=>zoom(1.33);
-document.getElementById('gen-fit').onclick=()=>{box=init.slice();set()};sel.onchange=load;
+document.getElementById('gen-fit').onclick=()=>{box=init.slice();set()};sel.onchange=load;boxes.forEach(b=>b.onchange=apply);
 c.addEventListener('wheel',e=>{e.preventDefault();const r=c.getBoundingClientRect();zoom(e.deltaY>0?1.12:.89,(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)},{passive:false});
-c.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,b:box.slice()};c.setPointerCapture(e.pointerId);c.classList.add('drag')});
-c.addEventListener('pointermove',e=>{if(!drag)return;const r=c.getBoundingClientRect();box=[drag.b[0]-(e.clientX-drag.x)*drag.b[2]/r.width,drag.b[1]-(e.clientY-drag.y)*drag.b[3]/r.height,drag.b[2],drag.b[3]];set()});
-const end=()=>{drag=null;c.classList.remove('drag')};c.addEventListener('pointerup',end);c.addEventListener('pointercancel',end);
-load()})();"""
+c.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,b:box.slice()};moved=0;c.setPointerCapture(e.pointerId);c.classList.add('drag')});
+c.addEventListener('pointermove',e=>{if(!drag)return;moved=Math.max(moved,Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y));
+const r=c.getBoundingClientRect();box=[drag.b[0]-(e.clientX-drag.x)*drag.b[2]/r.width,drag.b[1]-(e.clientY-drag.y)*drag.b[3]/r.height,drag.b[2],drag.b[3]];set()});
+c.addEventListener('pointerup',e=>{const was=drag;drag=null;c.classList.remove('drag');if(!was||moved>4)return;
+const hit=document.elementFromPoint(e.clientX,e.clientY),g=hit&&hit.closest('g.node');g?trace(g.dataset.id):clear()});
+c.addEventListener('pointercancel',()=>{drag=null;c.classList.remove('drag')});
+window.genealogy={trace,clear};load()})();"""
 
 
-def build_genealogy():
-    g = json.loads((GEN / "genealogy.json").read_text(encoding="utf-8"))
+def genealogy_public():
+    """genealogy.json reduced to the people some figure shows (see genealogy/render.py)."""
+    spec = importlib.util.spec_from_file_location("genealogy_render", GEN / "render.py")
+    sys.path.insert(0, str(GEN))
+    render = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(render)
+    return render.public(json.loads((GEN / "genealogy.json").read_text(encoding="utf-8")))
+
+
+def build_genealogy(g):
     who = {p["id"]: p["name"] for p in g["people"]}
     src = {s["id"]: s for s in g["sources"]}
     drawn = [r for r in g["relationships"] if r["status"] not in ("uncertain", "unknown")]
@@ -512,12 +550,19 @@ def build_genealogy():
         f'<tr><td>{who[r["from"]]}</td><td>{who[r["to"]]}</td><td>{html.escape(r["label"])}</td>'
         f'<td class="refs">{refs(r["source_ids"])}</td></tr>'
         for r in drawn if r["kind"] in ("postdoc", "mentor", "praeses"))
+    with open(GEN / "coauthors.csv", encoding="utf-8", newline="") as f:
+        co_rows = "".join(
+            f'<tr><td>{html.escape(c["name"])}</td><td>{c["joint_papers"]}</td>'
+            f'<td>{c["first_year"] if c["first_year"] == c["last_year"] else c["first_year"] + "–" + c["last_year"]}</td></tr>'
+            for c in csv.DictReader(f))
+
     def svg(stem):
         t = (GEN / f"{stem}.svg").read_text(encoding="utf-8")
         return t[t.index("<svg"):]
 
     files = ["genealogy.json", "people.csv", "degrees.csv", "relationships.csv", "sources.csv",
-             "genealogy_phd.svg", "genealogy_phd.png", "genealogy_full.svg", "genealogy_full.png"]
+             "coauthors.csv", "genealogy_phd.svg", "genealogy_phd.png", "genealogy_full.svg", "genealogy_full.png",
+             "genealogy_coauthors.svg", "genealogy_coauthors.png"]
     data = " · ".join(f'<a href="genealogy/{f}">{f}</a>' for f in files)
     return f"""<h1>Academic lineage</h1>
 <blockquote class="gen-quote"><p>“If I have seen further it is by standing on the shoulders of Giants.”</p>
@@ -525,27 +570,33 @@ def build_genealogy():
 <p class="lead">Scientific discoveries grow out of the work of many generations of researchers, each trained by the one before.
 This page acknowledges the teachers and mentors behind my own research, traced back through doctoral supervision and postdoctoral mentoring.</p>
 <div class="gen-panel"><div class="gen-tools">
-<select id="gen-view" aria-label="View"><option value="gen-phd">Doctoral lineage</option><option value="gen-full">Full lineage</option></select>
+<select id="gen-view" aria-label="View"><option value="gen-phd">PhD supervision only</option><option value="gen-full">PhD, MSc and postdoctoral mentoring</option><option value="gen-co">All of these, with my students and co-authors</option></select>
 <button type="button" id="gen-in" aria-label="Zoom in">+</button><button type="button" id="gen-out" aria-label="Zoom out">−</button>
 <button type="button" id="gen-fit">Fit</button><span class="gen-hint">scroll to zoom, drag to move</span></div>
 <div class="gen-legend">
-<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#0072B2" stroke-width="2"/><path d="M36 1 L44 5 L36 9 Z" fill="#0072B2"/></svg>PhD supervision</span>
-<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#8E5EA2" stroke-width="2" stroke-dasharray="2 3"/><path d="M36 1 L44 5 L36 9 Z" fill="#8E5EA2"/></svg>MSc supervision</span>
-<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#008F6B" stroke-width="2" stroke-dasharray="7 4"/><path d="M36 1 L44 5 L36 9 Z" fill="#008F6B"/></svg>postdoctoral mentoring</span>
-<span><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#6B7280" stroke-width="1"/><path d="M36 1.5 L43 5 L36 8.5 Z" fill="#fff" stroke="#6B7280"/></svg>teacher, tutor or historical <i>praeses</i></span>
+<label><input type="checkbox" data-k="phd" checked><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#0072B2" stroke-width="2"/><path d="M36 1 L44 5 L36 9 Z" fill="#0072B2"/></svg>PhD supervision</label>
+<label><input type="checkbox" data-k="master" checked><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#8E5EA2" stroke-width="2" stroke-dasharray="2 3"/><path d="M36 1 L44 5 L36 9 Z" fill="#8E5EA2"/></svg>MSc supervision</label>
+<label><input type="checkbox" data-k="postdoc" checked><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#008F6B" stroke-width="2" stroke-dasharray="7 4"/><path d="M36 1 L44 5 L36 9 Z" fill="#008F6B"/></svg>postdoctoral mentoring</label>
+<label><input type="checkbox" data-k="mentor" checked><svg width="44" height="10"><line x1="0" y1="5" x2="36" y2="5" stroke="#6B7280" stroke-width="1"/><path d="M36 1.5 L43 5 L36 8.5 Z" fill="#fff" stroke="#6B7280"/></svg>teacher, tutor or historical <i>praeses</i></label>
+<label><input type="checkbox" data-k="co" checked><b class="gen-co">co-author</b>number of joint papers in brackets after the name</label>
 <span><b class="gen-nobel">★ Nobel Prize</b>laureate</span>
-<span class="gen-note">Arrows point from mentor to student. Line labels give years.</span></div>
+<span class="gen-note">Arrows point from mentor to student. Line labels give years. Untick a line type to hide it, with everyone it alone connects to me. Click a person to trace the line to me.</span></div>
+<div class="gen-path" id="gen-path" aria-live="polite"></div>
 <div class="gen-canvas" id="gen-canvas" tabindex="0"></div></div>
-<template id="gen-phd">{svg("genealogy_phd")}</template><template id="gen-full">{svg("genealogy_full")}</template>
+<template id="gen-phd">{svg("genealogy_phd")}</template><template id="gen-full">{svg("genealogy_full")}</template><template id="gen-co">{svg("genealogy_coauthors")}</template>
 <script>{GEN_JS}</script>
 <h2>Sources</h2>
-<p>Compiled in December 2026 from CVs, university records, biographies and the Mathematics Genealogy Project. Unconfirmed relations are not drawn.</p>
+<p>Compiled in December 2026 from CVs, university records, biographies and the Mathematics Genealogy Project. Unconfirmed relations are not drawn.
+The third view adds the students I supervised and those of my co-authors (at least two joint papers, counted from my publication list and arXiv) whose own supervisors belong to this tree.</p>
 <details><summary>Degrees and theses</summary><div class="gen-table"><table>
 <thead><tr><th>Person</th><th>Degree</th><th>Year</th><th>Institution</th><th>Thesis</th><th>Advisor</th><th>Sources</th></tr></thead>
 <tbody>{deg_rows}</tbody></table></div></details>
 <details><summary>Postdoctoral mentoring and other teachers</summary><div class="gen-table"><table>
 <thead><tr><th>Mentor</th><th>Student</th><th>Relation</th><th>Sources</th></tr></thead>
 <tbody>{rel_rows}</tbody></table></div></details>
+<details><summary>Co-authors</summary><div class="gen-table"><table>
+<thead><tr><th>Co-author</th><th>Joint papers</th><th>Years</th></tr></thead>
+<tbody>{co_rows}</tbody></table></div></details>
 <p class="gen-data">Data and figures: {data}</p>"""
 
 
@@ -556,18 +607,20 @@ def main():
     if not offline:
         meta = update_meta(pubs, refresh)
     fill_article_numbers(pubs, meta)
+    gen = genealogy_public()
     pages = {
         "index.html": ("about", build_index(pubs, meta), True),
         "research.html": ("research", build_research(), False),
         "publications.html": ("publications", build_publications(), False),
         "teaching.html": ("teaching", build_teaching(), False),
         "code.html": ("code", build_code(), False),
-        "genealogy.html": ("academic lineage", build_genealogy(), False),
+        "genealogy.html": ("academic lineage", build_genealogy(gen), False),
     }
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(HERE / "assets", OUT / "assets")
-    shutil.copytree(GEN, OUT / "genealogy", ignore=shutil.ignore_patterns("*.py", "__pycache__"))
+    shutil.copytree(GEN, OUT / "genealogy", ignore=shutil.ignore_patterns("*.py", "__pycache__", "arxiv_papers.json"))
+    (OUT / "genealogy" / "genealogy.json").write_text(json.dumps(gen, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     cv = C.GROUP_DIR / G.CV_PDF
     if cv.exists():
         (OUT / C.CV_PDF).parent.mkdir(parents=True, exist_ok=True)
