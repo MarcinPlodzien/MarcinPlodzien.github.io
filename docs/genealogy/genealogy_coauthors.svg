@@ -12,113 +12,113 @@
 <!-- sacha&#45;&gt;plodzien -->
 <g id="edge42" class="edge master" data-a="sacha" data-b="plodzien">
 <title>sacha&#45;&gt;plodzien</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1906.5,-2840.8C1906.5,-2840.8 1906.5,-2909.9 1906.5,-2909.9"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1903.7,-2909.9 1906.5,-2917.9 1909.3,-2909.9 1903.7,-2909.9"/>
-<text text-anchor="start" x="1881.5" y="-2867.35" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2010</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1967.5,-2840.8C1967.5,-2840.8 1967.5,-2909.9 1967.5,-2909.9"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1964.7,-2909.9 1967.5,-2917.9 1970.3,-2909.9 1964.7,-2909.9"/>
+<text text-anchor="start" x="1942.5" y="-2867.35" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2010</text>
 </g>
 <!-- sacha&#45;&gt;plodzien -->
 <g id="edge43" class="edge phd" data-a="sacha" data-b="plodzien">
 <title>sacha&#45;&gt;plodzien</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1975.5,-2840.8C1975.5,-2840.8 1975.5,-2909.9 1975.5,-2909.9"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1972.7,-2909.9 1975.5,-2917.9 1978.3,-2909.9 1972.7,-2909.9"/>
-<text text-anchor="start" x="1950.5" y="-2867.35" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2014</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2036.5,-2840.8C2036.5,-2840.8 2036.5,-2909.9 2036.5,-2909.9"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2033.7,-2909.9 2036.5,-2917.9 2039.3,-2909.9 2033.7,-2909.9"/>
+<text text-anchor="start" x="2011.5" y="-2867.35" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2014</text>
 </g>
 <!-- sacha&#45;&gt;co_a_kosior -->
 <g id="edge69" class="edge phd" data-a="sacha" data-b="co_a_kosior">
 <title>sacha&#45;&gt;co_a_kosior</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1742.28,-2831C1670.64,-2831 1600.5,-2831 1600.5,-2831 1600.5,-2831 1600.5,-2923.88 1600.5,-2923.88"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1597.7,-2923.88 1600.5,-2931.88 1603.3,-2923.88 1597.7,-2923.88"/>
-<text text-anchor="start" x="1599.95" y="-2823" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2016</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1803.28,-2831C1731.64,-2831 1661.5,-2831 1661.5,-2831 1661.5,-2831 1661.5,-2923.88 1661.5,-2923.88"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1658.7,-2923.88 1661.5,-2931.88 1664.3,-2923.88 1658.7,-2923.88"/>
+<text text-anchor="start" x="1660.95" y="-2823" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2016</text>
 </g>
 <!-- zakrzewski&#45;&gt;sacha -->
 <g id="edge5" class="edge phd" data-a="zakrzewski" data-b="sacha">
 <title>zakrzewski&#45;&gt;sacha</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1766.67,-2598.03C1766.67,-2598.03 1766.67,-2673.35 1766.67,-2673.35"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1763.87,-2673.35 1766.67,-2681.35 1769.47,-2673.35 1763.87,-2673.35"/>
-<text text-anchor="start" x="1741.67" y="-2627.69" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1998</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1827.67,-2598.03C1827.67,-2598.03 1827.67,-2673.35 1827.67,-2673.35"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1824.87,-2673.35 1827.67,-2681.35 1830.47,-2673.35 1824.87,-2673.35"/>
+<text text-anchor="start" x="1802.67" y="-2627.69" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1998</text>
 </g>
 <!-- zakrzewski&#45;&gt;sacha -->
 <g id="edge49" class="edge master" data-a="zakrzewski" data-b="sacha">
 <title>zakrzewski&#45;&gt;sacha</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1790.83,-2598.03C1790.83,-2598.03 1790.83,-2673.35 1790.83,-2673.35"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1788.03,-2673.35 1790.83,-2681.35 1793.63,-2673.35 1788.03,-2673.35"/>
-<text text-anchor="start" x="1765.83" y="-2638.69" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">1995</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1851.83,-2598.03C1851.83,-2598.03 1851.83,-2673.35 1851.83,-2673.35"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1849.03,-2673.35 1851.83,-2681.35 1854.63,-2673.35 1849.03,-2673.35"/>
+<text text-anchor="start" x="1826.83" y="-2638.69" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">1995</text>
 </g>
 <!-- zakrzewski&#45;&gt;co_p_sierant -->
 <g id="edge79" class="edge phd" data-a="zakrzewski" data-b="co_p_sierant">
 <title>zakrzewski&#45;&gt;co_p_sierant</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1601.75,-2598.03C1601.75,-2598.03 1601.75,-2698.3 1601.75,-2698.3"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1598.95,-2698.3 1601.75,-2706.3 1604.55,-2698.3 1598.95,-2698.3"/>
-<text text-anchor="start" x="1576.75" y="-2640.17" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2019</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1662.75,-2598.03C1662.75,-2598.03 1662.75,-2698.3 1662.75,-2698.3"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1659.95,-2698.3 1662.75,-2706.3 1665.55,-2698.3 1659.95,-2698.3"/>
+<text text-anchor="start" x="1637.75" y="-2640.17" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2019</text>
 </g>
 <!-- rzazewski&#45;&gt;zakrzewski -->
 <g id="edge6" class="edge phd" data-a="rzazewski" data-b="zakrzewski">
 <title>rzazewski&#45;&gt;zakrzewski</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1711,-2362.18C1711,-2362.18 1711,-2442.7 1711,-2442.7"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1708.2,-2442.7 1711,-2450.7 1713.8,-2442.7 1708.2,-2442.7"/>
-<text text-anchor="start" x="1686" y="-2394.44" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1985</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1707.38,-2362.18C1707.38,-2362.18 1707.38,-2442.7 1707.38,-2442.7"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1704.58,-2442.7 1707.38,-2450.7 1710.18,-2442.7 1704.58,-2442.7"/>
+<text text-anchor="start" x="1682.38" y="-2394.44" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1985</text>
 </g>
 <!-- rzazewski&#45;&gt;lewenstein -->
 <g id="edge8" class="edge phd" data-a="rzazewski" data-b="lewenstein">
 <title>rzazewski&#45;&gt;lewenstein</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1661.5,-2362.03C1661.5,-2364.52 1661.5,-2366 1661.5,-2366 1661.5,-2366 1952.5,-2366 1952.5,-2366 1952.5,-2366 1952.5,-2436.79 1952.5,-2436.79"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1949.7,-2436.79 1952.5,-2444.79 1955.3,-2436.79 1949.7,-2436.79"/>
-<text text-anchor="start" x="1882.87" y="-2396.97" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1983, co&#45;supervisor</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1661.25,-2362.03C1661.25,-2364.52 1661.25,-2366 1661.25,-2366 1661.25,-2366 1968.17,-2366 1968.17,-2366 1968.17,-2366 1968.17,-2436.79 1968.17,-2436.79"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1965.37,-2436.79 1968.17,-2444.79 1970.97,-2436.79 1965.37,-2436.79"/>
+<text text-anchor="start" x="1898.54" y="-2396.97" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1983, co&#45;supervisor</text>
 </g>
 <!-- rzazewski&#45;&gt;lewenstein -->
 <g id="edge50" class="edge master" data-a="rzazewski" data-b="lewenstein">
 <title>rzazewski&#45;&gt;lewenstein</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1612,-2362.09C1612,-2366.91 1612,-2370 1612,-2370 1612,-2370 1907.5,-2370 1907.5,-2370 1907.5,-2370 1907.5,-2436.99 1907.5,-2436.99"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1904.7,-2436.99 1907.5,-2444.99 1910.3,-2436.99 1904.7,-2436.99"/>
-<text text-anchor="start" x="1764.29" y="-2362" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">1978</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1615.12,-2362.09C1615.12,-2366.91 1615.12,-2370 1615.12,-2370 1615.12,-2370 1945.83,-2370 1945.83,-2370 1945.83,-2370 1945.83,-2436.99 1945.83,-2436.99"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1943.03,-2436.99 1945.83,-2444.99 1948.63,-2436.99 1943.03,-2436.99"/>
+<text text-anchor="start" x="1785.02" y="-2362" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">1978</text>
 </g>
 <!-- rzazewski&#45;&gt;trippenbach -->
 <g id="edge77" class="edge phd" data-a="rzazewski" data-b="trippenbach">
 <title>rzazewski&#45;&gt;trippenbach</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1562.11,-2353C1476.12,-2353 1365.5,-2353 1365.5,-2353 1365.5,-2353 1365.5,-2472.33 1365.5,-2472.33"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1362.7,-2472.33 1365.5,-2480.33 1368.3,-2472.33 1362.7,-2472.33"/>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1555.5,-2353C1529.46,-2353 1508.5,-2353 1508.5,-2353 1508.5,-2353 1508.5,-2472.33 1508.5,-2472.33"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1505.7,-2472.33 1508.5,-2480.33 1511.3,-2472.33 1505.7,-2472.33"/>
 </g>
 <!-- bialynicki&#45;&gt;rzazewski -->
 <g id="edge7" class="edge phd" data-a="bialynicki" data-b="rzazewski">
 <title>bialynicki&#45;&gt;rzazewski</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1277.5,-2148.66C1277.5,-2196.75 1277.5,-2258 1277.5,-2258 1277.5,-2258 1554.36,-2258 1554.36,-2258"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1554.36,-2260.8 1562.36,-2258 1554.36,-2255.2 1554.36,-2260.8"/>
-<text text-anchor="start" x="1336.26" y="-2250" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1972</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1291.25,-2148.54C1291.25,-2196.99 1291.25,-2259 1291.25,-2259 1291.25,-2259 1547.24,-2259 1547.24,-2259"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1547.24,-2261.8 1555.24,-2259 1547.24,-2256.2 1547.24,-2261.8"/>
+<text text-anchor="start" x="1339.01" y="-2251" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1972</text>
 </g>
 <!-- bialynicki&#45;&gt;mostowski -->
 <g id="edge48" class="edge phd" data-a="bialynicki" data-b="mostowski">
 <title>bialynicki&#45;&gt;mostowski</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1135,-2148.65C1135,-2148.65 1135,-2263.93 1135,-2263.93"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1132.2,-2263.93 1135,-2271.93 1137.8,-2263.93 1132.2,-2263.93"/>
-<text text-anchor="start" x="1110" y="-2198.29" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1975</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1185.5,-2148.65C1185.5,-2148.65 1185.5,-2263.93 1185.5,-2263.93"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1182.7,-2263.93 1185.5,-2271.93 1188.3,-2263.93 1182.7,-2263.93"/>
+<text text-anchor="start" x="1160.5" y="-2198.29" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1975</text>
 </g>
 <!-- bialynicki&#45;&gt;co_t_sowinski -->
 <g id="edge66" class="edge phd" data-a="bialynicki" data-b="co_t_sowinski">
 <title>bialynicki&#45;&gt;co_t_sowinski</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1291.3,-2092C1477.92,-2092 1839.17,-2092 1839.17,-2092 1839.17,-2092 1839.17,-2242.8 1839.17,-2242.8"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1836.37,-2242.8 1839.17,-2250.8 1841.97,-2242.8 1836.37,-2242.8"/>
-<text text-anchor="start" x="1615.63" y="-2084" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2008</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1298.19,-2092C1482.01,-2092 1834.5,-2092 1834.5,-2092 1834.5,-2092 1834.5,-2242.8 1834.5,-2242.8"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1831.7,-2242.8 1834.5,-2250.8 1837.3,-2242.8 1831.7,-2242.8"/>
+<text text-anchor="start" x="1616.74" y="-2084" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2008</text>
 </g>
 <!-- lewenstein&#45;&gt;plodzien -->
 <g id="edge45" class="edge postdoc" data-a="lewenstein" data-b="plodzien">
 <title>lewenstein&#45;&gt;plodzien</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M2105.5,-2604.16C2105.5,-2604.16 2105.5,-2909.81 2105.5,-2909.81"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="2102.7,-2909.81 2105.5,-2917.81 2108.3,-2909.81 2102.7,-2909.81"/>
-<text text-anchor="start" x="2040.46" y="-2833.74" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">2021–2026</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M2146.17,-2604.16C2146.17,-2604.16 2146.17,-2909.81 2146.17,-2909.81"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="2143.37,-2909.81 2146.17,-2917.81 2148.97,-2909.81 2143.37,-2909.81"/>
+<text text-anchor="start" x="2081.13" y="-2833.74" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">2021–2026</text>
 </g>
 <!-- lewenstein&#45;&gt;co_a_srivastava -->
 <g id="edge70" class="edge phd" data-a="lewenstein" data-b="co_a_srivastava">
 <title>lewenstein&#45;&gt;co_a_srivastava</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2166.54,-2586C2227.35,-2586 2283.25,-2586 2283.25,-2586 2283.25,-2586 2283.25,-3144 2283.25,-3144 2283.25,-3144 2132.33,-3144 2132.33,-3144"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2132.33,-3141.2 2124.33,-3144 2132.33,-3146.8 2132.33,-3141.2"/>
-<text text-anchor="start" x="2186.25" y="-2874.11" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2026, co&#45;supervisor</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2227.74,-2586C2274.43,-2586 2313.75,-2586 2313.75,-2586 2313.75,-2586 2313.75,-3144 2313.75,-3144 2313.75,-3144 2193.26,-3144 2193.26,-3144"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2193.26,-3141.2 2185.26,-3144 2193.26,-3146.8 2193.26,-3141.2"/>
+<text text-anchor="start" x="2216.75" y="-2874.24" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2026, co&#45;supervisor</text>
 </g>
 <!-- haake&#45;&gt;lewenstein -->
 <g id="edge9" class="edge phd" data-a="haake" data-b="lewenstein">
 <title>haake&#45;&gt;lewenstein</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2153.25,-2362.18C2153.25,-2362.18 2153.25,-2436.96 2153.25,-2436.96"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2150.45,-2436.96 2153.25,-2444.96 2156.05,-2436.96 2150.45,-2436.96"/>
-<text text-anchor="start" x="2056.25" y="-2391.57" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1983, co&#45;supervisor</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2183.75,-2362.18C2183.75,-2362.18 2183.75,-2436.96 2183.75,-2436.96"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2180.95,-2436.96 2183.75,-2444.96 2186.55,-2436.96 2180.95,-2436.96"/>
+<text text-anchor="start" x="2086.75" y="-2391.57" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1983, co&#45;supervisor</text>
 </g>
 <!-- weidlich&#45;&gt;haake -->
 <g id="edge10" class="edge phd" data-a="weidlich" data-b="haake">
@@ -137,9 +137,9 @@
 <!-- glauber&#45;&gt;lewenstein -->
 <g id="edge13" class="edge postdoc" data-a="glauber" data-b="lewenstein">
 <title>glauber&#45;&gt;lewenstein</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M2068.75,-2166.35C2068.75,-2166.35 2068.75,-2436.9 2068.75,-2436.9"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="2065.95,-2436.9 2068.75,-2444.9 2071.55,-2436.9 2065.95,-2436.9"/>
-<text text-anchor="start" x="2014.75" y="-2293.62" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1986–1989</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M2065.25,-2166.35C2065.25,-2166.35 2065.25,-2436.9 2065.25,-2436.9"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="2062.45,-2436.9 2065.25,-2444.9 2068.05,-2436.9 2062.45,-2436.9"/>
+<text text-anchor="start" x="2011.25" y="-2293.62" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1986–1989</text>
 </g>
 <!-- glauber&#45;&gt;haake -->
 <g id="edge12" class="edge postdoc" data-a="glauber" data-b="haake">
@@ -185,16 +185,16 @@
 <!-- infeld&#45;&gt;bialynicki -->
 <g id="edge19" class="edge phd" data-a="infeld" data-b="bialynicki">
 <title>infeld&#45;&gt;bialynicki</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1182.5,-1911.05C1182.5,-1911.05 1182.5,-2027.37 1182.5,-2027.37"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1179.7,-2027.37 1182.5,-2035.37 1185.3,-2027.37 1179.7,-2027.37"/>
-<text text-anchor="start" x="1157.5" y="-1961.21" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1959</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1223.83,-1911.05C1223.83,-1911.05 1223.83,-2027.37 1223.83,-2027.37"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1221.03,-2027.37 1223.83,-2035.37 1226.63,-2027.37 1221.03,-2027.37"/>
+<text text-anchor="start" x="1198.83" y="-1961.21" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1959</text>
 </g>
 <!-- natanson&#45;&gt;infeld -->
 <g id="edge20" class="edge phd" data-a="natanson" data-b="infeld">
 <title>natanson&#45;&gt;infeld</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M707.31,-1709C882.3,-1709 1148.17,-1709 1148.17,-1709 1148.17,-1709 1148.17,-1815.77 1148.17,-1815.77"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1145.37,-1815.77 1148.17,-1823.77 1150.97,-1815.77 1145.37,-1815.77"/>
-<text text-anchor="start" x="956.12" y="-1701" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1921</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M707.16,-1709C884.19,-1709 1155.17,-1709 1155.17,-1709 1155.17,-1709 1155.17,-1815.77 1155.17,-1815.77"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1152.37,-1815.77 1155.17,-1823.77 1157.97,-1815.77 1152.37,-1815.77"/>
+<text text-anchor="start" x="959.55" y="-1701" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1921</text>
 </g>
 <!-- oettingen&#45;&gt;natanson -->
 <g id="edge21" class="edge phd" data-a="oettingen" data-b="natanson">
@@ -213,17 +213,17 @@
 <!-- thomson&#45;&gt;natanson -->
 <g id="edge22" class="edge mentor" data-a="thomson" data-b="natanson">
 <title>thomson&#45;&gt;natanson</title>
-<path fill="none" stroke="#6b7280" d="M744.5,-1239.9C744.5,-1349.05 744.5,-1580 744.5,-1580 744.5,-1580 715.11,-1580 715.11,-1580"/>
-<polygon fill="none" stroke="#6b7280" points="715.11,-1577.2 707.11,-1580 715.11,-1582.8 715.11,-1577.2"/>
-<text text-anchor="start" x="744.5" y="-1416.65" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#6b7280">research stay · c. 1886–1887</text>
+<path fill="none" stroke="#6b7280" d="M763,-1239.9C763,-1349.05 763,-1580 763,-1580 763,-1580 715.12,-1580 715.12,-1580"/>
+<polygon fill="none" stroke="#6b7280" points="715.12,-1577.2 707.12,-1580 715.12,-1582.8 715.12,-1577.2"/>
+<text text-anchor="start" x="763" y="-1425.89" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#6b7280">research stay · c. 1886–1887</text>
 </g>
 <!-- thomson&#45;&gt;bohr -->
 <g id="edge57" class="edge postdoc" data-a="thomson" data-b="bohr">
 <title>thomson&#45;&gt;bohr</title>
 <path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1057.17,-1184C1073.55,-1184 1084.25,-1184 1084.25,-1184 1084.25,-1184 1084.25,-1320.68 1084.25,-1320.68"/>
 <polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1081.45,-1320.68 1084.25,-1328.68 1087.05,-1320.68 1081.45,-1320.68"/>
-<text text-anchor="start" x="1010" y="-1252.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">research fellowship,</text>
-<text text-anchor="start" x="1032.5" y="-1241.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1911–1912</text>
+<text text-anchor="start" x="1059.5" y="-1252.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">research fellowship,</text>
+<text text-anchor="start" x="1082" y="-1241.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1911–1912</text>
 </g>
 <!-- rayleigh&#45;&gt;thomson -->
 <g id="edge23" class="edge mentor" data-a="rayleigh" data-b="thomson">
@@ -322,9 +322,9 @@
 <!-- kokkelmans&#45;&gt;plodzien -->
 <g id="edge44" class="edge postdoc" data-a="kokkelmans" data-b="plodzien">
 <title>kokkelmans&#45;&gt;plodzien</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M2685,-2846.32C2685,-2911.77 2685,-2991 2685,-2991 2685,-2991 2179.84,-2991 2179.84,-2991"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="2179.84,-2988.2 2171.84,-2991 2179.84,-2993.8 2179.84,-2988.2"/>
-<text text-anchor="start" x="2450.76" y="-2983" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">2015–2017</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M2628.48,-2761C2454.43,-2761 2186.83,-2761 2186.83,-2761 2186.83,-2761 2186.83,-2909.91 2186.83,-2909.91"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="2184.03,-2909.91 2186.83,-2917.91 2189.63,-2909.91 2184.03,-2909.91"/>
+<text text-anchor="start" x="2279.2" y="-2753" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">2015–2017</text>
 </g>
 <!-- verhaar&#45;&gt;kokkelmans -->
 <g id="edge35" class="edge phd" data-a="verhaar" data-b="kokkelmans">
@@ -385,65 +385,65 @@
 <!-- plodzien&#45;&gt;co_a_srivastava -->
 <g id="edge71" class="edge phd" data-a="plodzien" data-b="co_a_srivastava">
 <title>plodzien&#45;&gt;co_a_srivastava</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2004.5,-3064.11C2004.5,-3064.11 2004.5,-3127.86 2004.5,-3127.86"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2001.7,-3127.86 2004.5,-3135.86 2007.3,-3127.86 2001.7,-3127.86"/>
-<text text-anchor="start" x="1907.5" y="-3087.98" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2026, co&#45;supervisor</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M2065.5,-3064.11C2065.5,-3064.11 2065.5,-3127.86 2065.5,-3127.86"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="2062.7,-3127.86 2065.5,-3135.86 2068.3,-3127.86 2062.7,-3127.86"/>
+<text text-anchor="start" x="1968.5" y="-3087.98" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2026, co&#45;supervisor</text>
 </g>
 <!-- plodzien&#45;&gt;dutkiewicz -->
 <g id="edge72" class="edge master" data-a="plodzien" data-b="dutkiewicz">
 <title>plodzien&#45;&gt;dutkiewicz</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2131.92,-3064.2C2131.92,-3266.79 2131.92,-3820 2131.92,-3820 2131.92,-3820 2543.22,-3820 2543.22,-3820"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2543.22,-3822.8 2551.22,-3820 2543.22,-3817.2 2543.22,-3822.8"/>
-<text text-anchor="start" x="2106.92" y="-3639.75" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2025</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2192.92,-3064.2C2192.92,-3266.79 2192.92,-3820 2192.92,-3820 2192.92,-3820 2604.22,-3820 2604.22,-3820"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2604.22,-3822.8 2612.22,-3820 2604.22,-3817.2 2604.22,-3822.8"/>
+<text text-anchor="start" x="2167.92" y="-3639.75" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2025</text>
 </g>
 <!-- plodzien&#45;&gt;narvaez -->
 <g id="edge73" class="edge master" data-a="plodzien" data-b="narvaez">
 <title>plodzien&#45;&gt;narvaez</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2139.83,-3064.07C2139.83,-3236.82 2139.83,-3656 2139.83,-3656 2139.83,-3656 2543.5,-3656 2543.5,-3656"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2543.5,-3658.8 2551.5,-3656 2543.5,-3653.2 2543.5,-3658.8"/>
-<text text-anchor="start" x="2114.83" y="-3553.87" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2024</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2200.83,-3064.07C2200.83,-3236.82 2200.83,-3656 2200.83,-3656 2200.83,-3656 2604.5,-3656 2604.5,-3656"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2604.5,-3658.8 2612.5,-3656 2604.5,-3653.2 2604.5,-3658.8"/>
+<text text-anchor="start" x="2175.83" y="-3553.87" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2024</text>
 </g>
 <!-- plodzien&#45;&gt;pascual -->
 <g id="edge74" class="edge master" data-a="plodzien" data-b="pascual">
 <title>plodzien&#45;&gt;pascual</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2155.67,-3064.16C2155.67,-3164.9 2155.67,-3334 2155.67,-3334 2155.67,-3334 2543.28,-3334 2543.28,-3334"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2543.28,-3336.8 2551.28,-3334 2543.28,-3331.2 2543.28,-3336.8"/>
-<text text-anchor="start" x="2189.55" y="-3326" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2023</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2216.67,-3064.16C2216.67,-3164.9 2216.67,-3334 2216.67,-3334 2216.67,-3334 2604.28,-3334 2604.28,-3334"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2604.28,-3336.8 2612.28,-3334 2604.28,-3331.2 2604.28,-3336.8"/>
+<text text-anchor="start" x="2250.55" y="-3326" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2023</text>
 </g>
 <!-- plodzien&#45;&gt;liu -->
 <g id="edge75" class="edge master" data-a="plodzien" data-b="liu">
 <title>plodzien&#45;&gt;liu</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2147.75,-3064.19C2147.75,-3202.16 2147.75,-3487 2147.75,-3487 2147.75,-3487 2543.22,-3487 2543.22,-3487"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2543.22,-3489.8 2551.22,-3487 2543.22,-3484.2 2543.22,-3489.8"/>
-<text text-anchor="start" x="2122.75" y="-3465.33" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2023</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2208.75,-3064.19C2208.75,-3202.16 2208.75,-3487 2208.75,-3487 2208.75,-3487 2604.22,-3487 2604.22,-3487"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2604.22,-3489.8 2612.22,-3487 2604.22,-3484.2 2604.22,-3489.8"/>
+<text text-anchor="start" x="2183.75" y="-3465.33" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2023</text>
 </g>
 <!-- plodzien&#45;&gt;gupta -->
 <g id="edge76" class="edge master" data-a="plodzien" data-b="gupta">
 <title>plodzien&#45;&gt;gupta</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2163.58,-3064.03C2163.58,-3117.95 2163.58,-3182 2163.58,-3182 2163.58,-3182 2543.38,-3182 2543.38,-3182"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2543.38,-3184.8 2551.38,-3182 2543.38,-3179.2 2543.38,-3184.8"/>
-<text text-anchor="start" x="2269.49" y="-3174" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2022</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M2224.58,-3064.03C2224.58,-3117.95 2224.58,-3182 2224.58,-3182 2224.58,-3182 2604.38,-3182 2604.38,-3182"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="2604.38,-3184.8 2612.38,-3182 2604.38,-3179.2 2604.38,-3184.8"/>
+<text text-anchor="start" x="2330.49" y="-3174" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">2022</text>
 </g>
 <!-- zyczkowski&#45;&gt;co_g_mieldzioc -->
 <g id="edge68" class="edge phd" data-a="zyczkowski" data-b="co_g_mieldzioc">
 <title>zyczkowski&#45;&gt;co_g_mieldzioc</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1124.5,-2574.66C1124.5,-2574.66 1124.5,-2692.43 1124.5,-2692.43"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1121.7,-2692.43 1124.5,-2700.43 1127.3,-2692.43 1121.7,-2692.43"/>
-<text text-anchor="start" x="1099.5" y="-2625.54" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2021</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1185.5,-2574.66C1185.5,-2574.66 1185.5,-2692.43 1185.5,-2692.43"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1182.7,-2692.43 1185.5,-2700.43 1188.3,-2692.43 1182.7,-2692.43"/>
+<text text-anchor="start" x="1160.5" y="-2625.54" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2021</text>
 </g>
 <!-- mostowski&#45;&gt;zyczkowski -->
 <g id="edge47" class="edge phd" data-a="mostowski" data-b="zyczkowski">
 <title>mostowski&#45;&gt;zyczkowski</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1124.5,-2339.24C1124.5,-2339.24 1124.5,-2466.44 1124.5,-2466.44"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1121.7,-2466.44 1124.5,-2474.44 1127.3,-2466.44 1121.7,-2466.44"/>
-<text text-anchor="start" x="1099.5" y="-2394.84" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1987</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1185.5,-2339.24C1185.5,-2339.24 1185.5,-2466.44 1185.5,-2466.44"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1182.7,-2466.44 1185.5,-2474.44 1188.3,-2466.44 1182.7,-2466.44"/>
+<text text-anchor="start" x="1160.5" y="-2394.84" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1987</text>
 </g>
 <!-- mostowski&#45;&gt;co_m_gajda -->
 <g id="edge80" class="edge phd" data-a="mostowski" data-b="co_m_gajda">
 <title>mostowski&#45;&gt;co_m_gajda</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1052.82,-2306C983.14,-2306 887.75,-2306 887.75,-2306 887.75,-2306 887.75,-2461.93 887.75,-2461.93"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="884.95,-2461.93 887.75,-2469.93 890.55,-2461.93 884.95,-2461.93"/>
-<text text-anchor="start" x="867.32" y="-2298" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1986</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1113.77,-2306C1042.66,-2306 944.25,-2306 944.25,-2306 944.25,-2306 944.25,-2461.93 944.25,-2461.93"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="941.45,-2461.93 944.25,-2469.93 947.05,-2461.93 941.45,-2461.93"/>
+<text text-anchor="start" x="926.05" y="-2298" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">1986</text>
 </g>
 <!-- kaemtz&#45;&gt;oettingen -->
 <g id="edge52" class="edge phd" data-a="kaemtz" data-b="oettingen">
@@ -455,9 +455,9 @@
 <!-- pauli&#45;&gt;glauber -->
 <g id="edge53" class="edge postdoc" data-a="pauli" data-b="glauber">
 <title>pauli&#45;&gt;glauber</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1598.5,-1699.72C1598.5,-1806.61 1598.5,-2030 1598.5,-2030 1598.5,-2030 1942.81,-2030 1942.81,-2030"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1942.81,-2032.8 1950.81,-2030 1942.81,-2027.2 1942.81,-2032.8"/>
-<text text-anchor="start" x="1547.51" y="-2022" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">spring 1950</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1595,-1699.72C1595,-1806.61 1595,-2030 1595,-2030 1595,-2030 1942.85,-2030 1942.85,-2030"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1942.85,-2032.8 1950.85,-2030 1942.85,-2027.2 1942.85,-2032.8"/>
+<text text-anchor="start" x="1545.78" y="-2022" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">spring 1950</text>
 </g>
 <!-- pauli&#45;&gt;oppenheimer -->
 <g id="edge63" class="edge postdoc" data-a="pauli" data-b="oppenheimer">
@@ -483,9 +483,9 @@
 <!-- bohr&#45;&gt;pauli -->
 <g id="edge56" class="edge postdoc" data-a="bohr" data-b="pauli">
 <title>bohr&#45;&gt;pauli</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1346,-1499.32C1346,-1564.77 1346,-1644 1346,-1644 1346,-1644 1420.85,-1644 1420.85,-1644"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1420.85,-1646.8 1428.85,-1644 1420.85,-1641.2 1420.85,-1646.8"/>
-<text text-anchor="start" x="1314.5" y="-1612.08" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">research stay, 1922–1923</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1349.75,-1499.32C1349.75,-1564.77 1349.75,-1644 1349.75,-1644 1349.75,-1644 1420.74,-1644 1420.74,-1644"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1420.74,-1646.8 1428.74,-1644 1420.74,-1641.2 1420.74,-1646.8"/>
+<text text-anchor="start" x="1318.25" y="-1610.15" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">research stay, 1922–1923</text>
 </g>
 <!-- rutherford&#45;&gt;bohr -->
 <g id="edge58" class="edge postdoc" data-a="rutherford" data-b="bohr">
@@ -511,9 +511,9 @@
 <!-- oppenheimer&#45;&gt;glauber -->
 <g id="edge61" class="edge postdoc" data-a="oppenheimer" data-b="glauber">
 <title>oppenheimer&#45;&gt;glauber</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1870.83,-1911.09C1870.83,-1957.4 1870.83,-2024 1870.83,-2024 1870.83,-2024 1942.95,-2024 1942.95,-2024"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1942.95,-2026.8 1950.95,-2024 1942.95,-2021.2 1942.95,-2026.8"/>
-<text text-anchor="start" x="1816.83" y="-1995.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1949–1951</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1868.5,-1911.09C1868.5,-1957.4 1868.5,-2024 1868.5,-2024 1868.5,-2024 1942.71,-2024 1942.71,-2024"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1942.71,-2026.8 1950.71,-2024 1942.71,-2021.2 1942.71,-2026.8"/>
+<text text-anchor="start" x="1814.5" y="-1996.65" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1949–1951</text>
 </g>
 <!-- ehrenfest&#45;&gt;oppenheimer -->
 <g id="edge62" class="edge postdoc" data-a="ehrenfest" data-b="oppenheimer">
@@ -525,9 +525,9 @@
 <!-- plebanski&#45;&gt;bialynicki -->
 <g id="edge64" class="edge master" data-a="plebanski" data-b="bialynicki">
 <title>plebanski&#45;&gt;bialynicki</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1012.75,-1929.74C1012.75,-1996.18 1012.75,-2092 1012.75,-2092 1012.75,-2092 1065.55,-2092 1065.55,-2092"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1065.55,-2094.8 1073.55,-2092 1065.55,-2089.2 1065.55,-2094.8"/>
-<text text-anchor="start" x="928.75" y="-2029.27" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">supervision 1956</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1039.02,-1917C1097.21,-1917 1155.17,-1917 1155.17,-1917 1155.17,-1917 1155.17,-2027.18 1155.17,-2027.18"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1152.37,-2027.18 1155.17,-2035.18 1157.97,-2027.18 1152.37,-2027.18"/>
+<text text-anchor="start" x="1068.18" y="-1920" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">supervision 1956</text>
 </g>
 <!-- christiansen&#45;&gt;bohr -->
 <g id="edge65" class="edge master" data-a="christiansen" data-b="bohr">
@@ -540,22 +540,22 @@
 <!-- co_j_chwedenczuk&#45;&gt;co_p_wysocki -->
 <g id="edge82" class="edge master" data-a="co_j_chwedenczuk" data-b="co_p_wysocki">
 <title>co_j_chwedenczuk&#45;&gt;co_p_wysocki</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1363.5,-2811.19C1363.5,-2811.19 1363.5,-2932.92 1363.5,-2932.92"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1360.7,-2932.92 1363.5,-2940.92 1366.3,-2932.92 1360.7,-2932.92"/>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1424.5,-2811.19C1424.5,-2811.19 1424.5,-2932.92 1424.5,-2932.92"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1421.7,-2932.92 1424.5,-2940.92 1427.3,-2932.92 1421.7,-2932.92"/>
 </g>
 <!-- co_e_witkowska&#45;&gt;co_t_yanes -->
 <g id="edge67" class="edge phd" data-a="co_e_witkowska" data-b="co_t_yanes">
 <title>co_e_witkowska&#45;&gt;co_t_yanes</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M883.5,-2815.51C883.5,-2815.51 883.5,-2928.49 883.5,-2928.49"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="880.7,-2928.49 883.5,-2936.49 886.3,-2928.49 880.7,-2928.49"/>
-<text text-anchor="start" x="858.5" y="-2864" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2025</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M944.5,-2815.51C944.5,-2815.51 944.5,-2928.49 944.5,-2928.49"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="941.7,-2928.49 944.5,-2936.49 947.3,-2928.49 941.7,-2928.49"/>
+<text text-anchor="start" x="919.5" y="-2864" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2025</text>
 </g>
 <!-- co_m_gajda&#45;&gt;co_e_witkowska -->
 <g id="edge81" class="edge phd" data-a="co_m_gajda" data-b="co_e_witkowska">
 <title>co_m_gajda&#45;&gt;co_e_witkowska</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M883.5,-2579.05C883.5,-2579.05 883.5,-2698.31 883.5,-2698.31"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="880.7,-2698.31 883.5,-2706.31 886.3,-2698.31 880.7,-2698.31"/>
-<text text-anchor="start" x="858.5" y="-2630.68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2007</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M944.5,-2579.05C944.5,-2579.05 944.5,-2698.31 944.5,-2698.31"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="941.7,-2698.31 944.5,-2706.31 947.3,-2698.31 941.7,-2698.31"/>
+<text text-anchor="start" x="919.5" y="-2630.68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2007</text>
 </g>
 <!-- narvaez&#45;&gt;dutkiewicz -->
 <!-- pascual&#45;&gt;liu -->
@@ -564,41 +564,47 @@
 <!-- trippenbach&#45;&gt;co_j_chwedenczuk -->
 <g id="edge78" class="edge phd" data-a="trippenbach" data-b="co_j_chwedenczuk">
 <title>trippenbach&#45;&gt;co_j_chwedenczuk</title>
-<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1364.5,-2568.71C1364.5,-2568.71 1364.5,-2702.87 1364.5,-2702.87"/>
-<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1361.7,-2702.87 1364.5,-2710.87 1367.3,-2702.87 1361.7,-2702.87"/>
-<text text-anchor="start" x="1339.5" y="-2627.79" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2007</text>
+<path fill="none" stroke="#0072b2" stroke-width="1.8" d="M1425.5,-2568.71C1425.5,-2568.71 1425.5,-2702.87 1425.5,-2702.87"/>
+<polygon fill="#0072b2" stroke="#0072b2" stroke-width="1.8" points="1422.7,-2702.87 1425.5,-2710.87 1428.3,-2702.87 1422.7,-2702.87"/>
+<text text-anchor="start" x="1400.5" y="-2627.79" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#0072b2">2007</text>
 </g>
 <!-- einstein&#45;&gt;infeld -->
 <g id="edge83" class="edge postdoc" data-a="einstein" data-b="infeld">
 <title>einstein&#45;&gt;infeld</title>
-<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1216.83,-1699.53C1216.83,-1699.53 1216.83,-1815.83 1216.83,-1815.83"/>
-<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1214.03,-1815.83 1216.83,-1823.83 1219.63,-1815.83 1214.03,-1815.83"/>
-<text text-anchor="start" x="1113.83" y="-1749.68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">fellowship, Princeton</text>
-<text text-anchor="start" x="1138.33" y="-1738.68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1936–1938</text>
+<path fill="none" stroke="#008f6b" stroke-width="1.8" stroke-dasharray="5,2" d="M1223.83,-1699.53C1223.83,-1699.53 1223.83,-1815.83 1223.83,-1815.83"/>
+<polygon fill="#008f6b" stroke="#008f6b" stroke-width="1.8" points="1221.03,-1815.83 1223.83,-1823.83 1226.63,-1815.83 1221.03,-1815.83"/>
+<text text-anchor="start" x="1120.83" y="-1749.68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">fellowship, Princeton</text>
+<text text-anchor="start" x="1145.33" y="-1738.68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#008f6b">1936–1938</text>
 </g>
 <!-- dohnalik&#45;&gt;zakrzewski -->
 <g id="edge84" class="edge master" data-a="dohnalik" data-b="zakrzewski">
 <title>dohnalik&#45;&gt;zakrzewski</title>
-<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1511.5,-2344.15C1511.5,-2344.15 1511.5,-2442.83 1511.5,-2442.83"/>
-<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1508.7,-2442.83 1511.5,-2450.83 1514.3,-2442.83 1508.7,-2442.83"/>
-<text text-anchor="start" x="1486.5" y="-2385.49" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">1981</text>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1413.5,-2343.54C1413.5,-2389.58 1413.5,-2461 1413.5,-2461 1413.5,-2461 1560.91,-2461 1560.91,-2461"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1560.91,-2463.8 1568.91,-2461 1560.91,-2458.2 1560.91,-2463.8"/>
+<text text-anchor="start" x="1403.47" y="-2453" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#8e5ea2">1981</text>
+</g>
+<!-- dohnalik&#45;&gt;zyczkowski -->
+<g id="edge85" class="edge master" data-a="dohnalik" data-b="zyczkowski">
+<title>dohnalik&#45;&gt;zyczkowski</title>
+<path fill="none" stroke="#8e5ea2" stroke-width="1.8" stroke-dasharray="1,5" d="M1331.29,-2306C1299.56,-2306 1270.75,-2306 1270.75,-2306 1270.75,-2306 1270.75,-2466.37 1270.75,-2466.37"/>
+<polygon fill="#8e5ea2" stroke="#8e5ea2" stroke-width="1.8" points="1267.95,-2466.37 1270.75,-2474.37 1273.55,-2466.37 1267.95,-2466.37"/>
 </g>
 <!-- sacha -->
 <g id="node1" class="node lin" data-id="sacha" data-name="Krzysztof Sacha">
 <title>sacha</title>
 <g id="a_node1"><a xlink:title="Krzysztof Sacha">
-<polygon fill="#ffffff" stroke="transparent" points="1742.5,-2681.5 1742.5,-2840.5 2044.5,-2840.5 2044.5,-2681.5 1742.5,-2681.5"/>
-<polygon fill="#e6f2ef" stroke="transparent" points="1743.5,-2802 1743.5,-2839 2043.5,-2839 2043.5,-2802 1743.5,-2802"/>
-<text text-anchor="start" x="1753.5" y="-2818" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Krzysztof Sacha (5)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1743.5,-2778 1743.5,-2802 2043.5,-2802 2043.5,-2778 1743.5,-2778"/>
-<text text-anchor="start" x="1749.5" y="-2788.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2011–2013</text>
-<text text-anchor="start" x="1751.5" y="-2762.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics, with distinction · 1995</text>
-<text text-anchor="start" x="1751.5" y="-2751.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Jonizacja atomu wodoru fala spolaryzowana kolowo</text>
-<text text-anchor="start" x="1751.5" y="-2741" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
-<text text-anchor="start" x="1751.5" y="-2714.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics, with distinction · 1998</text>
-<text text-anchor="start" x="1751.5" y="-2703.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Hydrogen Atom in Microwave Field</text>
-<text text-anchor="start" x="1751.5" y="-2693" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
-<polygon fill="none" stroke="#b9c9cd" points="1742.5,-2681.5 1742.5,-2840.5 2044.5,-2840.5 2044.5,-2681.5 1742.5,-2681.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1803.5,-2681.5 1803.5,-2840.5 2105.5,-2840.5 2105.5,-2681.5 1803.5,-2681.5"/>
+<polygon fill="#e6f2ef" stroke="transparent" points="1804.5,-2802 1804.5,-2839 2104.5,-2839 2104.5,-2802 1804.5,-2802"/>
+<text text-anchor="start" x="1814.5" y="-2818" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Krzysztof Sacha (5)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1804.5,-2778 1804.5,-2802 2104.5,-2802 2104.5,-2778 1804.5,-2778"/>
+<text text-anchor="start" x="1810.5" y="-2788.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2011–2013</text>
+<text text-anchor="start" x="1812.5" y="-2762.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics, with distinction · 1995</text>
+<text text-anchor="start" x="1812.5" y="-2751.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Jonizacja atomu wodoru fala spolaryzowana kolowo</text>
+<text text-anchor="start" x="1812.5" y="-2741" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<text text-anchor="start" x="1812.5" y="-2714.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics, with distinction · 1998</text>
+<text text-anchor="start" x="1812.5" y="-2703.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Hydrogen Atom in Microwave Field</text>
+<text text-anchor="start" x="1812.5" y="-2693" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<polygon fill="none" stroke="#b9c9cd" points="1803.5,-2681.5 1803.5,-2840.5 2105.5,-2840.5 2105.5,-2681.5 1803.5,-2681.5"/>
 </a>
 </g>
 </g>
@@ -606,17 +612,17 @@
 <g id="node2" class="node lin" data-id="zakrzewski" data-name="Jakub Zakrzewski">
 <title>zakrzewski</title>
 <g id="a_node2"><a xlink:title="Jakub Zakrzewski">
-<polygon fill="#ffffff" stroke="transparent" points="1508,-2451 1508,-2598 1815,-2598 1815,-2451 1508,-2451"/>
-<polygon fill="#e6f2ef" stroke="transparent" points="1509.5,-2559.5 1509.5,-2596.5 1814.5,-2596.5 1814.5,-2559.5 1509.5,-2559.5"/>
-<text text-anchor="start" x="1519.5" y="-2575.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Jakub Zakrzewski (7)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1509.5,-2535.5 1509.5,-2559.5 1814.5,-2559.5 1814.5,-2535.5 1509.5,-2535.5"/>
-<text text-anchor="start" x="1515.5" y="-2545.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2013–2026</text>
-<text text-anchor="start" x="1517.5" y="-2519.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics, with distinction · 1981</text>
-<text text-anchor="start" x="1517.5" y="-2509.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
-<text text-anchor="start" x="1517.5" y="-2482.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1985</text>
-<text text-anchor="start" x="1517.5" y="-2472.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Institute of Physics and Department of Theoretical Physics,</text>
-<text text-anchor="start" x="1517.5" y="-2462.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Polish Academy of Sciences, Warsaw</text>
-<polygon fill="none" stroke="#b9c9cd" points="1508,-2451 1508,-2598 1815,-2598 1815,-2451 1508,-2451"/>
+<polygon fill="#ffffff" stroke="transparent" points="1569,-2451 1569,-2598 1876,-2598 1876,-2451 1569,-2451"/>
+<polygon fill="#e6f2ef" stroke="transparent" points="1570.5,-2559.5 1570.5,-2596.5 1875.5,-2596.5 1875.5,-2559.5 1570.5,-2559.5"/>
+<text text-anchor="start" x="1580.5" y="-2575.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Jakub Zakrzewski (7)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1570.5,-2535.5 1570.5,-2559.5 1875.5,-2559.5 1875.5,-2535.5 1570.5,-2535.5"/>
+<text text-anchor="start" x="1576.5" y="-2545.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2013–2026</text>
+<text text-anchor="start" x="1578.5" y="-2519.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics, with distinction · 1981</text>
+<text text-anchor="start" x="1578.5" y="-2509.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<text text-anchor="start" x="1578.5" y="-2482.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1985</text>
+<text text-anchor="start" x="1578.5" y="-2472.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Institute of Physics and Department of Theoretical Physics,</text>
+<text text-anchor="start" x="1578.5" y="-2462.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Polish Academy of Sciences, Warsaw</text>
+<polygon fill="none" stroke="#b9c9cd" points="1569,-2451 1569,-2598 1876,-2598 1876,-2451 1569,-2451"/>
 </a>
 </g>
 </g>
@@ -624,14 +630,14 @@
 <g id="node3" class="node lin" data-id="rzazewski" data-name="Kazimierz Rzążewski">
 <title>rzazewski</title>
 <g id="a_node3"><a xlink:title="Kazimierz Rzążewski">
-<polygon fill="#ffffff" stroke="transparent" points="1562.5,-2249 1562.5,-2362 1760.5,-2362 1760.5,-2249 1562.5,-2249"/>
-<polygon fill="#e6f2ef" stroke="transparent" points="1563.5,-2323.5 1563.5,-2360.5 1759.5,-2360.5 1759.5,-2323.5 1563.5,-2323.5"/>
-<text text-anchor="start" x="1573.5" y="-2339.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Kazimierz Rzążewski</text>
-<text text-anchor="start" x="1571.5" y="-2307.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics · 1966</text>
-<text text-anchor="start" x="1571.5" y="-2297.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<text text-anchor="start" x="1571.5" y="-2270.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1972</text>
-<text text-anchor="start" x="1571.5" y="-2260.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<polygon fill="none" stroke="#b9c9cd" points="1562.5,-2249 1562.5,-2362 1760.5,-2362 1760.5,-2249 1562.5,-2249"/>
+<polygon fill="#ffffff" stroke="transparent" points="1555.5,-2249 1555.5,-2362 1753.5,-2362 1753.5,-2249 1555.5,-2249"/>
+<polygon fill="#e6f2ef" stroke="transparent" points="1556.5,-2323.5 1556.5,-2360.5 1752.5,-2360.5 1752.5,-2323.5 1556.5,-2323.5"/>
+<text text-anchor="start" x="1566.5" y="-2339.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Kazimierz Rzążewski</text>
+<text text-anchor="start" x="1564.5" y="-2307.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics · 1966</text>
+<text text-anchor="start" x="1564.5" y="-2297.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<text text-anchor="start" x="1564.5" y="-2270.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1972</text>
+<text text-anchor="start" x="1564.5" y="-2260.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<polygon fill="none" stroke="#b9c9cd" points="1555.5,-2249 1555.5,-2362 1753.5,-2362 1753.5,-2249 1555.5,-2249"/>
 </a>
 </g>
 </g>
@@ -639,14 +645,14 @@
 <g id="node4" class="node lin" data-id="bialynicki" data-name="Iwo Białynicki-Birula">
 <title>bialynicki</title>
 <g id="a_node4"><a xlink:title="Iwo Białynicki&#45;Birula">
-<polygon fill="#ffffff" stroke="transparent" points="1074,-2035.5 1074,-2148.5 1291,-2148.5 1291,-2035.5 1074,-2035.5"/>
-<polygon fill="#e8eef6" stroke="transparent" points="1075.5,-2110 1075.5,-2147 1290.5,-2147 1290.5,-2110 1075.5,-2110"/>
-<text text-anchor="start" x="1085.5" y="-2126" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Iwo Białynicki&#45;Birula</text>
-<text text-anchor="start" x="1083.5" y="-2094.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc (physics) · 1956</text>
-<text text-anchor="start" x="1083.5" y="-2084" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<text text-anchor="start" x="1083.5" y="-2057.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD (theoretical physics) · 1959</text>
-<text text-anchor="start" x="1083.5" y="-2047" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<polygon fill="none" stroke="#b9c9cd" points="1074,-2035.5 1074,-2148.5 1291,-2148.5 1291,-2035.5 1074,-2035.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1081,-2035.5 1081,-2148.5 1298,-2148.5 1298,-2035.5 1081,-2035.5"/>
+<polygon fill="#e8eef6" stroke="transparent" points="1082.5,-2110 1082.5,-2147 1297.5,-2147 1297.5,-2110 1082.5,-2110"/>
+<text text-anchor="start" x="1092.5" y="-2126" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Iwo Białynicki&#45;Birula</text>
+<text text-anchor="start" x="1090.5" y="-2094.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc (physics) · 1956</text>
+<text text-anchor="start" x="1090.5" y="-2084" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<text text-anchor="start" x="1090.5" y="-2057.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD (theoretical physics) · 1959</text>
+<text text-anchor="start" x="1090.5" y="-2047" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<polygon fill="none" stroke="#b9c9cd" points="1081,-2035.5 1081,-2148.5 1298,-2148.5 1298,-2035.5 1081,-2035.5"/>
 </a>
 </g>
 </g>
@@ -654,18 +660,18 @@
 <g id="node5" class="node lin" data-id="lewenstein" data-name="Maciej Lewenstein">
 <title>lewenstein</title>
 <g id="a_node5"><a xlink:title="Maciej Lewenstein">
-<polygon fill="#ffffff" stroke="transparent" points="1862.5,-2445 1862.5,-2604 2166.5,-2604 2166.5,-2445 1862.5,-2445"/>
-<polygon fill="#e6f2ef" stroke="transparent" points="1863.5,-2565.5 1863.5,-2602.5 2165.5,-2602.5 2165.5,-2565.5 1863.5,-2565.5"/>
-<text text-anchor="start" x="1873.5" y="-2581.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Maciej Lewenstein (27)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1863.5,-2541.5 1863.5,-2565.5 2165.5,-2565.5 2165.5,-2541.5 1863.5,-2541.5"/>
-<text text-anchor="start" x="1869.5" y="-2551.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2022–2026</text>
-<text text-anchor="start" x="1871.5" y="-2525.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in theoretical physics · 1978</text>
-<text text-anchor="start" x="1871.5" y="-2514.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Collective radiation of system of few excited atoms</text>
-<text text-anchor="start" x="1871.5" y="-2504.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<text text-anchor="start" x="1871.5" y="-2477.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1983</text>
-<text text-anchor="start" x="1871.5" y="-2466.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Applications of Path Integrals in Quantum Optics</text>
-<text text-anchor="start" x="1871.5" y="-2456.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Universität Essen, Fachbereich Physik</text>
-<polygon fill="none" stroke="#b9c9cd" points="1862.5,-2445 1862.5,-2604 2166.5,-2604 2166.5,-2445 1862.5,-2445"/>
+<polygon fill="#ffffff" stroke="transparent" points="1923.5,-2445 1923.5,-2604 2227.5,-2604 2227.5,-2445 1923.5,-2445"/>
+<polygon fill="#e6f2ef" stroke="transparent" points="1924.5,-2565.5 1924.5,-2602.5 2226.5,-2602.5 2226.5,-2565.5 1924.5,-2565.5"/>
+<text text-anchor="start" x="1934.5" y="-2581.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Maciej Lewenstein (27)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1924.5,-2541.5 1924.5,-2565.5 2226.5,-2565.5 2226.5,-2541.5 1924.5,-2541.5"/>
+<text text-anchor="start" x="1930.5" y="-2551.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2022–2026</text>
+<text text-anchor="start" x="1932.5" y="-2525.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in theoretical physics · 1978</text>
+<text text-anchor="start" x="1932.5" y="-2514.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Collective radiation of system of few excited atoms</text>
+<text text-anchor="start" x="1932.5" y="-2504.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<text text-anchor="start" x="1932.5" y="-2477.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1983</text>
+<text text-anchor="start" x="1932.5" y="-2466.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Applications of Path Integrals in Quantum Optics</text>
+<text text-anchor="start" x="1932.5" y="-2456.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Universität Essen, Fachbereich Physik</text>
+<polygon fill="none" stroke="#b9c9cd" points="1923.5,-2445 1923.5,-2604 2227.5,-2604 2227.5,-2445 1923.5,-2445"/>
 </a>
 </g>
 </g>
@@ -814,13 +820,13 @@
 <g id="node15" class="node lin" data-id="infeld" data-name="Leopold Infeld">
 <title>infeld</title>
 <g id="a_node15"><a xlink:title="Leopold Infeld">
-<polygon fill="#ffffff" stroke="transparent" points="1079.5,-1824 1079.5,-1911 1285.5,-1911 1285.5,-1824 1079.5,-1824"/>
-<polygon fill="#e8eef6" stroke="transparent" points="1080.5,-1872.5 1080.5,-1909.5 1284.5,-1909.5 1284.5,-1872.5 1080.5,-1872.5"/>
-<text text-anchor="start" x="1090.5" y="-1888.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Leopold Infeld</text>
-<text text-anchor="start" x="1088.5" y="-1856.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD (physics) · 1921</text>
-<text text-anchor="start" x="1088.5" y="-1845.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Fale świetlne w teorji względności</text>
-<text text-anchor="start" x="1088.5" y="-1835.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University in Kraków</text>
-<polygon fill="none" stroke="#b9c9cd" points="1079.5,-1824 1079.5,-1911 1285.5,-1911 1285.5,-1824 1079.5,-1824"/>
+<polygon fill="#ffffff" stroke="transparent" points="1086.5,-1824 1086.5,-1911 1292.5,-1911 1292.5,-1824 1086.5,-1824"/>
+<polygon fill="#e8eef6" stroke="transparent" points="1087.5,-1872.5 1087.5,-1909.5 1291.5,-1909.5 1291.5,-1872.5 1087.5,-1872.5"/>
+<text text-anchor="start" x="1097.5" y="-1888.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Leopold Infeld</text>
+<text text-anchor="start" x="1095.5" y="-1856.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD (physics) · 1921</text>
+<text text-anchor="start" x="1095.5" y="-1845.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Fale świetlne w teorji względności</text>
+<text text-anchor="start" x="1095.5" y="-1835.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University in Kraków</text>
+<polygon fill="none" stroke="#b9c9cd" points="1086.5,-1824 1086.5,-1911 1292.5,-1911 1292.5,-1824 1086.5,-1824"/>
 </a>
 </g>
 </g>
@@ -1193,17 +1199,17 @@
 <g id="node39" class="node me" data-id="plodzien" data-name="Marcin Płodzień">
 <title>plodzien</title>
 <g id="a_node39"><a xlink:title="Marcin Płodzień">
-<polygon fill="#ffffff" stroke="transparent" points="1837.5,-2918 1837.5,-3064 2171.5,-3064 2171.5,-2918 1837.5,-2918"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="1838.5,-3026 1838.5,-3063 2170.5,-3063 2170.5,-3026 1838.5,-3026"/>
-<text text-anchor="start" x="1848.5" y="-3042" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Marcin Płodzień</text>
-<text text-anchor="start" x="1846.5" y="-3010.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in theoretical physics (with distinction) · 2010</text>
-<text text-anchor="start" x="1846.5" y="-2999.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Anderson localization of solitons in a Bose&#45;Einstein</text>
-<text text-anchor="start" x="1846.5" y="-2988.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">condensate</text>
-<text text-anchor="start" x="1846.5" y="-2978" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
-<text text-anchor="start" x="1846.5" y="-2951.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 2014</text>
-<text text-anchor="start" x="1846.5" y="-2940.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Effects of disorder in ultracold atomic gases</text>
-<text text-anchor="start" x="1846.5" y="-2930" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
-<polygon fill="none" stroke="#b9c9cd" points="1837.5,-2918 1837.5,-3064 2171.5,-3064 2171.5,-2918 1837.5,-2918"/>
+<polygon fill="#ffffff" stroke="transparent" points="1898.5,-2918 1898.5,-3064 2232.5,-3064 2232.5,-2918 1898.5,-2918"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="1899.5,-3026 1899.5,-3063 2231.5,-3063 2231.5,-3026 1899.5,-3026"/>
+<text text-anchor="start" x="1909.5" y="-3042" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Marcin Płodzień</text>
+<text text-anchor="start" x="1907.5" y="-3010.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in theoretical physics (with distinction) · 2010</text>
+<text text-anchor="start" x="1907.5" y="-2999.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Anderson localization of solitons in a Bose&#45;Einstein</text>
+<text text-anchor="start" x="1907.5" y="-2988.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">condensate</text>
+<text text-anchor="start" x="1907.5" y="-2978" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<text text-anchor="start" x="1907.5" y="-2951.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 2014</text>
+<text text-anchor="start" x="1907.5" y="-2940.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Effects of disorder in ultracold atomic gases</text>
+<text text-anchor="start" x="1907.5" y="-2930" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<polygon fill="none" stroke="#b9c9cd" points="1898.5,-2918 1898.5,-3064 2232.5,-3064 2232.5,-2918 1898.5,-2918"/>
 </a>
 </g>
 </g>
@@ -1211,14 +1217,14 @@
 <g id="node40" class="node lin" data-id="zyczkowski" data-name="Karol Życzkowski">
 <title>zyczkowski</title>
 <g id="a_node40"><a xlink:title="Karol Życzkowski">
-<polygon fill="#ffffff" stroke="transparent" points="1025.5,-2474.5 1025.5,-2574.5 1223.5,-2574.5 1223.5,-2474.5 1025.5,-2474.5"/>
-<polygon fill="#f5e9e5" stroke="transparent" points="1026.5,-2536.5 1026.5,-2573.5 1222.5,-2573.5 1222.5,-2536.5 1026.5,-2536.5"/>
-<text text-anchor="start" x="1036.5" y="-2552.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Karol Życzkowski (2)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1026.5,-2512.5 1026.5,-2536.5 1222.5,-2536.5 1222.5,-2512.5 1026.5,-2512.5"/>
-<text text-anchor="start" x="1032.5" y="-2522.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2026</text>
-<text text-anchor="start" x="1034.5" y="-2496.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD · 1987</text>
-<text text-anchor="start" x="1034.5" y="-2486.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
-<polygon fill="none" stroke="#b9c9cd" points="1025.5,-2474.5 1025.5,-2574.5 1223.5,-2574.5 1223.5,-2474.5 1025.5,-2474.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1086.5,-2474.5 1086.5,-2574.5 1284.5,-2574.5 1284.5,-2474.5 1086.5,-2474.5"/>
+<polygon fill="#f5e9e5" stroke="transparent" points="1087.5,-2536.5 1087.5,-2573.5 1283.5,-2573.5 1283.5,-2536.5 1087.5,-2536.5"/>
+<text text-anchor="start" x="1097.5" y="-2552.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Karol Życzkowski (2)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1087.5,-2512.5 1087.5,-2536.5 1283.5,-2536.5 1283.5,-2512.5 1087.5,-2512.5"/>
+<text text-anchor="start" x="1093.5" y="-2522.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#8a3d00">co&#45;author · 2026</text>
+<text text-anchor="start" x="1095.5" y="-2496.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD · 1987</text>
+<text text-anchor="start" x="1095.5" y="-2486.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<polygon fill="none" stroke="#b9c9cd" points="1086.5,-2474.5 1086.5,-2574.5 1284.5,-2574.5 1284.5,-2474.5 1086.5,-2474.5"/>
 </a>
 </g>
 </g>
@@ -1226,11 +1232,11 @@
 <g id="node41" class="node lin" data-id="mostowski" data-name="Jan Mostowski">
 <title>mostowski</title>
 <g id="a_node41"><a xlink:title="Jan Mostowski">
-<polygon fill="#ffffff" stroke="transparent" points="1053,-2272 1053,-2339 1196,-2339 1196,-2272 1053,-2272"/>
-<polygon fill="#f5e9e5" stroke="transparent" points="1054.5,-2300.5 1054.5,-2337.5 1195.5,-2337.5 1195.5,-2300.5 1054.5,-2300.5"/>
-<text text-anchor="start" x="1064.5" y="-2316.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Jan Mostowski</text>
-<text text-anchor="start" x="1062.5" y="-2284.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD · 1975</text>
-<polygon fill="none" stroke="#b9c9cd" points="1053,-2272 1053,-2339 1196,-2339 1196,-2272 1053,-2272"/>
+<polygon fill="#ffffff" stroke="transparent" points="1114,-2272 1114,-2339 1257,-2339 1257,-2272 1114,-2272"/>
+<polygon fill="#f5e9e5" stroke="transparent" points="1115.5,-2300.5 1115.5,-2337.5 1256.5,-2337.5 1256.5,-2300.5 1115.5,-2300.5"/>
+<text text-anchor="start" x="1125.5" y="-2316.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Jan Mostowski</text>
+<text text-anchor="start" x="1123.5" y="-2284.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD · 1975</text>
+<polygon fill="none" stroke="#b9c9cd" points="1114,-2272 1114,-2339 1257,-2339 1257,-2272 1114,-2272"/>
 </a>
 </g>
 </g>
@@ -1398,15 +1404,15 @@
 <g id="node52" class="node lin" data-id="plebanski" data-name="Jerzy Plebański">
 <title>plebanski</title>
 <g id="a_node52"><a xlink:title="Jerzy Plebański">
-<polygon fill="#ffffff" stroke="transparent" points="797,-1805.5 797,-1929.5 1032,-1929.5 1032,-1805.5 797,-1805.5"/>
-<polygon fill="#eeeaf4" stroke="transparent" points="798.5,-1891.5 798.5,-1928.5 1031.5,-1928.5 1031.5,-1891.5 798.5,-1891.5"/>
-<text text-anchor="start" x="808.5" y="-1907.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Jerzy Plebański</text>
-<text text-anchor="start" x="806.5" y="-1875.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics · 1951</text>
-<text text-anchor="start" x="806.5" y="-1865.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<text text-anchor="start" x="806.5" y="-1838.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">Doctorate · 1954</text>
-<text text-anchor="start" x="806.5" y="-1827.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">O funkcji stanu w kwantowej teorii pola</text>
-<text text-anchor="start" x="806.5" y="-1817.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
-<polygon fill="none" stroke="#b9c9cd" points="797,-1805.5 797,-1929.5 1032,-1929.5 1032,-1805.5 797,-1805.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="804,-1805.5 804,-1929.5 1039,-1929.5 1039,-1805.5 804,-1805.5"/>
+<polygon fill="#eeeaf4" stroke="transparent" points="805.5,-1891.5 805.5,-1928.5 1038.5,-1928.5 1038.5,-1891.5 805.5,-1891.5"/>
+<text text-anchor="start" x="815.5" y="-1907.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Jerzy Plebański</text>
+<text text-anchor="start" x="813.5" y="-1875.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">MSc in physics · 1951</text>
+<text text-anchor="start" x="813.5" y="-1865.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<text text-anchor="start" x="813.5" y="-1838.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">Doctorate · 1954</text>
+<text text-anchor="start" x="813.5" y="-1827.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">O funkcji stanu w kwantowej teorii pola</text>
+<text text-anchor="start" x="813.5" y="-1817.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">University of Warsaw</text>
+<polygon fill="none" stroke="#b9c9cd" points="804,-1805.5 804,-1929.5 1039,-1929.5 1039,-1805.5 804,-1805.5"/>
 </a>
 </g>
 </g>
@@ -1425,16 +1431,16 @@
 <g id="node54" class="node co" data-id="co_j_chwedenczuk" data-name="Jan Chwedeńczuk">
 <title>co_j_chwedenczuk</title>
 <g id="a_node54"><a xlink:title="Jan Chwedeńczuk">
-<polygon fill="#ffffff" stroke="transparent" points="1268.5,-2711 1268.5,-2811 1458.5,-2811 1458.5,-2711 1268.5,-2711"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="1269.5,-2782 1269.5,-2810 1445.5,-2810 1445.5,-2782 1269.5,-2782"/>
-<text text-anchor="start" x="1276.5" y="-2793.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Jan Chwedeńczuk (12)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1269.5,-2761 1269.5,-2782 1445.5,-2782 1445.5,-2761 1269.5,-2761"/>
-<text text-anchor="start" x="1274.5" y="-2770" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2022–2026</text>
-<text text-anchor="start" x="1275.5" y="-2748" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2007</text>
-<text text-anchor="start" x="1275.5" y="-2738.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Uniwersytet Warszawski, Wydział</text>
-<text text-anchor="start" x="1275.5" y="-2729.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Fizyki</text>
-<text text-anchor="start" x="1275.5" y="-2720.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Marek Trippenbach</text>
-<polygon fill="none" stroke="#e0b48c" points="1268.5,-2711 1268.5,-2811 1458.5,-2811 1458.5,-2711 1268.5,-2711"/>
+<polygon fill="#ffffff" stroke="transparent" points="1329.5,-2711 1329.5,-2811 1519.5,-2811 1519.5,-2711 1329.5,-2711"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="1330.5,-2782 1330.5,-2810 1506.5,-2810 1506.5,-2782 1330.5,-2782"/>
+<text text-anchor="start" x="1337.5" y="-2793.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Jan Chwedeńczuk (12)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1330.5,-2761 1330.5,-2782 1506.5,-2782 1506.5,-2761 1330.5,-2761"/>
+<text text-anchor="start" x="1335.5" y="-2770" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2022–2026</text>
+<text text-anchor="start" x="1336.5" y="-2748" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2007</text>
+<text text-anchor="start" x="1336.5" y="-2738.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Uniwersytet Warszawski, Wydział</text>
+<text text-anchor="start" x="1336.5" y="-2729.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Fizyki</text>
+<text text-anchor="start" x="1336.5" y="-2720.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Marek Trippenbach</text>
+<polygon fill="none" stroke="#e0b48c" points="1329.5,-2711 1329.5,-2811 1519.5,-2811 1519.5,-2711 1329.5,-2711"/>
 </a>
 </g>
 </g>
@@ -1442,17 +1448,17 @@
 <g id="node55" class="node co" data-id="co_e_witkowska" data-name="Emilia Witkowska">
 <title>co_e_witkowska</title>
 <g id="a_node55"><a xlink:title="Emilia Witkowska">
-<polygon fill="#ffffff" stroke="transparent" points="788.5,-2706.5 788.5,-2815.5 978.5,-2815.5 978.5,-2706.5 788.5,-2706.5"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="789.5,-2786 789.5,-2814 958.5,-2814 958.5,-2786 789.5,-2786"/>
-<text text-anchor="start" x="796.5" y="-2797.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Emilia Witkowska (6)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="789.5,-2765 789.5,-2786 958.5,-2786 958.5,-2765 789.5,-2765"/>
-<text text-anchor="start" x="794.5" y="-2774" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2020–2024</text>
-<text text-anchor="start" x="795.5" y="-2752" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2007</text>
-<text text-anchor="start" x="795.5" y="-2742.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Institute of Physics, Polish</text>
-<text text-anchor="start" x="795.5" y="-2733.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Academy of Sciences (IF PAN),</text>
-<text text-anchor="start" x="795.5" y="-2724.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Warsaw</text>
-<text text-anchor="start" x="795.5" y="-2715.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Mariusz Gajda</text>
-<polygon fill="none" stroke="#e0b48c" points="788.5,-2706.5 788.5,-2815.5 978.5,-2815.5 978.5,-2706.5 788.5,-2706.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="849.5,-2706.5 849.5,-2815.5 1039.5,-2815.5 1039.5,-2706.5 849.5,-2706.5"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="850.5,-2786 850.5,-2814 1019.5,-2814 1019.5,-2786 850.5,-2786"/>
+<text text-anchor="start" x="857.5" y="-2797.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Emilia Witkowska (6)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="850.5,-2765 850.5,-2786 1019.5,-2786 1019.5,-2765 850.5,-2765"/>
+<text text-anchor="start" x="855.5" y="-2774" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2020–2024</text>
+<text text-anchor="start" x="856.5" y="-2752" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2007</text>
+<text text-anchor="start" x="856.5" y="-2742.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Institute of Physics, Polish</text>
+<text text-anchor="start" x="856.5" y="-2733.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Academy of Sciences (IF PAN),</text>
+<text text-anchor="start" x="856.5" y="-2724.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Warsaw</text>
+<text text-anchor="start" x="856.5" y="-2715.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Mariusz Gajda</text>
+<polygon fill="none" stroke="#e0b48c" points="849.5,-2706.5 849.5,-2815.5 1039.5,-2815.5 1039.5,-2706.5 849.5,-2706.5"/>
 </a>
 </g>
 </g>
@@ -1460,17 +1466,17 @@
 <g id="node56" class="node co" data-id="co_t_sowinski" data-name="Tomasz Sowiński">
 <title>co_t_sowinski</title>
 <g id="a_node56"><a xlink:title="Tomasz Sowiński">
-<polygon fill="#ffffff" stroke="transparent" points="1807.5,-2251 1807.5,-2360 1997.5,-2360 1997.5,-2251 1807.5,-2251"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="1808.5,-2330.5 1808.5,-2358.5 1971.5,-2358.5 1971.5,-2330.5 1808.5,-2330.5"/>
-<text text-anchor="start" x="1815.5" y="-2342.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Tomasz Sowiński (4)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1808.5,-2309.5 1808.5,-2330.5 1971.5,-2330.5 1971.5,-2309.5 1808.5,-2309.5"/>
-<text text-anchor="start" x="1813.5" y="-2318.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2018</text>
-<text text-anchor="start" x="1814.5" y="-2296.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2008</text>
-<text text-anchor="start" x="1814.5" y="-2287.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Centrum Fizyki Teoretycznej PAN</text>
-<text text-anchor="start" x="1814.5" y="-2278.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">(Center for Theoretical Physics</text>
-<text text-anchor="start" x="1814.5" y="-2269.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">PAS), Warsaw</text>
-<text text-anchor="start" x="1814.5" y="-2260.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Iwo Białynicki&#45;Birula</text>
-<polygon fill="none" stroke="#e0b48c" points="1807.5,-2251 1807.5,-2360 1997.5,-2360 1997.5,-2251 1807.5,-2251"/>
+<polygon fill="#ffffff" stroke="transparent" points="1800.5,-2251 1800.5,-2360 1990.5,-2360 1990.5,-2251 1800.5,-2251"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="1801.5,-2330.5 1801.5,-2358.5 1964.5,-2358.5 1964.5,-2330.5 1801.5,-2330.5"/>
+<text text-anchor="start" x="1808.5" y="-2342.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Tomasz Sowiński (4)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1801.5,-2309.5 1801.5,-2330.5 1964.5,-2330.5 1964.5,-2309.5 1801.5,-2309.5"/>
+<text text-anchor="start" x="1806.5" y="-2318.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2018</text>
+<text text-anchor="start" x="1807.5" y="-2296.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2008</text>
+<text text-anchor="start" x="1807.5" y="-2287.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Centrum Fizyki Teoretycznej PAN</text>
+<text text-anchor="start" x="1807.5" y="-2278.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">(Center for Theoretical Physics</text>
+<text text-anchor="start" x="1807.5" y="-2269.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">PAS), Warsaw</text>
+<text text-anchor="start" x="1807.5" y="-2260.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Iwo Białynicki&#45;Birula</text>
+<polygon fill="none" stroke="#e0b48c" points="1800.5,-2251 1800.5,-2360 1990.5,-2360 1990.5,-2251 1800.5,-2251"/>
 </a>
 </g>
 </g>
@@ -1478,17 +1484,17 @@
 <g id="node57" class="node co" data-id="co_t_yanes" data-name="Tanausú Hernández-Yanes">
 <title>co_t_yanes</title>
 <g id="a_node57"><a xlink:title="Tanausú Hernández&#45;Yanes">
-<polygon fill="#ffffff" stroke="transparent" points="767,-2936.5 767,-3045.5 1000,-3045.5 1000,-2936.5 767,-2936.5"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="768.5,-3016 768.5,-3044 999.5,-3044 999.5,-3016 768.5,-3016"/>
-<text text-anchor="start" x="775.5" y="-3027.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Tanausú Hernández&#45;Yanes (4)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="768.5,-2995 768.5,-3016 999.5,-3016 999.5,-2995 768.5,-2995"/>
-<text text-anchor="start" x="773.5" y="-3004" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2022–2026</text>
-<text text-anchor="start" x="774.5" y="-2982" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2025</text>
-<text text-anchor="start" x="774.5" y="-2972.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Institute of Physics, Polish</text>
-<text text-anchor="start" x="774.5" y="-2963.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Academy of Sciences (IF PAN),</text>
-<text text-anchor="start" x="774.5" y="-2954.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Warsaw</text>
-<text text-anchor="start" x="774.5" y="-2945.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Emilia Witkowska</text>
-<polygon fill="none" stroke="#e0b48c" points="767,-2936.5 767,-3045.5 1000,-3045.5 1000,-2936.5 767,-2936.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="828,-2936.5 828,-3045.5 1061,-3045.5 1061,-2936.5 828,-2936.5"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="829.5,-3016 829.5,-3044 1060.5,-3044 1060.5,-3016 829.5,-3016"/>
+<text text-anchor="start" x="836.5" y="-3027.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Tanausú Hernández&#45;Yanes (4)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="829.5,-2995 829.5,-3016 1060.5,-3016 1060.5,-2995 829.5,-2995"/>
+<text text-anchor="start" x="834.5" y="-3004" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2022–2026</text>
+<text text-anchor="start" x="835.5" y="-2982" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2025</text>
+<text text-anchor="start" x="835.5" y="-2972.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Institute of Physics, Polish</text>
+<text text-anchor="start" x="835.5" y="-2963.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Academy of Sciences (IF PAN),</text>
+<text text-anchor="start" x="835.5" y="-2954.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Warsaw</text>
+<text text-anchor="start" x="835.5" y="-2945.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Emilia Witkowska</text>
+<polygon fill="none" stroke="#e0b48c" points="828,-2936.5 828,-3045.5 1061,-3045.5 1061,-2936.5 828,-2936.5"/>
 </a>
 </g>
 </g>
@@ -1496,18 +1502,18 @@
 <g id="node58" class="node co" data-id="co_g_mieldzioc" data-name="Grzegorz Rajchel-Mieldzioć">
 <title>co_g_mieldzioc</title>
 <g id="a_node58"><a xlink:title="Grzegorz Rajchel&#45;Mieldzioć">
-<polygon fill="#ffffff" stroke="transparent" points="1029.5,-2700.5 1029.5,-2821.5 1219.5,-2821.5 1219.5,-2700.5 1029.5,-2700.5"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="1030.5,-2780 1030.5,-2820 1197.5,-2820 1197.5,-2780 1030.5,-2780"/>
-<text text-anchor="start" x="1037.5" y="-2803.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Grzegorz</text>
-<text text-anchor="start" x="1037.5" y="-2790.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Rajchel&#45;Mieldzioć (4)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1030.5,-2759 1030.5,-2780 1197.5,-2780 1197.5,-2759 1030.5,-2759"/>
-<text text-anchor="start" x="1035.5" y="-2768" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2024–2026</text>
-<text text-anchor="start" x="1036.5" y="-2746" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2021</text>
-<text text-anchor="start" x="1036.5" y="-2736.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Center for Theoretical Physics,</text>
-<text text-anchor="start" x="1036.5" y="-2727.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Polish Academy of Sciences (CFT</text>
-<text text-anchor="start" x="1036.5" y="-2718.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">PAN), Warsaw</text>
-<text text-anchor="start" x="1036.5" y="-2709.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Karol Życzkowski</text>
-<polygon fill="none" stroke="#e0b48c" points="1029.5,-2700.5 1029.5,-2821.5 1219.5,-2821.5 1219.5,-2700.5 1029.5,-2700.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1090.5,-2700.5 1090.5,-2821.5 1280.5,-2821.5 1280.5,-2700.5 1090.5,-2700.5"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="1091.5,-2780 1091.5,-2820 1258.5,-2820 1258.5,-2780 1091.5,-2780"/>
+<text text-anchor="start" x="1098.5" y="-2803.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Grzegorz</text>
+<text text-anchor="start" x="1098.5" y="-2790.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Rajchel&#45;Mieldzioć (4)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1091.5,-2759 1091.5,-2780 1258.5,-2780 1258.5,-2759 1091.5,-2759"/>
+<text text-anchor="start" x="1096.5" y="-2768" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2024–2026</text>
+<text text-anchor="start" x="1097.5" y="-2746" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2021</text>
+<text text-anchor="start" x="1097.5" y="-2736.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Center for Theoretical Physics,</text>
+<text text-anchor="start" x="1097.5" y="-2727.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Polish Academy of Sciences (CFT</text>
+<text text-anchor="start" x="1097.5" y="-2718.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">PAN), Warsaw</text>
+<text text-anchor="start" x="1097.5" y="-2709.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Karol Życzkowski</text>
+<polygon fill="none" stroke="#e0b48c" points="1090.5,-2700.5 1090.5,-2821.5 1280.5,-2821.5 1280.5,-2700.5 1090.5,-2700.5"/>
 </a>
 </g>
 </g>
@@ -1515,18 +1521,18 @@
 <g id="node59" class="node co" data-id="co_a_kosior" data-name="Arkadiusz Kosior">
 <title>co_a_kosior</title>
 <g id="a_node59"><a xlink:title="Arkadiusz Kosior">
-<polygon fill="#ffffff" stroke="transparent" points="1505.5,-2932 1505.5,-3050 1695.5,-3050 1695.5,-2932 1505.5,-2932"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="1506.5,-3021 1506.5,-3049 1669.5,-3049 1669.5,-3021 1506.5,-3021"/>
-<text text-anchor="start" x="1513.5" y="-3032.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Arkadiusz Kosior (3)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1506.5,-3000 1506.5,-3021 1669.5,-3021 1669.5,-3000 1506.5,-3000"/>
-<text text-anchor="start" x="1511.5" y="-3009" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2015–2023</text>
-<text text-anchor="start" x="1512.5" y="-2987" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2016</text>
-<text text-anchor="start" x="1512.5" y="-2977.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Uniwersytet Jagielloński, Wydział</text>
-<text text-anchor="start" x="1512.5" y="-2968.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Fizyki, Astronomii i Informatyki</text>
-<text text-anchor="start" x="1512.5" y="-2959.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Stosowanej, Instytut Fizyki im. M.</text>
-<text text-anchor="start" x="1512.5" y="-2950.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Smoluchowskiego</text>
-<text text-anchor="start" x="1512.5" y="-2941.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Krzysztof Sacha</text>
-<polygon fill="none" stroke="#e0b48c" points="1505.5,-2932 1505.5,-3050 1695.5,-3050 1695.5,-2932 1505.5,-2932"/>
+<polygon fill="#ffffff" stroke="transparent" points="1566.5,-2932 1566.5,-3050 1756.5,-3050 1756.5,-2932 1566.5,-2932"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="1567.5,-3021 1567.5,-3049 1730.5,-3049 1730.5,-3021 1567.5,-3021"/>
+<text text-anchor="start" x="1574.5" y="-3032.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Arkadiusz Kosior (3)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1567.5,-3000 1567.5,-3021 1730.5,-3021 1730.5,-3000 1567.5,-3000"/>
+<text text-anchor="start" x="1572.5" y="-3009" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2015–2023</text>
+<text text-anchor="start" x="1573.5" y="-2987" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2016</text>
+<text text-anchor="start" x="1573.5" y="-2977.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Uniwersytet Jagielloński, Wydział</text>
+<text text-anchor="start" x="1573.5" y="-2968.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Fizyki, Astronomii i Informatyki</text>
+<text text-anchor="start" x="1573.5" y="-2959.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Stosowanej, Instytut Fizyki im. M.</text>
+<text text-anchor="start" x="1573.5" y="-2950.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Smoluchowskiego</text>
+<text text-anchor="start" x="1573.5" y="-2941.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Krzysztof Sacha</text>
+<polygon fill="none" stroke="#e0b48c" points="1566.5,-2932 1566.5,-3050 1756.5,-3050 1756.5,-2932 1566.5,-2932"/>
 </a>
 </g>
 </g>
@@ -1534,17 +1540,17 @@
 <g id="node60" class="node co" data-id="co_m_gajda" data-name="Mariusz Gajda">
 <title>co_m_gajda</title>
 <g id="a_node60"><a xlink:title="Mariusz Gajda">
-<polygon fill="#ffffff" stroke="transparent" points="788.5,-2470 788.5,-2579 978.5,-2579 978.5,-2470 788.5,-2470"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="789.5,-2549.5 789.5,-2577.5 940.5,-2577.5 940.5,-2549.5 789.5,-2549.5"/>
-<text text-anchor="start" x="796.5" y="-2561.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Mariusz Gajda (2)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="789.5,-2528.5 789.5,-2549.5 940.5,-2549.5 940.5,-2528.5 789.5,-2528.5"/>
-<text text-anchor="start" x="794.5" y="-2537.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2022–2023</text>
-<text text-anchor="start" x="795.5" y="-2515.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 1986</text>
-<text text-anchor="start" x="795.5" y="-2506.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Institute of Physics, Polish</text>
-<text text-anchor="start" x="795.5" y="-2497.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Academy of Sciences (IF PAN),</text>
-<text text-anchor="start" x="795.5" y="-2488.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Warsaw</text>
-<text text-anchor="start" x="795.5" y="-2479.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Jan Mostowski</text>
-<polygon fill="none" stroke="#e0b48c" points="788.5,-2470 788.5,-2579 978.5,-2579 978.5,-2470 788.5,-2470"/>
+<polygon fill="#ffffff" stroke="transparent" points="849.5,-2470 849.5,-2579 1039.5,-2579 1039.5,-2470 849.5,-2470"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="850.5,-2549.5 850.5,-2577.5 1001.5,-2577.5 1001.5,-2549.5 850.5,-2549.5"/>
+<text text-anchor="start" x="857.5" y="-2561.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Mariusz Gajda (2)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="850.5,-2528.5 850.5,-2549.5 1001.5,-2549.5 1001.5,-2528.5 850.5,-2528.5"/>
+<text text-anchor="start" x="855.5" y="-2537.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2022–2023</text>
+<text text-anchor="start" x="856.5" y="-2515.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 1986</text>
+<text text-anchor="start" x="856.5" y="-2506.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Institute of Physics, Polish</text>
+<text text-anchor="start" x="856.5" y="-2497.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Academy of Sciences (IF PAN),</text>
+<text text-anchor="start" x="856.5" y="-2488.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Warsaw</text>
+<text text-anchor="start" x="856.5" y="-2479.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Jan Mostowski</text>
+<polygon fill="none" stroke="#e0b48c" points="849.5,-2470 849.5,-2579 1039.5,-2579 1039.5,-2470 849.5,-2470"/>
 </a>
 </g>
 </g>
@@ -1552,15 +1558,15 @@
 <g id="node61" class="node st" data-id="co_a_srivastava" data-name="Anubhav Kumar Srivastava">
 <title>co_a_srivastava</title>
 <g id="a_node61"><a xlink:title="Anubhav Kumar Srivastava">
-<polygon fill="#ffffff" stroke="transparent" points="1885,-3136 1885,-3227 2124,-3227 2124,-3136 1885,-3136"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="1886.5,-3197.5 1886.5,-3225.5 2123.5,-3225.5 2123.5,-3197.5 1886.5,-3197.5"/>
-<text text-anchor="start" x="1893.5" y="-3209.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Anubhav Kumar Srivastava (2)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1886.5,-3176.5 1886.5,-3197.5 2123.5,-3197.5 2123.5,-3176.5 1886.5,-3176.5"/>
-<text text-anchor="start" x="1891.5" y="-3185.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2024–2025</text>
-<text text-anchor="start" x="1892.5" y="-3163.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2026</text>
-<text text-anchor="start" x="1892.5" y="-3154.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO – The Institute of Photonic</text>
-<text text-anchor="start" x="1892.5" y="-3145.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Sciences, Barcelona</text>
-<polygon fill="none" stroke="#e0b48c" points="1885,-3136 1885,-3227 2124,-3227 2124,-3136 1885,-3136"/>
+<polygon fill="#ffffff" stroke="transparent" points="1946,-3136 1946,-3227 2185,-3227 2185,-3136 1946,-3136"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="1947.5,-3197.5 1947.5,-3225.5 2184.5,-3225.5 2184.5,-3197.5 1947.5,-3197.5"/>
+<text text-anchor="start" x="1954.5" y="-3209.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Anubhav Kumar Srivastava (2)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1947.5,-3176.5 1947.5,-3197.5 2184.5,-3197.5 2184.5,-3176.5 1947.5,-3176.5"/>
+<text text-anchor="start" x="1952.5" y="-3185.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2024–2025</text>
+<text text-anchor="start" x="1953.5" y="-3163.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2026</text>
+<text text-anchor="start" x="1953.5" y="-3154.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO – The Institute of Photonic</text>
+<text text-anchor="start" x="1953.5" y="-3145.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Sciences, Barcelona</text>
+<polygon fill="none" stroke="#e0b48c" points="1946,-3136 1946,-3227 2185,-3227 2185,-3136 1946,-3136"/>
 </a>
 </g>
 </g>
@@ -1568,17 +1574,17 @@
 <g id="node62" class="node co" data-id="co_p_sierant" data-name="Piotr Sierant">
 <title>co_p_sierant</title>
 <g id="a_node62"><a xlink:title="Piotr Sierant">
-<polygon fill="#ffffff" stroke="transparent" points="1505.5,-2706.5 1505.5,-2815.5 1695.5,-2815.5 1695.5,-2706.5 1505.5,-2706.5"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="1506.5,-2786 1506.5,-2814 1675.5,-2814 1675.5,-2786 1506.5,-2786"/>
-<text text-anchor="start" x="1513.5" y="-2797.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Piotr Sierant (2)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1506.5,-2765 1506.5,-2786 1675.5,-2786 1675.5,-2765 1506.5,-2765"/>
-<text text-anchor="start" x="1511.5" y="-2774" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025–2026</text>
-<text text-anchor="start" x="1512.5" y="-2752" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2019</text>
-<text text-anchor="start" x="1512.5" y="-2742.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Jagiellonian University, Faculty</text>
-<text text-anchor="start" x="1512.5" y="-2733.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">of Physics, Astronomy and Applied</text>
-<text text-anchor="start" x="1512.5" y="-2724.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Computer Science, Kraków</text>
-<text text-anchor="start" x="1512.5" y="-2715.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Jakub Zakrzewski</text>
-<polygon fill="none" stroke="#e0b48c" points="1505.5,-2706.5 1505.5,-2815.5 1695.5,-2815.5 1695.5,-2706.5 1505.5,-2706.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1566.5,-2706.5 1566.5,-2815.5 1756.5,-2815.5 1756.5,-2706.5 1566.5,-2706.5"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="1567.5,-2786 1567.5,-2814 1736.5,-2814 1736.5,-2786 1567.5,-2786"/>
+<text text-anchor="start" x="1574.5" y="-2797.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Piotr Sierant (2)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1567.5,-2765 1567.5,-2786 1736.5,-2786 1736.5,-2765 1567.5,-2765"/>
+<text text-anchor="start" x="1572.5" y="-2774" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025–2026</text>
+<text text-anchor="start" x="1573.5" y="-2752" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD · 2019</text>
+<text text-anchor="start" x="1573.5" y="-2742.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Jagiellonian University, Faculty</text>
+<text text-anchor="start" x="1573.5" y="-2733.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">of Physics, Astronomy and Applied</text>
+<text text-anchor="start" x="1573.5" y="-2724.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Computer Science, Kraków</text>
+<text text-anchor="start" x="1573.5" y="-2715.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Jakub Zakrzewski</text>
+<polygon fill="none" stroke="#e0b48c" points="1566.5,-2706.5 1566.5,-2815.5 1756.5,-2815.5 1756.5,-2706.5 1566.5,-2706.5"/>
 </a>
 </g>
 </g>
@@ -1586,16 +1592,16 @@
 <g id="node63" class="node co" data-id="co_p_wysocki" data-name="Piotr Wysocki">
 <title>co_p_wysocki</title>
 <g id="a_node63"><a xlink:title="Piotr Wysocki">
-<polygon fill="#ffffff" stroke="transparent" points="1268.5,-2941 1268.5,-3041 1458.5,-3041 1458.5,-2941 1268.5,-2941"/>
-<polygon fill="#fdf1e6" stroke="transparent" points="1269.5,-3012 1269.5,-3040 1425.5,-3040 1425.5,-3012 1269.5,-3012"/>
-<text text-anchor="start" x="1276.5" y="-3023.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Piotr Wysocki (2)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="1269.5,-2991 1269.5,-3012 1425.5,-3012 1425.5,-2991 1269.5,-2991"/>
-<text text-anchor="start" x="1274.5" y="-3000" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025–2026</text>
-<text text-anchor="start" x="1275.5" y="-2978" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc</text>
-<text text-anchor="start" x="1275.5" y="-2968.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">University of Warsaw, Faculty of</text>
-<text text-anchor="start" x="1275.5" y="-2959.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Physics</text>
-<text text-anchor="start" x="1275.5" y="-2950.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Jan Chwedeńczuk</text>
-<polygon fill="none" stroke="#e0b48c" points="1268.5,-2941 1268.5,-3041 1458.5,-3041 1458.5,-2941 1268.5,-2941"/>
+<polygon fill="#ffffff" stroke="transparent" points="1329.5,-2941 1329.5,-3041 1519.5,-3041 1519.5,-2941 1329.5,-2941"/>
+<polygon fill="#fdf1e6" stroke="transparent" points="1330.5,-3012 1330.5,-3040 1486.5,-3040 1486.5,-3012 1330.5,-3012"/>
+<text text-anchor="start" x="1337.5" y="-3023.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Piotr Wysocki (2)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="1330.5,-2991 1330.5,-3012 1486.5,-3012 1486.5,-2991 1330.5,-2991"/>
+<text text-anchor="start" x="1335.5" y="-3000" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025–2026</text>
+<text text-anchor="start" x="1336.5" y="-2978" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc</text>
+<text text-anchor="start" x="1336.5" y="-2968.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">University of Warsaw, Faculty of</text>
+<text text-anchor="start" x="1336.5" y="-2959.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Physics</text>
+<text text-anchor="start" x="1336.5" y="-2950.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Jan Chwedeńczuk</text>
+<polygon fill="none" stroke="#e0b48c" points="1329.5,-2941 1329.5,-3041 1519.5,-3041 1519.5,-2941 1329.5,-2941"/>
 </a>
 </g>
 </g>
@@ -1603,14 +1609,14 @@
 <g id="node64" class="node st" data-id="dutkiewicz" data-name="Kamil Dutkiewicz">
 <title>dutkiewicz</title>
 <g id="a_node64"><a xlink:title="Kamil Dutkiewicz">
-<polygon fill="#ffffff" stroke="transparent" points="2551.5,-3779 2551.5,-3861 2741.5,-3861 2741.5,-3779 2551.5,-3779"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="2552.5,-3832 2552.5,-3860 2717.5,-3860 2717.5,-3832 2552.5,-3832"/>
-<text text-anchor="start" x="2559.5" y="-3843.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Kamil Dutkiewicz (1)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="2552.5,-3811 2552.5,-3832 2717.5,-3832 2717.5,-3811 2552.5,-3811"/>
-<text text-anchor="start" x="2557.5" y="-3820" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2026</text>
-<text text-anchor="start" x="2558.5" y="-3798" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2025</text>
-<text text-anchor="start" x="2558.5" y="-3788.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and University of Warsaw</text>
-<polygon fill="none" stroke="#e0b48c" points="2551.5,-3779 2551.5,-3861 2741.5,-3861 2741.5,-3779 2551.5,-3779"/>
+<polygon fill="#ffffff" stroke="transparent" points="2612.5,-3779 2612.5,-3861 2802.5,-3861 2802.5,-3779 2612.5,-3779"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="2613.5,-3832 2613.5,-3860 2778.5,-3860 2778.5,-3832 2613.5,-3832"/>
+<text text-anchor="start" x="2620.5" y="-3843.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Kamil Dutkiewicz (1)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="2613.5,-3811 2613.5,-3832 2778.5,-3832 2778.5,-3811 2613.5,-3811"/>
+<text text-anchor="start" x="2618.5" y="-3820" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2026</text>
+<text text-anchor="start" x="2619.5" y="-3798" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2025</text>
+<text text-anchor="start" x="2619.5" y="-3788.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and University of Warsaw</text>
+<polygon fill="none" stroke="#e0b48c" points="2612.5,-3779 2612.5,-3861 2802.5,-3861 2802.5,-3779 2612.5,-3779"/>
 </a>
 </g>
 </g>
@@ -1618,16 +1624,16 @@
 <g id="node65" class="node st" data-id="narvaez" data-name="Roberto Narváez Hernández">
 <title>narvaez</title>
 <g id="a_node65"><a xlink:title="Roberto Narváez Hernández">
-<polygon fill="#ffffff" stroke="transparent" points="2551.5,-3604 2551.5,-3707 2741.5,-3707 2741.5,-3604 2551.5,-3604"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="2552.5,-3665.5 2552.5,-3705.5 2704.5,-3705.5 2704.5,-3665.5 2552.5,-3665.5"/>
-<text text-anchor="start" x="2559.5" y="-3689.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Roberto Narváez</text>
-<text text-anchor="start" x="2568.5" y="-3676.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Hernández (1)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="2552.5,-3644.5 2552.5,-3665.5 2704.5,-3665.5 2704.5,-3644.5 2552.5,-3644.5"/>
-<text text-anchor="start" x="2557.5" y="-3653.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025</text>
-<text text-anchor="start" x="2558.5" y="-3631.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2024</text>
-<text text-anchor="start" x="2558.5" y="-3622.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and Karlsruhe Institute of</text>
-<text text-anchor="start" x="2558.5" y="-3613.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Technology</text>
-<polygon fill="none" stroke="#e0b48c" points="2551.5,-3604 2551.5,-3707 2741.5,-3707 2741.5,-3604 2551.5,-3604"/>
+<polygon fill="#ffffff" stroke="transparent" points="2612.5,-3604 2612.5,-3707 2802.5,-3707 2802.5,-3604 2612.5,-3604"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="2613.5,-3665.5 2613.5,-3705.5 2765.5,-3705.5 2765.5,-3665.5 2613.5,-3665.5"/>
+<text text-anchor="start" x="2620.5" y="-3689.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Roberto Narváez</text>
+<text text-anchor="start" x="2629.5" y="-3676.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Hernández (1)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="2613.5,-3644.5 2613.5,-3665.5 2765.5,-3665.5 2765.5,-3644.5 2613.5,-3644.5"/>
+<text text-anchor="start" x="2618.5" y="-3653.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025</text>
+<text text-anchor="start" x="2619.5" y="-3631.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2024</text>
+<text text-anchor="start" x="2619.5" y="-3622.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and Karlsruhe Institute of</text>
+<text text-anchor="start" x="2619.5" y="-3613.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Technology</text>
+<polygon fill="none" stroke="#e0b48c" points="2612.5,-3604 2612.5,-3707 2802.5,-3707 2802.5,-3604 2612.5,-3604"/>
 </a>
 </g>
 </g>
@@ -1635,13 +1641,13 @@
 <g id="node66" class="node st" data-id="pascual" data-name="David Pascual Solis">
 <title>pascual</title>
 <g id="a_node66"><a xlink:title="David Pascual Solis">
-<polygon fill="#ffffff" stroke="transparent" points="2551.5,-3299 2551.5,-3369 2741.5,-3369 2741.5,-3299 2551.5,-3299"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="2552.5,-3340 2552.5,-3368 2707.5,-3368 2707.5,-3340 2552.5,-3340"/>
-<text text-anchor="start" x="2559.5" y="-3351.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">David Pascual Solis</text>
-<text text-anchor="start" x="2558.5" y="-3327" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2023</text>
-<text text-anchor="start" x="2558.5" y="-3317.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and UPC Universitat</text>
-<text text-anchor="start" x="2558.5" y="-3308.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Politècnica de Catalunya</text>
-<polygon fill="none" stroke="#e0b48c" points="2551.5,-3299 2551.5,-3369 2741.5,-3369 2741.5,-3299 2551.5,-3299"/>
+<polygon fill="#ffffff" stroke="transparent" points="2612.5,-3299 2612.5,-3369 2802.5,-3369 2802.5,-3299 2612.5,-3299"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="2613.5,-3340 2613.5,-3368 2768.5,-3368 2768.5,-3340 2613.5,-3340"/>
+<text text-anchor="start" x="2620.5" y="-3351.6" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">David Pascual Solis</text>
+<text text-anchor="start" x="2619.5" y="-3327" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2023</text>
+<text text-anchor="start" x="2619.5" y="-3317.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and UPC Universitat</text>
+<text text-anchor="start" x="2619.5" y="-3308.8" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Politècnica de Catalunya</text>
+<polygon fill="none" stroke="#e0b48c" points="2612.5,-3299 2612.5,-3369 2802.5,-3369 2802.5,-3299 2612.5,-3299"/>
 </a>
 </g>
 </g>
@@ -1649,15 +1655,15 @@
 <g id="node67" class="node st" data-id="liu" data-name="Yingjian Liu">
 <title>liu</title>
 <g id="a_node67"><a xlink:title="Yingjian Liu">
-<polygon fill="#ffffff" stroke="transparent" points="2551.5,-3441 2551.5,-3532 2741.5,-3532 2741.5,-3441 2551.5,-3441"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="2552.5,-3502.5 2552.5,-3530.5 2704.5,-3530.5 2704.5,-3502.5 2552.5,-3502.5"/>
-<text text-anchor="start" x="2559.5" y="-3514.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Yingjian Liu (1)</text>
-<polygon fill="#fde3cc" stroke="transparent" points="2552.5,-3481.5 2552.5,-3502.5 2704.5,-3502.5 2704.5,-3481.5 2552.5,-3481.5"/>
-<text text-anchor="start" x="2557.5" y="-3490.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025</text>
-<text text-anchor="start" x="2558.5" y="-3468.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2023</text>
-<text text-anchor="start" x="2558.5" y="-3459.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and Karlsruhe Institute of</text>
-<text text-anchor="start" x="2558.5" y="-3450.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Technology</text>
-<polygon fill="none" stroke="#e0b48c" points="2551.5,-3441 2551.5,-3532 2741.5,-3532 2741.5,-3441 2551.5,-3441"/>
+<polygon fill="#ffffff" stroke="transparent" points="2612.5,-3441 2612.5,-3532 2802.5,-3532 2802.5,-3441 2612.5,-3441"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="2613.5,-3502.5 2613.5,-3530.5 2765.5,-3530.5 2765.5,-3502.5 2613.5,-3502.5"/>
+<text text-anchor="start" x="2620.5" y="-3514.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Yingjian Liu (1)</text>
+<polygon fill="#fde3cc" stroke="transparent" points="2613.5,-3481.5 2613.5,-3502.5 2765.5,-3502.5 2765.5,-3481.5 2613.5,-3481.5"/>
+<text text-anchor="start" x="2618.5" y="-3490.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00" fill="#8a3d00">co&#45;author · 2025</text>
+<text text-anchor="start" x="2619.5" y="-3468.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2023</text>
+<text text-anchor="start" x="2619.5" y="-3459.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and Karlsruhe Institute of</text>
+<text text-anchor="start" x="2619.5" y="-3450.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Technology</text>
+<polygon fill="none" stroke="#e0b48c" points="2612.5,-3441 2612.5,-3532 2802.5,-3532 2802.5,-3441 2612.5,-3441"/>
 </a>
 </g>
 </g>
@@ -1665,12 +1671,12 @@
 <g id="node68" class="node st" data-id="gupta" data-name="Sabhyata Gupta">
 <title>gupta</title>
 <g id="a_node68"><a xlink:title="Sabhyata Gupta">
-<polygon fill="#ffffff" stroke="transparent" points="2551.5,-3151 2551.5,-3212 2741.5,-3212 2741.5,-3151 2551.5,-3151"/>
-<polygon fill="#e9f1e4" stroke="transparent" points="2552.5,-3182.5 2552.5,-3210.5 2712.5,-3210.5 2712.5,-3182.5 2552.5,-3182.5"/>
-<text text-anchor="start" x="2559.5" y="-3194.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Sabhyata Gupta</text>
-<text text-anchor="start" x="2558.5" y="-3169.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2022</text>
-<text text-anchor="start" x="2558.5" y="-3160.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and University of Barcelona</text>
-<polygon fill="none" stroke="#e0b48c" points="2551.5,-3151 2551.5,-3212 2741.5,-3212 2741.5,-3151 2551.5,-3151"/>
+<polygon fill="#ffffff" stroke="transparent" points="2612.5,-3151 2612.5,-3212 2802.5,-3212 2802.5,-3151 2612.5,-3151"/>
+<polygon fill="#e9f1e4" stroke="transparent" points="2613.5,-3182.5 2613.5,-3210.5 2773.5,-3210.5 2773.5,-3182.5 2613.5,-3182.5"/>
+<text text-anchor="start" x="2620.5" y="-3194.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Sabhyata Gupta</text>
+<text text-anchor="start" x="2619.5" y="-3169.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">MSc · 2022</text>
+<text text-anchor="start" x="2619.5" y="-3160.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">ICFO and University of Barcelona</text>
+<polygon fill="none" stroke="#e0b48c" points="2612.5,-3151 2612.5,-3212 2802.5,-3212 2802.5,-3151 2612.5,-3151"/>
 </a>
 </g>
 </g>
@@ -1678,15 +1684,15 @@
 <g id="node69" class="node via" data-id="trippenbach" data-name="Marek Trippenbach">
 <title>trippenbach</title>
 <g id="a_node69"><a xlink:title="Marek Trippenbach">
-<polygon fill="#ffffff" stroke="transparent" points="1270.5,-2480.5 1270.5,-2568.5 1460.5,-2568.5 1460.5,-2480.5 1270.5,-2480.5"/>
-<polygon fill="#eef0f2" stroke="transparent" points="1271.5,-2539.5 1271.5,-2567.5 1431.5,-2567.5 1431.5,-2539.5 1271.5,-2539.5"/>
-<text text-anchor="start" x="1278.5" y="-2551.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Marek Trippenbach</text>
-<text text-anchor="start" x="1277.5" y="-2526.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD</text>
-<text text-anchor="start" x="1277.5" y="-2517.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Center for Theoretical Physics,</text>
-<text text-anchor="start" x="1277.5" y="-2508.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Polish Academy of Sciences (CFT</text>
-<text text-anchor="start" x="1277.5" y="-2499.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">PAN), Warsaw</text>
-<text text-anchor="start" x="1277.5" y="-2490.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Kazimierz Rzążewski</text>
-<polygon fill="none" stroke="#e0b48c" points="1270.5,-2480.5 1270.5,-2568.5 1460.5,-2568.5 1460.5,-2480.5 1270.5,-2480.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1331.5,-2480.5 1331.5,-2568.5 1521.5,-2568.5 1521.5,-2480.5 1331.5,-2480.5"/>
+<polygon fill="#eef0f2" stroke="transparent" points="1332.5,-2539.5 1332.5,-2567.5 1492.5,-2567.5 1492.5,-2539.5 1332.5,-2539.5"/>
+<text text-anchor="start" x="1339.5" y="-2551.1" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="13.00">Marek Trippenbach</text>
+<text text-anchor="start" x="1338.5" y="-2526.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="10.00">PhD</text>
+<text text-anchor="start" x="1338.5" y="-2517.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Center for Theoretical Physics,</text>
+<text text-anchor="start" x="1338.5" y="-2508.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">Polish Academy of Sciences (CFT</text>
+<text text-anchor="start" x="1338.5" y="-2499.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">PAN), Warsaw</text>
+<text text-anchor="start" x="1338.5" y="-2490.3" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.00" fill="#5d646d">supervisor: Kazimierz Rzążewski</text>
+<polygon fill="none" stroke="#e0b48c" points="1331.5,-2480.5 1331.5,-2568.5 1521.5,-2568.5 1521.5,-2480.5 1331.5,-2480.5"/>
 </a>
 </g>
 </g>
@@ -1694,15 +1700,15 @@
 <g id="node70" class="node lin" data-id="einstein" data-name="Albert Einstein">
 <title>einstein</title>
 <g id="a_node70"><a xlink:title="Albert Einstein">
-<polygon fill="#ffffff" stroke="transparent" points="1041,-1588.5 1041,-1699.5 1324,-1699.5 1324,-1588.5 1041,-1588.5"/>
-<polygon fill="#e8eef6" stroke="transparent" points="1042.5,-1661 1042.5,-1698 1323.5,-1698 1323.5,-1661 1042.5,-1661"/>
-<text text-anchor="start" x="1052.5" y="-1677" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Albert Einstein</text>
-<polygon fill="#fff1bb" stroke="transparent" points="1042.5,-1637 1042.5,-1661 1323.5,-1661 1323.5,-1637 1042.5,-1637"/>
-<text text-anchor="start" x="1048.5" y="-1647.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#785400">★ Nobel Prize in Physics 1921</text>
-<text text-anchor="start" x="1050.5" y="-1621.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">Dr. phil. · 1905</text>
-<text text-anchor="start" x="1050.5" y="-1610.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Eine neue Bestimmung der Moleküldimensionen</text>
-<text text-anchor="start" x="1050.5" y="-1600" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Universität Zürich</text>
-<polygon fill="none" stroke="#b9c9cd" points="1041,-1588.5 1041,-1699.5 1324,-1699.5 1324,-1588.5 1041,-1588.5"/>
+<polygon fill="#ffffff" stroke="transparent" points="1048,-1588.5 1048,-1699.5 1331,-1699.5 1331,-1588.5 1048,-1588.5"/>
+<polygon fill="#e8eef6" stroke="transparent" points="1049.5,-1661 1049.5,-1698 1330.5,-1698 1330.5,-1661 1049.5,-1661"/>
+<text text-anchor="start" x="1059.5" y="-1677" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Albert Einstein</text>
+<polygon fill="#fff1bb" stroke="transparent" points="1049.5,-1637 1049.5,-1661 1330.5,-1661 1330.5,-1637 1049.5,-1637"/>
+<text text-anchor="start" x="1055.5" y="-1647.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00" fill="#785400">★ Nobel Prize in Physics 1921</text>
+<text text-anchor="start" x="1057.5" y="-1621.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">Dr. phil. · 1905</text>
+<text text-anchor="start" x="1057.5" y="-1610.2" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-style="italic" font-size="11.00">Eine neue Bestimmung der Moleküldimensionen</text>
+<text text-anchor="start" x="1057.5" y="-1600" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Universität Zürich</text>
+<polygon fill="none" stroke="#b9c9cd" points="1048,-1588.5 1048,-1699.5 1331,-1699.5 1331,-1588.5 1048,-1588.5"/>
 </a>
 </g>
 </g>
@@ -1710,12 +1716,12 @@
 <g id="node71" class="node lin" data-id="dohnalik" data-name="Tomasz Dohnalik">
 <title>dohnalik</title>
 <g id="a_node71"><a xlink:title="Tomasz Dohnalik">
-<polygon fill="#ffffff" stroke="transparent" points="1264,-2267 1264,-2344 1515,-2344 1515,-2267 1264,-2267"/>
-<polygon fill="#e6f2ef" stroke="transparent" points="1265.5,-2305.5 1265.5,-2342.5 1514.5,-2342.5 1514.5,-2305.5 1265.5,-2305.5"/>
-<text text-anchor="start" x="1275.5" y="-2321.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Tomasz Dohnalik</text>
-<text text-anchor="start" x="1273.5" y="-2289.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University; MSc supervisor of Jakub</text>
-<text text-anchor="start" x="1290" y="-2278.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Zakrzewski according to Marcin Płodzień</text>
-<polygon fill="none" stroke="#b9c9cd" points="1264,-2267 1264,-2344 1515,-2344 1515,-2267 1264,-2267"/>
+<polygon fill="#ffffff" stroke="transparent" points="1331.5,-2267.5 1331.5,-2343.5 1495.5,-2343.5 1495.5,-2267.5 1331.5,-2267.5"/>
+<polygon fill="#e6f2ef" stroke="transparent" points="1332.5,-2305.5 1332.5,-2342.5 1494.5,-2342.5 1494.5,-2305.5 1332.5,-2305.5"/>
+<text text-anchor="start" x="1342.5" y="-2321.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="15.00">Tomasz Dohnalik</text>
+<text text-anchor="start" x="1340.5" y="-2289.7" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-weight="bold" font-size="11.00">PhD in physics · 1971</text>
+<text text-anchor="start" x="1340.5" y="-2279.5" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="10.00" fill="#5d646d">Jagiellonian University</text>
+<polygon fill="none" stroke="#b9c9cd" points="1331.5,-2267.5 1331.5,-2343.5 1495.5,-2343.5 1495.5,-2267.5 1331.5,-2267.5"/>
 </a>
 </g>
 </g>

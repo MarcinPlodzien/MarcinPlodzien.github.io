@@ -400,8 +400,7 @@
   {
    "id": "dohnalik",
    "name": "Tomasz Dohnalik",
-   "branch": "Sacha / Lewenstein",
-   "note": "Jagiellonian University; MSc supervisor of Jakub Zakrzewski according to Marcin Płodzień"
+   "branch": "Sacha / Lewenstein"
   }
  ],
  "degrees": [
@@ -447,11 +446,11 @@
    "title_original": "",
    "title_language": "",
    "advisor": "Tomasz Dohnalik",
-   "status": "corroborated",
+   "status": "confirmed",
    "source_ids": [
+    "S297",
     "S003",
-    "S004",
-    "S065"
+    "S004"
    ]
   },
   {
@@ -1957,6 +1956,36 @@
    "source_ids": [
     "S296"
    ]
+  },
+  {
+   "id": "D124",
+   "person_id": "dohnalik",
+   "degree_type": "phd",
+   "degree_label": "PhD in physics",
+   "year": "1971",
+   "institution": "Jagiellonian University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "corroborated",
+   "source_ids": [
+    "S297"
+   ]
+  },
+  {
+   "id": "D125",
+   "person_id": "zyczkowski",
+   "degree_type": "master",
+   "degree_label": "MSc in physics",
+   "year": "",
+   "institution": "Jagiellonian University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Tomasz Dohnalik",
+   "status": "confirmed",
+   "source_ids": [
+    "S297"
+   ]
   }
  ],
  "relationships": [
@@ -2999,9 +3028,20 @@
    "to": "zakrzewski",
    "kind": "master",
    "label": "MSc 1981",
-   "status": "user",
+   "status": "confirmed",
    "source_ids": [
-    "S065"
+    "S297"
+   ]
+  },
+  {
+   "id": "R110",
+   "from": "dohnalik",
+   "to": "zyczkowski",
+   "kind": "master",
+   "label": "MSc",
+   "status": "confirmed",
+   "source_ids": [
+    "S297"
    ]
   }
  ],
@@ -4255,6 +4295,11 @@
    "id": "S296",
    "title": "Mathematics Genealogy Project — Albert Einstein, ID 53269: Dr. phil., Universität Zürich 1905; advisors Alfred Kleiner, Heinrich Burkhardt",
    "url": "https://www.mathgenealogy.org/id.php?id=53269"
+  },
+  {
+   "id": "S297",
+   "title": "Tomasz Dohnalik, speech at the renewal of his doctorate after 50 years, Jagiellonian University, 3 November 2021: Jakub Zakrzewski came to him for an MSc thesis in 1981; a year later Karol Życzkowski also wrote his MSc thesis under his supervision",
+   "url": "https://fais.uj.edu.pl/documents/41628/153298419/Profesor-Tomasz-Dohnalik-odnowienie-doktoratu-wystapienie.pdf/8fcd72ab-8051-457a-8c00-99bf32cc9169"
   }
  ],
  "awards": [

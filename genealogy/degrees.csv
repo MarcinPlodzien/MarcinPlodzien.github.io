@@ -1,7 +1,7 @@
 person_id,degree_type,degree_label,year,institution,title_original,title_language,advisor,status,source_ids
 sacha,master,"MSc in physics, with distinction",1995,Jagiellonian University,Jonizacja atomu wodoru fala spolaryzowana kolowo,Polish,Jakub Zakrzewski,confirmed,S001;S002
 sacha,phd,"PhD in physics, with distinction",1998,Jagiellonian University,Hydrogen Atom in Microwave Field,English — version given by the supervisor,Jakub Zakrzewski,corroborated,S001;S002
-zakrzewski,master,"MSc in physics, with distinction",1981,Jagiellonian University,,,Tomasz Dohnalik,corroborated,S003;S004;S065
+zakrzewski,master,"MSc in physics, with distinction",1981,Jagiellonian University,,,Tomasz Dohnalik,confirmed,S297;S003;S004
 zakrzewski,phd,PhD in physics,1985,"Institute of Physics and Department of Theoretical Physics, Polish Academy of Sciences, Warsaw",,,Kazimierz Rzążewski,confirmed,S003;S004;S005
 rzazewski,master,MSc in physics,1966,University of Warsaw,,,,confirmed,S006
 rzazewski,phd,PhD in physics,1972,University of Warsaw,,,Iwo Białynicki-Birula,confirmed,S006
@@ -97,3 +97,5 @@ co_p_sierant,phd,PhD,2019,"Jagiellonian University, Faculty of Physics, Astronom
 co_e_witkowska,phd,PhD,2007,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Metoda pól klasycznych w opisie gazu bozonowego w równowadze termodynamicznej,,Mariusz Gajda,confirmed,S285
 co_p_wysocki,master,MSc,,"University of Warsaw, Faculty of Physics",,,Jan Chwedeńczuk,user,S065
 einstein,phd,Dr. phil.,1905,Universität Zürich,Eine neue Bestimmung der Moleküldimensionen,de,Alfred Kleiner,catalogued,S296
+dohnalik,phd,PhD in physics,1971,Jagiellonian University,,,,corroborated,S297
+zyczkowski,master,MSc in physics,,Jagiellonian University,,,Tomasz Dohnalik,confirmed,S297
