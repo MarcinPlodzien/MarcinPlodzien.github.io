@@ -41,8 +41,9 @@ SKIP = {"Maciej M. Maśka", "Timo Hyart", "Katarzyna Roszak", "Alba Cervera-Lier
         "Wojciech Bruzda", "Ravindra W. Chhajlany", "Giedrius Žlabys", "Antonio Acín", "Enrique Rico",
         "Michał Tomza", "Anna Dawid", "Jessica O. de Almeida", "Mohit Lal Bera", "Tymoteusz Salamon",
         "Tobias Grass",
-        "Jan Major",
-        "Bogdan Damski"}   # not a co-author; stays in the lineage view
+        "Jan Major"}
+NOWHERE = {"Bogdan Damski"}   # left out of every figure and of the published data (author, 2026-12-23)
+SKIP |= NOWHERE
 ONLY_TREE = True   # draw a co-author only when drawn relations link them to Marcin Płodzień's tree
 GRID_COLUMNS = 8           # co-authors without an established lineage link are set in a grid
 ME = "plodzien"
@@ -109,6 +110,7 @@ def phd_line(data):
 def connected(data, with_coauthors=False):
     """Everyone linked to Marcin Płodzień through drawn relations."""
     only_co = set() if with_coauthors else {p["id"] for p in data["people"] if p.get("branch") in ONLY_CO}
+    only_co |= {p["id"] for p in data["people"] if p["name"] in NOWHERE}
     edges = [e for e in visible(data) if e["from"] not in only_co and e["to"] not in only_co]
     nb = defaultdict(set)
     for e in edges:
@@ -369,6 +371,7 @@ def public(data):
     views = [phd_line(data), connected(data), with_coauthors(data)[1]]
     ids = set().union(*(v[0] for v in views))
     ids |= {p["id"] for p in data["people"] if p.get("branch") not in EXTRA}   # the lineage data stays whole
+    ids -= {p["id"] for p in data["people"] if p["name"] in NOWHERE}
     rel = {r["id"] for r in data["relationships"] if r["from"] in ids and r["to"] in ids}
     out = dict(data)
     out["people"] = [p for p in data["people"] if p["id"] in ids]

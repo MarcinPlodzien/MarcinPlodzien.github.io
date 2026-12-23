@@ -207,11 +207,6 @@
    "orcid": "0000-0002-0835-1644"
   },
   {
-   "id": "damski",
-   "name": "Bogdan Damski",
-   "branch": "Side branches from the provided chart"
-  },
-  {
    "id": "zyczkowski",
    "name": "Karol Życzkowski",
    "branch": "Side branches from the provided chart"
@@ -1308,22 +1303,6 @@
    "source_ids": [
     "S073",
     "S074"
-   ]
-  },
-  {
-   "id": "D058",
-   "person_id": "damski",
-   "degree_type": "phd",
-   "degree_label": "PhD",
-   "year": "2003",
-   "institution": "Jagiellonian University",
-   "title_original": "Collective excitations in degenerate quantum gases",
-   "title_language": "en",
-   "advisor": "Jakub Zakrzewski",
-   "status": "confirmed",
-   "source_ids": [
-    "S002",
-    "S075"
    ]
   },
   {
@@ -2480,18 +2459,6 @@
    "status": "confirmed",
    "source_ids": [
     "S066"
-   ]
-  },
-  {
-   "id": "R043",
-   "from": "zakrzewski",
-   "to": "damski",
-   "kind": "phd",
-   "label": "PhD 2003",
-   "status": "confirmed",
-   "source_ids": [
-    "S002",
-    "S075"
    ]
   },
   {
