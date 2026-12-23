@@ -596,6 +596,12 @@
    "id": "einstein",
    "name": "Albert Einstein",
    "branch": "Polish / Cambridge line"
+  },
+  {
+   "id": "dohnalik",
+   "name": "Tomasz Dohnalik",
+   "branch": "Sacha / Lewenstein",
+   "note": "Jagiellonian University; MSc supervisor of Jakub Zakrzewski according to Marcin Płodzień"
   }
  ],
  "degrees": [
@@ -640,11 +646,12 @@
    "institution": "Jagiellonian University",
    "title_original": "",
    "title_language": "",
-   "advisor": "",
+   "advisor": "Tomasz Dohnalik",
    "status": "corroborated",
    "source_ids": [
     "S003",
-    "S004"
+    "S004",
+    "S065"
    ]
   },
   {
@@ -3872,6 +3879,17 @@
     "S293",
     "S294",
     "S295"
+   ]
+  },
+  {
+   "id": "R109",
+   "from": "dohnalik",
+   "to": "zakrzewski",
+   "kind": "master",
+   "label": "MSc 1981",
+   "status": "user",
+   "source_ids": [
+    "S065"
    ]
   }
  ],

@@ -1,7 +1,7 @@
 person_id,degree_type,degree_label,year,institution,title_original,title_language,advisor,status,source_ids
 sacha,master,"MSc in physics, with distinction",1995,Jagiellonian University,Jonizacja atomu wodoru fala spolaryzowana kolowo,Polish,Jakub Zakrzewski,confirmed,S001;S002
 sacha,phd,"PhD in physics, with distinction",1998,Jagiellonian University,Hydrogen Atom in Microwave Field,English — version given by the supervisor,Jakub Zakrzewski,corroborated,S001;S002
-zakrzewski,master,"MSc in physics, with distinction",1981,Jagiellonian University,,,,corroborated,S003;S004
+zakrzewski,master,"MSc in physics, with distinction",1981,Jagiellonian University,,,Tomasz Dohnalik,corroborated,S003;S004;S065
 zakrzewski,phd,PhD in physics,1985,"Institute of Physics and Department of Theoretical Physics, Polish Academy of Sciences, Warsaw",,,Kazimierz Rzążewski,confirmed,S003;S004;S005
 rzazewski,master,MSc in physics,1966,University of Warsaw,,,,confirmed,S006
 rzazewski,phd,PhD in physics,1972,University of Warsaw,,,Iwo Białynicki-Birula,confirmed,S006
