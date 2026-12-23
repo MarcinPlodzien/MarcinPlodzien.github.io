@@ -2083,15 +2083,16 @@
    "id": "D128",
    "person_id": "rubinowicz",
    "degree_type": "phd",
-   "degree_label": "PhD",
+   "degree_label": "Dr. phil.",
    "year": "1914",
    "institution": "University of Czernowitz (Czerniowce)",
-   "title_original": "",
-   "title_language": "",
-   "advisor": "Josef von Geitler",
+   "title_original": "Zur Frage der strengen Lösungen einiger Beugungsprobleme am Keil und Winkelspiegel",
+   "title_language": "German",
+   "advisor": "Josef von Geitler, Arnold Sommerfeld",
    "status": "user",
    "source_ids": [
-    "S298"
+    "S298",
+    "S300"
    ]
   },
   {
@@ -2106,7 +2107,8 @@
    "advisor": "Wojciech Rubinowicz",
    "status": "user",
    "source_ids": [
-    "S298"
+    "S298",
+    "S300"
    ]
   },
   {
@@ -3265,7 +3267,8 @@
    "label": "PhD 1914",
    "status": "user",
    "source_ids": [
-    "S298"
+    "S298",
+    "S300"
    ]
   },
   {
@@ -3276,7 +3279,8 @@
    "label": "PhD 1947",
    "status": "user",
    "source_ids": [
-    "S298"
+    "S298",
+    "S300"
    ]
   },
   {
@@ -3321,6 +3325,17 @@
    "status": "user",
    "source_ids": [
     "S299"
+   ]
+  },
+  {
+   "id": "R119",
+   "from": "sommerfeld",
+   "to": "rubinowicz",
+   "kind": "phd",
+   "label": "PhD 1914, second advisor",
+   "status": "catalogued",
+   "source_ids": [
+    "S300"
    ]
   }
  ],
@@ -4599,6 +4614,11 @@
    "id": "S299",
    "title": "Information from Marcin Płodzień, 23 December 2026: Tomasz Dohnalik wrote his doctorate under Danuta Kunisz",
    "url": ""
+  },
+  {
+   "id": "S300",
+   "title": "Mathematics Genealogy Project id 129233, Wojciech Rubinowicz: Dr. phil. Czernowitz 1914; advisor 1 Josef von Geitler-Armingen, advisor 2 Arnold Sommerfeld; students include Jerzy Rayski (Uniwersytet Warszawski, 1946)",
+   "url": "https://mathgenealogy.org/id.php?id=129233"
   }
  ],
  "awards": [
