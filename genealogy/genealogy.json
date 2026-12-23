@@ -603,6 +603,12 @@
    "branch": "Sacha / Lewenstein"
   },
   {
+   "id": "kunisz",
+   "name": "Danuta Kunisz",
+   "branch": "Sacha / Lewenstein",
+   "note": "Head of the Atomic Optics Department, Jagiellonian University, from 1962"
+  },
+  {
    "id": "hertz",
    "name": "Heinrich Hertz",
    "branch": "Supervisors of co-authors"
@@ -2635,12 +2641,13 @@
    "institution": "Jagiellonian University",
    "title_original": "",
    "title_language": "",
-   "advisor": "",
+   "advisor": "Danuta Kunisz",
    "status": "corroborated",
    "source_ids": [
-    "S297"
+    "S297",
+    "S299"
    ],
-   "note": "Year inferred from the renewal of the doctorate after 50 years in 2021; supervisor not established"
+   "note": "Year inferred from the renewal of the doctorate after 50 years in 2021; supervisor on the author's word (S299)"
   },
   {
    "id": "D125",
@@ -2768,6 +2775,20 @@
     "S298"
    ],
    "note": "From the figure gen_rayski.jpg supplied by the author; independent source still to be found"
+  },
+  {
+   "id": "D133",
+   "person_id": "kunisz",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "",
+   "institution": "",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "",
+   "status": "unknown",
+   "source_ids": [],
+   "note": "Doctorate 1957 according to a 2023 memorial article seen only as a search excerpt; supervisor not established"
   }
  ],
  "relationships": [
@@ -4150,6 +4171,17 @@
    "status": "user",
    "source_ids": [
     "S298"
+   ]
+  },
+  {
+   "id": "R118",
+   "from": "kunisz",
+   "to": "dohnalik",
+   "kind": "phd",
+   "label": "PhD 1971",
+   "status": "user",
+   "source_ids": [
+    "S299"
    ]
   }
  ],
@@ -5642,6 +5674,11 @@
   {
    "id": "S298",
    "title": "Figure of the academic descendants of Jerzy Rayski (file gen_rayski.jpg), supplied by Marcin Płodzień on 23 December 2026; origin of the figure not recorded",
+   "url": ""
+  },
+  {
+   "id": "S299",
+   "title": "Information from Marcin Płodzień, 23 December 2026: Tomasz Dohnalik wrote his doctorate under Danuta Kunisz",
    "url": ""
   }
  ],

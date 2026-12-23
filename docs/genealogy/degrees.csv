@@ -98,7 +98,7 @@ co_j_lenart,phd,"PhD project, in progress",,"Jagiellonian University, Astronomic
 co_e_witkowska,phd,PhD,2007,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Metoda pól klasycznych w opisie gazu bozonowego w równowadze termodynamicznej,,Mariusz Gajda,confirmed,S285
 co_p_wysocki,master,MSc,,"University of Warsaw, Faculty of Physics",,,Jan Chwedeńczuk,user,S065
 einstein,phd,Dr. phil.,1905,Universität Zürich,Eine neue Bestimmung der Moleküldimensionen,de,Alfred Kleiner,catalogued,S296
-dohnalik,phd,PhD in physics,1971,Jagiellonian University,,,,corroborated,S297
+dohnalik,phd,PhD in physics,1971,Jagiellonian University,,,Danuta Kunisz,corroborated,S297;S299
 zyczkowski,master,MSc in physics,,Jagiellonian University,,,Tomasz Dohnalik,confirmed,S297
 hertz,phd,PhD,1880,Friedrich-Wilhelms-Universität zu Berlin,,,Hermann von Helmholtz,user,S298
 geitler,phd,PhD,1893,University of Bonn,,,Heinrich Hertz,user,S298
@@ -107,3 +107,4 @@ rayski,phd,PhD,1947,University of Warsaw,,,Wojciech Rubinowicz,user,S298
 olszewski,phd,PhD,1951,"Nicolaus Copernicus University, Toruń",,,Jerzy Rayski,user,S298
 arodz,phd,PhD,1976,Jagiellonian University,,,Jan Olszewski,user,S298
 sitarz,phd,PhD,1993,Jagiellonian University,,,Henryk Arodź,user,S298
+kunisz,phd,PhD,,,,,,unknown,
