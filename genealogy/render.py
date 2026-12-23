@@ -37,7 +37,7 @@ ALWAYS = set()   # names drawn below the threshold too
 SKIP = {"Maciej M. Maśka", "Timo Hyart", "Katarzyna Roszak", "Alba Cervera-Lierta",
         "Arnau Riera", "Andrés N. Cáliz",   # these two: Qilimanjaro
         "Timothy Heightman", "Marcin M. Wysokiński",
-        "Mažena Mackoit-Sinkevičienė", "Michał Eckstein", "Julia Osęka-Lenart",
+        "Mažena Mackoit-Sinkevičienė",
         "Wojciech Bruzda", "Ravindra W. Chhajlany", "Giedrius Žlabys", "Antonio Acín", "Enrique Rico",
         "Michał Tomza", "Anna Dawid", "Jessica O. de Almeida", "Mohit Lal Bera", "Tymoteusz Salamon",
         "Tobias Grass",

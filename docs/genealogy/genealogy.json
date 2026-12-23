@@ -348,6 +348,16 @@
    "branch": "Students of Marcin Płodzień"
   },
   {
+   "id": "co_m_eckstein",
+   "name": "Michał Eckstein",
+   "branch": "Co-authors"
+  },
+  {
+   "id": "co_j_lenart",
+   "name": "Julia Osęka-Lenart",
+   "branch": "Co-authors"
+  },
+  {
    "id": "co_p_sierant",
    "name": "Piotr Sierant",
    "branch": "Co-authors"
@@ -388,6 +398,11 @@
    "branch": "Supervisors of co-authors"
   },
   {
+   "id": "sitarz",
+   "name": "Andrzej Sitarz",
+   "branch": "Supervisors of co-authors"
+  },
+  {
    "id": "einstein",
    "name": "Albert Einstein",
    "branch": "Polish / Cambridge line"
@@ -396,6 +411,36 @@
    "id": "dohnalik",
    "name": "Tomasz Dohnalik",
    "branch": "Sacha / Lewenstein"
+  },
+  {
+   "id": "hertz",
+   "name": "Heinrich Hertz",
+   "branch": "Supervisors of co-authors"
+  },
+  {
+   "id": "geitler",
+   "name": "Josef von Geitler",
+   "branch": "Supervisors of co-authors"
+  },
+  {
+   "id": "rubinowicz",
+   "name": "Wojciech Rubinowicz",
+   "branch": "Supervisors of co-authors"
+  },
+  {
+   "id": "rayski",
+   "name": "Jerzy Rayski",
+   "branch": "Supervisors of co-authors"
+  },
+  {
+   "id": "olszewski",
+   "name": "Jan Olszewski",
+   "branch": "Supervisors of co-authors"
+  },
+  {
+   "id": "arodz",
+   "name": "Henryk Arodź",
+   "branch": "Supervisors of co-authors"
   }
  ],
  "degrees": [
@@ -1787,6 +1832,22 @@
    ]
   },
   {
+   "id": "D104",
+   "person_id": "co_m_eckstein",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "2014",
+   "institution": "Uniwersytet Jagielloński, Wydział Matematyki i Informatyki, Instytut Matematyki",
+   "title_original": "Spectral action : beyond the almost commutative geometry",
+   "title_language": "",
+   "advisor": "Andrzej Sitarz",
+   "status": "confirmed",
+   "source_ids": [
+    "S271",
+    "S272"
+   ]
+  },
+  {
    "id": "D110",
    "person_id": "dutkiewicz",
    "degree_type": "master",
@@ -1892,6 +1953,21 @@
    ]
   },
   {
+   "id": "D117",
+   "person_id": "co_j_lenart",
+   "degree_type": "phd",
+   "degree_label": "PhD project, in progress",
+   "year": "",
+   "institution": "Jagiellonian University, Astronomical Observatory",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Michał Eckstein",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
    "id": "D118",
    "person_id": "co_e_witkowska",
    "degree_type": "phd",
@@ -1964,6 +2040,111 @@
    "status": "confirmed",
    "source_ids": [
     "S297"
+   ]
+  },
+  {
+   "id": "D126",
+   "person_id": "hertz",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1880",
+   "institution": "Friedrich-Wilhelms-Universität zu Berlin",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Hermann von Helmholtz",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "D127",
+   "person_id": "geitler",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1893",
+   "institution": "University of Bonn",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Heinrich Hertz",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "D128",
+   "person_id": "rubinowicz",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1914",
+   "institution": "University of Czernowitz (Czerniowce)",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Josef von Geitler",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "D129",
+   "person_id": "rayski",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1947",
+   "institution": "University of Warsaw",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Wojciech Rubinowicz",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "D130",
+   "person_id": "olszewski",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1951",
+   "institution": "Nicolaus Copernicus University, Toruń",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Jerzy Rayski",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "D131",
+   "person_id": "arodz",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1976",
+   "institution": "Jagiellonian University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Jan Olszewski",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "D132",
+   "person_id": "sitarz",
+   "degree_type": "phd",
+   "degree_label": "PhD",
+   "year": "1993",
+   "institution": "Jagiellonian University",
+   "title_original": "",
+   "title_language": "",
+   "advisor": "Henryk Arodź",
+   "status": "user",
+   "source_ids": [
+    "S298"
    ]
   }
  ],
@@ -2944,6 +3125,29 @@
    ]
   },
   {
+   "id": "R098",
+   "from": "sitarz",
+   "to": "co_m_eckstein",
+   "kind": "phd",
+   "label": "PhD 2014",
+   "status": "confirmed",
+   "source_ids": [
+    "S271",
+    "S272"
+   ]
+  },
+  {
+   "id": "R100",
+   "from": "co_m_eckstein",
+   "to": "co_j_lenart",
+   "kind": "phd",
+   "label": "PhD, in progress since 2024",
+   "status": "user",
+   "source_ids": [
+    "S064"
+   ]
+  },
+  {
    "id": "R101",
    "from": "mostowski",
    "to": "co_m_gajda",
@@ -3009,6 +3213,83 @@
    "status": "confirmed",
    "source_ids": [
     "S297"
+   ]
+  },
+  {
+   "id": "R111",
+   "from": "helmholtz",
+   "to": "hertz",
+   "kind": "phd",
+   "label": "PhD 1880",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "R112",
+   "from": "hertz",
+   "to": "geitler",
+   "kind": "phd",
+   "label": "PhD 1893",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "R113",
+   "from": "geitler",
+   "to": "rubinowicz",
+   "kind": "phd",
+   "label": "PhD 1914",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "R114",
+   "from": "rubinowicz",
+   "to": "rayski",
+   "kind": "phd",
+   "label": "PhD 1947",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "R115",
+   "from": "rayski",
+   "to": "olszewski",
+   "kind": "phd",
+   "label": "PhD 1951",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "R116",
+   "from": "olszewski",
+   "to": "arodz",
+   "kind": "phd",
+   "label": "PhD 1976",
+   "status": "user",
+   "source_ids": [
+    "S298"
+   ]
+  },
+  {
+   "id": "R117",
+   "from": "arodz",
+   "to": "sitarz",
+   "kind": "phd",
+   "label": "PhD 1993",
+   "status": "user",
+   "source_ids": [
+    "S298"
    ]
   }
  ],
@@ -4224,6 +4505,16 @@
    "url": "https://www.icfo.eu/news/2685/congratulations-to-new-icfo-phd-graduate/"
   },
   {
+   "id": "S271",
+   "title": "Michał Eckstein — Repozytorium UJ thesis record",
+   "url": "https://ruj.uj.edu.pl/handle/item/298961"
+  },
+  {
+   "id": "S272",
+   "title": "Michał Eckstein — Mathematics Genealogy Project id 328211",
+   "url": "https://mathgenealogy.org/id.php?id=328211"
+  },
+  {
    "id": "S284",
    "title": "Mariusz Gajda — Ludzie Nauki (ludzie.nauka.gov.pl, OPI national registry), doctoral-thesis record of Mariusz Gajda (record read through the registry's public interface)",
    "url": "https://ludzie.nauka.gov.pl/ln/profiles/VzrVLjOfNiR/research-work/c497d00c-4af0-4cd2-aab1-41429cbd8891"
@@ -4267,6 +4558,11 @@
    "id": "S297",
    "title": "Tomasz Dohnalik, speech at the renewal of his doctorate after 50 years, Jagiellonian University, 3 November 2021: Jakub Zakrzewski came to him for an MSc thesis in 1981; a year later Karol Życzkowski also wrote his MSc thesis under his supervision",
    "url": "https://fais.uj.edu.pl/documents/41628/153298419/Profesor-Tomasz-Dohnalik-odnowienie-doktoratu-wystapienie.pdf/8fcd72ab-8051-457a-8c00-99bf32cc9169"
+  },
+  {
+   "id": "S298",
+   "title": "Figure of the academic descendants of Jerzy Rayski (file gen_rayski.jpg), supplied by Marcin Płodzień on 23 December 2026; origin of the figure not recorded",
+   "url": ""
   }
  ],
  "awards": [

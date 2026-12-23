@@ -81,9 +81,18 @@ R088,plodzien,gupta,master,MSc 2022,user,S064
 R089,rzazewski,trippenbach,phd,PhD,confirmed,S235
 R090,trippenbach,co_j_chwedenczuk,phd,PhD 2007,corroborated,S231;S232
 R091,zakrzewski,co_p_sierant,phd,PhD 2019,confirmed,S286
+R098,sitarz,co_m_eckstein,phd,PhD 2014,confirmed,S271;S272
+R100,co_m_eckstein,co_j_lenart,phd,"PhD, in progress since 2024",user,S064
 R101,mostowski,co_m_gajda,phd,PhD 1986,confirmed,S284
 R102,co_m_gajda,co_e_witkowska,phd,PhD 2007,confirmed,S285
 R107,co_j_chwedenczuk,co_p_wysocki,master,MSc,user,S065
 R108,einstein,infeld,postdoc,"postdoctoral fellowship, Princeton 1936–1938",corroborated,S293;S294;S295
 R109,dohnalik,zakrzewski,master,MSc 1981,confirmed,S297
 R110,dohnalik,zyczkowski,master,MSc,confirmed,S297
+R111,helmholtz,hertz,phd,PhD 1880,user,S298
+R112,hertz,geitler,phd,PhD 1893,user,S298
+R113,geitler,rubinowicz,phd,PhD 1914,user,S298
+R114,rubinowicz,rayski,phd,PhD 1947,user,S298
+R115,rayski,olszewski,phd,PhD 1951,user,S298
+R116,olszewski,arodz,phd,PhD 1976,user,S298
+R117,arodz,sitarz,phd,PhD 1993,user,S298

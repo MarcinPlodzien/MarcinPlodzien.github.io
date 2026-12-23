@@ -86,6 +86,7 @@ co_g_mieldzioc,phd,PhD,2021,"Center for Theoretical Physics, Polish Academy of S
 co_a_kosior,phd,PhD,2016,"Uniwersytet Jagielloński, Wydział Fizyki, Astronomii i Informatyki Stosowanej, Instytut Fizyki im. M. Smoluchowskiego",Manipulacja ultrazimną materią kwantową : od układów z polem cechowania po lokalizację fal materii (EN: Manipulations of ultracold quantum matter : from systems with gauge fields to matter wave localization),,Krzysztof Sacha,confirmed,S240;S241
 co_m_gajda,phd,PhD,1986,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Oddziaływanie izolowanych jonów z promieniowaniem elektromagnetycznym,,Jan Mostowski,confirmed,S284
 co_a_srivastava,phd,PhD,2026,"ICFO – The Institute of Photonic Sciences, Barcelona",Quantum simulations of spin systems for optimal quantum metrology,,"Maciej Lewenstein, Marcin Płodzień",confirmed,S263;S264
+co_m_eckstein,phd,PhD,2014,"Uniwersytet Jagielloński, Wydział Matematyki i Informatyki, Instytut Matematyki",Spectral action : beyond the almost commutative geometry,,Andrzej Sitarz,confirmed,S271;S272
 dutkiewicz,master,MSc,2025,ICFO and University of Warsaw,Superfluid-Mott insulator transition in the Bose-Hubbard model on fractal lattices,English,Marcin Płodzień,user,S064
 narvaez,master,MSc,2024,ICFO and Karlsruhe Institute of Technology,Quantum State Preparation and Unitary Matrix Synthesis Using Deep Reinforcement Learning,English,Marcin Płodzień,user,S064
 pascual,master,MSc,2023,ICFO and UPC Universitat Politècnica de Catalunya,Variational Quantum states for Eigenstate Thermalization Hypothesis violation in NISQ-era,English,Marcin Płodzień,user,S064
@@ -93,8 +94,16 @@ liu,master,MSc,2023,ICFO and Karlsruhe Institute of Technology,Variational Quant
 gupta,master,MSc,2022,ICFO and University of Barcelona,Probing the phases of Extended Bose-Hubbard model with fermionic impurities,English,Marcin Płodzień,user,S064
 trippenbach,phd,PhD,,"Center for Theoretical Physics, Polish Academy of Sciences (CFT PAN), Warsaw",,,Kazimierz Rzążewski,confirmed,S235
 co_p_sierant,phd,PhD,2019,"Jagiellonian University, Faculty of Physics, Astronomy and Applied Computer Science, Kraków",Many-body localization of cold atoms,,Jakub Zakrzewski,confirmed,S286
+co_j_lenart,phd,"PhD project, in progress",,"Jagiellonian University, Astronomical Observatory",,,Michał Eckstein,user,S064
 co_e_witkowska,phd,PhD,2007,"Institute of Physics, Polish Academy of Sciences (IF PAN), Warsaw",Metoda pól klasycznych w opisie gazu bozonowego w równowadze termodynamicznej,,Mariusz Gajda,confirmed,S285
 co_p_wysocki,master,MSc,,"University of Warsaw, Faculty of Physics",,,Jan Chwedeńczuk,user,S065
 einstein,phd,Dr. phil.,1905,Universität Zürich,Eine neue Bestimmung der Moleküldimensionen,de,Alfred Kleiner,catalogued,S296
 dohnalik,phd,PhD in physics,1971,Jagiellonian University,,,,corroborated,S297
 zyczkowski,master,MSc in physics,,Jagiellonian University,,,Tomasz Dohnalik,confirmed,S297
+hertz,phd,PhD,1880,Friedrich-Wilhelms-Universität zu Berlin,,,Hermann von Helmholtz,user,S298
+geitler,phd,PhD,1893,University of Bonn,,,Heinrich Hertz,user,S298
+rubinowicz,phd,PhD,1914,University of Czernowitz (Czerniowce),,,Josef von Geitler,user,S298
+rayski,phd,PhD,1947,University of Warsaw,,,Wojciech Rubinowicz,user,S298
+olszewski,phd,PhD,1951,"Nicolaus Copernicus University, Toruń",,,Jerzy Rayski,user,S298
+arodz,phd,PhD,1976,Jagiellonian University,,,Jan Olszewski,user,S298
+sitarz,phd,PhD,1993,Jagiellonian University,,,Henryk Arodź,user,S298
